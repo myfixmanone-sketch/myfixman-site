@@ -1,0 +1,65 @@
+{
+ "path": "/property-refurbishment",
+ "title": "House & Flat Refurbishment London | One Team | MyFixMan",
+ "meta": "Property refurbishment in London for houses, flats and rental properties. Multiple trades, one point of contact. Tell MyFixMan about your renovation project.",
+ "h1": "Property Refurbishment in London",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Property Refurbishment in London"
+  },
+  {
+   "t": "p",
+   "html": "<strong>Planning to renovate a house or flat? MyFixMan coordinates multiple trades through one point of contact — from repairs and decorating to kitchens, bathrooms, flooring, plastering, plumbing and electrical work.</strong>"
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan provides property refurbishment services for houses, flats, rental properties and investment properties across London. Whether you're renovating a recently purchased home, upgrading a rental property or planning a complete house or flat refurbishment, we can coordinate the different trades required throughout the project."
+  },
+  {
+   "t": "p",
+   "html": "Our refurbishment work can include painting and decorating, plastering, flooring, plumbing, electrical work, kitchen renovation, bathroom renovation, repairs and general property improvements."
+  },
+  {
+   "t": "p",
+   "html": "From several rooms to a complete property renovation, you have <a href=\"/multiple-home-repairs\"><strong>one point of contact for multiple trades</strong></a>, making the refurbishment easier to organise from start to finish."
+  },
+  {
+   "t": "h4",
+   "html": "Full Property Refurbishment"
+  },
+  {
+   "t": "p",
+   "html": "Complete renovation of houses, flats and rental properties, from initial repairs through to the finished interior."
+  },
+  {
+   "t": "h4",
+   "html": "Multiple Trades, One Contact"
+  },
+  {
+   "t": "p",
+   "html": "Painting, plastering, flooring, plumbing, electrical, kitchens, bathrooms and property repairs coordinated together."
+  },
+  {
+   "t": "h4",
+   "html": "Landlords &amp; Property Investors"
+  },
+  {
+   "t": "p",
+   "html": "Refurbishment and improvement works for rental properties, investment properties and homes being prepared for sale or letting."
+  },
+  {
+   "t": "h2",
+   "html": "Tell us about your refurbishment"
+  },
+  {
+   "t": "p",
+   "html": "Send photos and a short description on WhatsApp. We'll arrange a visit and send you one written quote covering every trade."
+  },
+  {
+   "t": "cta",
+   "href": "/property-refurbishment",
+   "text": "Planning a refurbishment?"
+  }
+ ]
+}

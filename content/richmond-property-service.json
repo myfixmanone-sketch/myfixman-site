@@ -1,0 +1,49 @@
+{
+ "path": "/richmond-property-service",
+ "title": "Property Maintenance Richmond | Handyman & Repairs | MyFixMan",
+ "meta": "Need property repairs in Richmond? MyFixMan provides handyman, plumbing, electrical, decorating, maintenance and refurbishment services across Richmond.",
+ "h1": "Property Repairs & Maintenance in Richmond",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Property Repairs &amp; Maintenance in Richmond"
+  },
+  {
+   "t": "h4",
+   "html": "Repairs, maintenance and refurbishment for Richmond homes"
+  },
+  {
+   "t": "p",
+   "html": "We cover Richmond, East Sheen and Kew, with one point of contact for plumbing, electrical work, decorating, plastering, flooring, repairs and refurbishment. Over 20 years' hands-on experience, fully insured with £5 million public liability cover, and open 8am–8pm, 7 days a week. Our Richmond coverage takes in TW9 and TW10: Richmond, Kew, North Sheen, Richmond Hill, Ham and Petersham. For Richmond, we'll confirm availability when you send your job."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Period homes</strong>"
+  },
+  {
+   "t": "p",
+   "html": "Richmond has many Georgian and Victorian houses. We protect floors and original features, match finishes on plasterwork, joinery and sash windows, and tell you before we start if a job could need council consent."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Common jobs we handle in Richmond</strong>"
+  },
+  {
+   "t": "p",
+   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • door and sash window adjustments • ceiling and wall repairs after leaks • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
+  },
+  {
+   "t": "p",
+   "html": "<strong>For landlords, agents and owners who live elsewhere</strong>"
+  },
+  {
+   "t": "p",
+   "html": "We can collect keys or meet tenants, send photos before and after, and coordinate several trades in one visit. Send a photo or your job list on WhatsApp to 07446 464688 for a clear written quote."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Get a free quote"
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+"""Build the MyFixMan static site from content/*.json into dist/.
+
+Usage:
+  python3 -I tools/build.py            # production build (indexable)
+  STAGING=1 python3 -I tools/build.py  # staging build (noindex everywhere)
+"""
+import html
+import json
+import os
+import re
+import shutil
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTENT = ROOT / "content"
+DIST = ROOT / "dist"
+STAGING = os.environ.get("STAGING") == "1"
+SITE = "https://myfixman.co.uk"
+PHONE = "07446 464688"
+TEL = "+447446464688"
+WA = "https://wa.me/447446464688"
+
+# Title overrides found during the 8 Dec 2026 export review.
+TITLE_FIX = {
+    # "Same-Day" is a guaranteed-availability claim the owner has not approved.
+    "/trusted-handyman": "Handyman London | Home Repairs & Odd Jobs | MyFixMan",
+}
+
+# Real job photos (owner's own) by page.
+PHOTOS = {
+    "/painting-and-decorating": "painting-decorating-chelsea-kensington-london-myfixman.jpg",
+    "/plastering": "plastering-wall-repairs-london-myfixman.jpg",
+    "/flooring": "flooring-fitting-repairs-london-myfixman.jpg",
+    "/bathroom-renovation": "bathroom-renovation-repairs-london-myfixman.jpg",
+    "/kitchen-renovation": "kitchen-renovation-fitting-london-myfixman.jpg",
+    "/trusted-handyman": "tv-mounting-shelving-london-myfixman.jpg",
+    "/multiple-home-repairs": "handyman-several-repairs-one-visit-london-myfixman.jpg",
+    "/landlord-maintenance": "landlord-maintenance-end-of-tenancy-london-myfixman.jpg",
+    "/end-of-tenancy-repairs": "landlord-maintenance-end-of-tenancy-london-myfixman.jpg",
+}
+PHOTO_ALT = {
+    "painting-decorating-chelsea-kensington-london-myfixman.jpg": "Painting and decorating work by MyFixMan in London",
+    "plastering-wall-repairs-london-myfixman.jpg": "Plastering and wall repair work by MyFixMan",
+    "flooring-fitting-repairs-london-myfixman.jpg": "Flooring fitted by MyFixMan",
+    "bathroom-renovation-repairs-london-myfixman.jpg": "Bathroom renovation work by MyFixMan",
+    "kitchen-renovation-fitting-london-myfixman.jpg": "Kitchen fitting work by MyFixMan",
+    "tv-mounting-shelving-london-myfixman.jpg": "TV mounting and shelving by MyFixMan",
+    "handyman-several-repairs-one-visit-london-myfixman.jpg": "MyFixMan handyman work on several repairs",
+    "landlord-maintenance-end-of-tenancy-london-myfixman.jpg": "Repairs between tenancies by MyFixMan",
+}
+
+NAV = [
+    ("Services", [
+        ("Handyman", "/trusted-handyman"), ("Plumbing", "/plumbing"), ("Electrical", "/electrical"),
+        ("Painting & Decorating", "/painting-and-decorating"), ("Plastering", "/plastering"),
+        ("Flooring", "/flooring"), ("Bathroom Renovation", "/bathroom-renovation"),
+        ("Kitchen Renovation", "/kitchen-renovation"), ("Property Maintenance", "/property-maintenance"),
+        ("Property Refurbishment", "/property-refurbishment"), ("General Building Repairs", "/general-building-repairs"),
+    ]),
+    ("Landlords", [
+        ("Landlord Maintenance", "/landlord-maintenance"), ("End of Tenancy Repairs", "/end-of-tenancy-repairs"),
+        ("Overseas Property Owners", "/overseas-property-owners"), ("Several Repairs, One Contact", "/multiple-home-repairs"),
+    ]),
+    ("Areas", [
+        ("Chelsea", "/chelsea-home-services"), ("Kensington", "/kensington-property-care"),
+        ("Belgravia & Knightsbridge", "/belgravia-handyman"), ("Mayfair", "/mayfair-property-repairs"),
+        ("Westminster & Pimlico", "/westminster-and-pimlico"), ("Notting Hill & Holland Park", "/notting-hill-handyman"),
+        ("Fulham", "/fulham-property-repairs"), ("Battersea", "/home-repairs-battersea"),
+        ("Wandsworth", "/home-repairs-wandsworth"), ("Putney", "/property-services-putney"),
+        ("Wimbledon", "/wimbledon-handyman"), ("Richmond", "/richmond-property-service"),
+    ]),
+    ("Guides", [
+        ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
+        ("Dripping tap", "/dripping-tap"), ("Toilet keeps running", "/toilet-keeps-running"),
+        ("Shower sealant leaking", "/shower-sealant-leaking"), ("Black mould in bathroom", "/black-mould-in-bathroom"),
+        ("Door not closing", "/door-not-closing"), ("Sash window stuck", "/sash-window-stuck"),
+        ("Socket stopped working", "/socket-stopped-working"),
+    ]),
+]
+
+CSS = """
+:root{--navy:#0B1B4D;--orange:#F26B1D;--ink:#14213D;--muted:#4A5578;--line:#E3E7F1;--soft:#F5F7FC}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.6;font-size:17px;background:#fff}
+a{color:var(--navy)}img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.topbar{background:var(--navy);color:#fff;font-size:14px;text-align:center;padding:7px 12px}
+.topbar a{color:#fff;text-decoration:none;font-weight:700}
+header.site{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:50}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{font-weight:800;font-size:24px;color:var(--navy);text-decoration:none;letter-spacing:-.5px}.logo b{color:var(--orange)}
+nav.main{display:flex;gap:4px;align-items:center}
+nav.main details{position:relative}
+nav.main summary{list-style:none;cursor:pointer;padding:10px 12px;font-weight:600;border-radius:8px}
+nav.main summary::-webkit-details-marker{display:none}
+nav.main summary:after{content:" ▾";font-size:12px;color:var(--muted)}
+nav.main details[open] summary{background:var(--soft)}
+nav.main .menu{position:absolute;top:44px;left:0;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(11,27,77,.12);padding:8px;min-width:260px;z-index:60}
+nav.main .menu a{display:block;padding:8px 12px;text-decoration:none;border-radius:8px;color:var(--ink)}
+nav.main .menu a:hover{background:var(--soft)}
+.btn{display:inline-block;background:var(--orange);color:#fff!important;text-decoration:none;font-weight:800;border-radius:999px;padding:13px 22px;border:0;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--navy)!important;border:2px solid var(--navy)}
+.btn.wa{background:#25A55F}
+.hdr .actions{display:flex;gap:10px;align-items:center}
+.hdr .tel{font-weight:800;color:var(--navy);text-decoration:none;white-space:nowrap}
+.hero{background:linear-gradient(135deg,var(--navy),#16307a);color:#fff;padding:56px 0 48px}
+.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 0 14px;letter-spacing:-.5px}
+.hero p{font-size:19px;max-width:720px;color:#DCE3F7;margin:0 0 22px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:14px;color:#C9D2EE}
+main .content{padding:36px 0 56px}
+.content h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;color:var(--navy);margin:0 0 18px}
+.content h2{font-size:28px;line-height:1.2;color:var(--navy);margin:36px 0 12px}
+.content h3{font-size:21px;line-height:1.3;color:var(--navy);margin:26px 0 8px}
+.content h4{font-size:19px;line-height:1.3;color:var(--navy);margin:28px 0 8px}
+.content p{margin:0 0 14px;max-width:760px}
+.content ul{max-width:760px;padding-left:22px}
+.content .cta{margin:20px 0 26px}
+.photo{border-radius:16px;overflow:hidden;margin:6px 0 26px;max-width:480px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:22px;margin:34px 0;max-width:760px}
+.card h2{margin-top:0}
+footer.site{background:var(--navy);color:#C9D2EE;font-size:15px;padding:40px 0 96px}
+footer.site a{color:#fff;text-decoration:none}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px}
+footer.site h4{color:#fff;margin:0 0 8px;font-size:15px}
+footer.site ul{list-style:none;padding:0;margin:0}footer.site li{margin:4px 0}
+.mbar{display:none}
+.mobnav{display:none;border-top:1px solid var(--line)}
+.mobnav details{border-bottom:1px solid var(--line)}
+.mobnav summary{padding:12px 20px;font-weight:700;cursor:pointer}
+.mobnav a{display:block;padding:8px 32px;text-decoration:none;color:var(--ink)}
+@media (max-width:860px){
+ nav.main{display:none}.hdr .tel{display:none}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:#fff;border-top:1px solid var(--line);padding:8px;gap:8px;box-shadow:0 -6px 20px rgba(11,27,77,.08)}
+ .mbar a{flex:1;text-align:center;padding:12px 6px;border-radius:12px;font-weight:800;text-decoration:none;font-size:15px}
+ .mbar .call{background:var(--soft);color:var(--navy)}.mbar .wa{background:#25A55F;color:#fff}.mbar .post{background:var(--orange);color:#fff}
+ .mobnav{display:block}
+ header.site{position:static}
+ .mobnav details details summary{padding-left:32px;font-weight:600}
+ .mobnav details details a{padding-left:48px}
+}
+"""
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def page_url(path):
+    return SITE + ("/" if path == "/" else path)
+
+
+def jsonld():
+    data = {
+        "@context": "https://schema.org",
+        "@type": "HomeAndConstructionBusiness",
+        "@id": SITE + "/#business",
+        "name": "MyFixMan",
+        "legalName": "MyFixMan Ltd",
+        "url": SITE + "/",
+        "telephone": TEL,
+        "email": "myfixmanone@gmail.com",
+        "slogan": "One call. Every trade. Everything fixed.",
+        "areaServed": ["Chelsea", "Kensington", "Belgravia", "Knightsbridge", "Mayfair", "Westminster", "Pimlico",
+                       "Notting Hill", "Holland Park", "Fulham", "Battersea", "Wandsworth", "Putney", "Wimbledon", "Richmond"],
+        "openingHoursSpecification": [{
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "08:00", "closes": "20:00"}],
+    }
+    return json.dumps(data, ensure_ascii=False)
+
+
+def header():
+    menus = "".join(
+        f'<details><summary>{esc(name)}</summary><div class="menu">'
+        + "".join(f'<a href="{href}">{esc(label)}</a>' for label, href in items)
+        + "</div></details>" for name, items in NAV)
+    mob = "".join(
+        f'<details><summary>{esc(name)}</summary>'
+        + "".join(f'<a href="{href}">{esc(label)}</a>' for label, href in items)
+        + "</details>" for name, items in NAV)
+    return f"""<div class="topbar">Name your price · Reply in minutes, 8am–8pm · 12-month guarantee · <a href="tel:{TEL}">{PHONE}</a></div>
+<header class="site"><div class="wrap hdr">
+<a class="logo" href="/" aria-label="MyFixMan home">My<b>Fix</b>Man</a>
+<nav class="main" aria-label="Main">{menus}<details><summary>About</summary><div class="menu"><a href="/about-myfixman">About MyFixMan</a><a href="/get-help">Get a quote</a></div></details></nav>
+<div class="actions"><a class="tel" href="tel:{TEL}">{PHONE}</a><a class="btn" href="/get-help">Post your job</a></div>
+</div><nav class="mobnav" aria-label="Menu"><details class="top"><summary>☰ Menu</summary>{mob}<details><summary>About</summary><a href="/about-myfixman">About MyFixMan</a></details></details></nav></header>"""
+
+
+def footer():
+    cols = "".join(
+        f"<div><h4>{esc(name)}</h4><ul>" + "".join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href in items) + "</ul></div>"
+        for name, items in NAV)
+    return f"""<footer class="site"><div class="wrap"><div class="cols">
+<div><h4>MyFixMan</h4><ul><li><a href="tel:{TEL}">{PHONE}</a></li><li><a href="{WA}">WhatsApp us</a></li><li><a href="mailto:myfixmanone@gmail.com">myfixmanone@gmail.com</a></li><li><a href="/get-help">Get a quote</a></li><li><a href="/about-myfixman">About us</a></li></ul><p>8am–8pm, 7 days</p></div>
+{cols}</div>
+<p style="margin-top:28px">© {date.today().year} MyFixMan Ltd. Registered in England and Wales, company no. 17474214.</p></div></footer>
+<div class="mbar"><a class="call" href="tel:{TEL}">Call</a><a class="wa" href="{WA}">WhatsApp</a><a class="post" href="/get-help">Post your job</a></div>"""
+
+
+def doc(path, title, meta, body, extra_head=""):
+    robots = '<meta name="robots" content="noindex,nofollow">' if STAGING else ""
+    return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}</title><meta name="description" content="{esc(meta)}">
+<link rel="canonical" href="{page_url(path)}">{robots}
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(meta)}"><meta property="og:url" content="{page_url(path)}"><meta property="og:type" content="website">
+<style>{CSS}</style>
+<script type="application/ld+json">{jsonld()}</script>{extra_head}
+</head><body>{header()}<main>{body}</main>{footer()}</body></html>"""
+
+
+def render_blocks(blocks, skip_first_h1=False):
+    out, in_list = [], False
+    for b in blocks:
+        t = b["t"]
+        if t == "h1" and skip_first_h1:
+            skip_first_h1 = False
+            continue
+        if t != "li" and in_list:
+            out.append("</ul>")
+            in_list = False
+        if t == "li":
+            if not in_list:
+                out.append("<ul>")
+                in_list = True
+            out.append(f"<li>{b['html']}</li>")
+        elif t == "cta":
+            href = b["href"]
+            label = b["text"].strip().rstrip("→").strip()
+            label = label[:1].upper() + label[1:].lower() if label.isupper() else label
+            cls = "btn wa" if "wa.me" in href else "btn"
+            out.append(f'<p class="cta"><a class="{cls}" href="{esc(href)}">{esc(label)}</a></p>')
+        else:
+            out.append(f"<{t}>{b['html']}</{t}>")
+    if in_list:
+        out.append("</ul>")
+    return "\n".join(out)
+
+
+QUOTE_CARD = f"""<div class="card"><h2>Name your price for this job</h2>
+<p>Tell us what needs doing and what you'd like to pay. We reply within minutes, 8am–8pm, 7 days: we accept your price or send a counter-offer with the reason. Nothing goes ahead until you agree.</p>
+<p><a class="btn" href="/get-help">Post your job</a> &nbsp; <a class="btn wa" href="{WA}">WhatsApp {PHONE}</a></p></div>"""
+
+
+def build():
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    DIST.mkdir()
+    shutil.copytree(ROOT / "assets", DIST / "assets")
+    app = (ROOT / "tools" / "get-help-app.html").read_text()
+    paths = []
+    for f in sorted(CONTENT.glob("*.json")):
+        d = json.loads(f.read_text())
+        path = d["path"]
+        title = TITLE_FIX.get(path, d["title"])
+        blocks = d["blocks"]
+        if path == "/":
+            # hero = first h1 + first paragraph + first CTA, rest is body
+            h1 = blocks[0]["html"]
+            sub = re.sub(r"</?strong>", "", blocks[1]["html"]) if len(blocks) > 1 and blocks[1]["t"] == "p" else ""
+            rest = blocks[3:] if len(blocks) > 2 and blocks[2]["t"] == "cta" else blocks[2:]
+            body = f"""<section class="hero"><div class="wrap"><h1>{h1}</h1><p>{sub}</p>
+<div class="ctas"><a class="btn" href="/get-help">Post your job</a><a class="btn ghost" href="tel:{TEL}">Call {PHONE}</a><a class="btn wa" href="{WA}">WhatsApp</a></div>
+<div class="trust"><span>★ 5.0 on Google</span><span>Fully insured · £5m public liability</span><span>12-month guarantee</span><span>8am–8pm, 7 days</span></div></div></section>
+<div class="wrap content">{render_blocks(rest)}{QUOTE_CARD}</div>"""
+        elif path == "/get-help":
+            body = f'<div class="wrap content"><h1>{blocks[0]["html"]}</h1>{app}</div>'
+        else:
+            photo = PHOTOS.get(path)
+            img = ""
+            if photo:
+                img = f'<figure class="photo"><img src="/assets/img/{photo}" alt="{esc(PHOTO_ALT[photo])}" width="1200" height="1200" loading="lazy"></figure>'
+            first = blocks[0]
+            rest_html = render_blocks(blocks[1:] if first["t"] == "h1" else blocks)
+            h1 = first["html"] if first["t"] == "h1" else esc(d["h1"])
+            body = f'<div class="wrap content"><h1>{h1}</h1>{img}{rest_html}{QUOTE_CARD}</div>'
+        out_dir = DIST if path == "/" else DIST / path.strip("/")
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "index.html").write_text(doc(path, title, d["meta"], body))
+        paths.append(path)
+    # 404 page
+    (DIST / "404.html").write_text(doc("/404", "Page not found | MyFixMan", "Page not found.",
+        f'<div class="wrap content"><h1>Sorry, that page has moved</h1><p>Tell us what needs fixing and we will reply within minutes, 8am–8pm.</p><p><a class="btn" href="/get-help">Post your job</a></p></div>'))
+    # redirects (Cloudflare Pages _redirects, real 301s)
+    (DIST / "_redirects").write_text("/landlords /landlord-maintenance 301\n/ols/products / 301\n/home /  301\n")
+    # robots + sitemap
+    if STAGING:
+        (DIST / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
+    else:
+        (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+    today = date.today().isoformat()
+    urls = "".join(f"<url><loc>{page_url(p)}</loc><lastmod>{today}</lastmod></url>" for p in sorted(paths))
+    (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
+    print(f"built {len(paths)} pages -> {DIST} ({'STAGING noindex' if STAGING else 'production'})")
+
+
+if __name__ == "__main__":
+    build()

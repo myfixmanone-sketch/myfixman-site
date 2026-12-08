@@ -1,0 +1,48 @@
+{
+ "path": "/property-maintenance",
+ "title": "Property Maintenance London | Repairs & Maintenance | MyFixMan",
+ "meta": "Property maintenance in London for homeowners,landlords and property managers.Handyman,plumbing, electrical, decorating and general repairs through one contact.",
+ "h1": "Property Maintenance in London",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Property Maintenance in London"
+  },
+  {
+   "t": "p",
+   "html": "<strong>Homeowners • Landlords • Letting Agents • Property Managers</strong>"
+  },
+  {
+   "t": "p",
+   "html": "<strong>Need repairs or ongoing maintenance for a home or rental property? MyFixMan </strong><a href=\"/multiple-home-repairs\"><strong>handles multiple property problems</strong></a><strong> through one point of contact — from handyman jobs and decorating to plumbing, electrical and general repairs.</strong>"
+  },
+  {
+   "t": "h3",
+   "html": "Property Maintenance Services Across London"
+  },
+  {
+   "t": "p",
+   "html": "Looking for <strong>property maintenance near you in London</strong>? MyFixMan helps homeowners, landlords, letting agents and property managers handle repairs and maintenance through one point of contact."
+  },
+  {
+   "t": "p",
+   "html": "We can help with <strong>general property repairs, handyman jobs, painting and decorating, plumbing problems, electrical repairs, doors and fixtures, minor wall repairs, flooring, kitchen and bathroom repairs, </strong><a href=\"/landlord-maintenance\"><strong>end-of-tenancy work</strong></a> and multiple jobs at the same property."
+  },
+  {
+   "t": "p",
+   "html": "Need something dealt with quickly? Select <strong>ASAP</strong> or <strong>Today</strong> when submitting your request. We'll review the jobs, postcode and current availability and contact you about the next suitable option."
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan provides property maintenance across London, with particular focus on <strong>West, South West and Central London</strong>, including <strong>Wandsworth, Putney, Battersea, Wimbledon, Richmond, Fulham, Chelsea, Kensington, Westminster and Ealing</strong>."
+  },
+  {
+   "t": "p",
+   "html": "Landlord or property manager with several issues? <strong>Send us the complete job list instead of contacting different trades separately.</strong>"
+  },
+  {
+   "t": "p",
+   "html": "<strong>Multiple problems. One contact. MyFixMan.</strong>"
+  }
+ ]
+}

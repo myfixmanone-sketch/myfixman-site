@@ -1,0 +1,241 @@
+{
+ "path": "/about-myfixman",
+ "title": "About MyFixMan | London Multi-Trade Property Services",
+ "meta": "MyFixMan provides handyman, plumbing, electrical, decorating, maintenance and refurbishment services across London through one point of contact.",
+ "h1": "About MyFixMan",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "About MyFixMan"
+  },
+  {
+   "t": "h4",
+   "html": "One call. Every trade. Everything fixed."
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan is a <strong>London multi-trade property services company</strong> helping homeowners, landlords, tenants and property managers deal with repairs, maintenance and improvement work through one point of contact."
+  },
+  {
+   "t": "p",
+   "html": "A property problem doesn't always fit neatly into one trade."
+  },
+  {
+   "t": "p",
+   "html": "A leak may need plumbing followed by plaster repair and decorating. A refurbishment may involve electrical work, flooring, painting and several other jobs. Sometimes you simply have a list of small repairs and don't know who to call."
+  },
+  {
+   "t": "p",
+   "html": "<a href=\"/get-help\">With MyFixMan, you can start by telling us <strong>what's wrong or what you want done</strong>.</a>"
+  },
+  {
+   "t": "h4",
+   "html": "One Property. Different Jobs. One Contact."
+  },
+  {
+   "t": "p",
+   "html": "Property repairs often involve more than one trade. A plumbing repair may leave a wall that needs plastering and decorating, while a refurbishment can involve electrical work, flooring, painting and several other jobs."
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan is designed to make that easier. Instead of trying to coordinate several different trades yourself, you can send us the complete job and, depending on what is required, we can coordinate the work through <a href=\"/get-help\"><strong>one point of contact.</strong></a>"
+  },
+  {
+   "t": "p",
+   "html": "<strong>One property. Multiple jobs. One point of contact.</strong>"
+  },
+  {
+   "t": "h4",
+   "html": "You Don't Need to Know Which Trade You Need"
+  },
+  {
+   "t": "p",
+   "html": "Not every property problem comes with an obvious answer."
+  },
+  {
+   "t": "p",
+   "html": "You might see water appearing near a wall, a socket that suddenly stops working, damage around a window, a door that won't close properly, or simply have several jobs around the property that need attention."
+  },
+  {
+   "t": "p",
+   "html": "<strong>You don't need to decide whether you need a handyman, plumber, electrician, decorator or another trade before </strong><a href=\"/\"><strong>contacting MyFixMan.</strong></a>"
+  },
+  {
+   "t": "p",
+   "html": "Tell us what's happening in your own words and send photos if helpful. We'll review the job and work out what type of help is required."
+  },
+  {
+   "t": "p",
+   "html": "<a href=\"/get-help\"><strong>You tell us the problem. We help work out the trade.</strong></a>"
+  },
+  {
+   "t": "h4",
+   "html": "Who We Help"
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan works with people responsible for keeping London properties repaired, maintained and ready to live in."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Homeowners</strong> can contact us for individual repairs, improvements, decorating or larger renovation projects."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Landlords</strong> can send tenant-reported problems, maintenance lists, between-tenancy repairs and property improvement work."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Property managers</strong> can use one point of contact for different repair and maintenance requirements across the properties they manage."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Tenants</strong> can contact us for work they are responsible for arranging or where the appropriate permission has been provided."
+  },
+  {
+   "t": "p",
+   "html": "Whether it's <strong>one small repair or several different jobs at the same property</strong>, start by telling us what needs doing."
+  },
+  {
+   "t": "h4",
+   "html": "Small Repair or Complete Refurbishment"
+  },
+  {
+   "t": "p",
+   "html": "Not every property needs the same level of work."
+  },
+  {
+   "t": "p",
+   "html": "Sometimes it's <strong>one small repair</strong> — a loose fitting, damaged wall, faulty socket, leaking tap or door that needs adjusting."
+  },
+  {
+   "t": "p",
+   "html": "Other properties may need <strong>several trades working across a larger project</strong>, such as a bathroom renovation, kitchen renovation or complete property refurbishment."
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan is built to handle both ends of that spectrum."
+  },
+  {
+   "t": "p",
+   "html": "<strong>One job or a complete project — start by telling us what needs doing.</strong>"
+  },
+  {
+   "t": "h4",
+   "html": "Property Services Across London"
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan provides <strong>home repairs, handyman services, plumbing, electrical work, painting and decorating, property maintenance and refurbishment across London.</strong><br> We currently receive enquiries from areas including <strong>Wandsworth, Putney, Battersea, Wimbledon, Richmond, Fulham, Chelsea and Kensington</strong>, as well as other London locations depending on the job and availability.<br> Whether you need <strong>one small repair, several trades at the same property or a larger renovation project</strong>, send us your postcode and tell us what needs doing.<br> <a href=\"/get-help\"><strong>Not sure whether we cover your area? Send us the property postcode and job details.</strong></a>"
+  },
+  {
+   "t": "h4",
+   "html": "Frequently Asked Questions About MyFixMan"
+  },
+  {
+   "t": "h3",
+   "html": "What is MyFixMan?"
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan is a <strong>London multi-trade property services company</strong> providing handyman services, plumbing, electrical work, painting and decorating, property maintenance, refurbishment and other home and property repairs."
+  },
+  {
+   "t": "h3",
+   "html": "What services does MyFixMan provide?"
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan provides <strong>handyman work, plumbing, electrical services, painting and decorating, property maintenance, property refurbishment, bathroom renovation, kitchen renovation, plastering, flooring and general building and property repairs</strong>."
+  },
+  {
+   "t": "h3",
+   "html": "Can MyFixMan handle several different jobs at one property?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. You can send us the complete list of work required. Depending on the job, different services can be coordinated through <strong>one point of contact</strong>."
+  },
+  {
+   "t": "h3",
+   "html": "What if I don't know whether I need a plumber, electrician or handyman?"
+  },
+  {
+   "t": "p",
+   "html": "You don't need to choose the trade first. <strong>Describe the problem in your own words</strong> and send photos if helpful. We'll review the information and determine what type of work is likely to be required."
+  },
+  {
+   "t": "h3",
+   "html": "Can I send photos before arranging the work?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Photos can help us understand the problem, property and scope of work before discussing the next step."
+  },
+  {
+   "t": "h3",
+   "html": "Does MyFixMan work with landlords and property managers?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Landlords and property managers can contact MyFixMan about <strong>tenant-reported repairs, maintenance lists, between-tenancy work, decorating, property repairs and larger improvement projects</strong>."
+  },
+  {
+   "t": "h3",
+   "html": "Can I use MyFixMan for several small jobs?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. If you have several small jobs at the same property, send them together. This could include things such as <strong>mounting, fittings, door adjustments, minor repairs and other handyman work</strong>."
+  },
+  {
+   "t": "h3",
+   "html": "Does MyFixMan undertake larger renovation projects?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. MyFixMan can review larger projects involving <strong>property refurbishment, bathroom renovation, kitchen renovation and work requiring several trades</strong>."
+  },
+  {
+   "t": "h3",
+   "html": "Which areas does MyFixMan cover?"
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan provides property services across <strong>London</strong>, including enquiries from Wandsworth, Putney, Battersea, Wimbledon, Richmond, Fulham, Chelsea, Kensington and other London areas depending on the job and availability."
+  },
+  {
+   "t": "h3",
+   "html": "How do I request help from MyFixMan?"
+  },
+  {
+   "t": "p",
+   "html": "Tell us <strong>what's wrong or what you want done</strong>, provide the property postcode and add photos if helpful. We'll review the information and contact you about the next step."
+  },
+  {
+   "t": "p",
+   "html": "Then immediately underneath add the final section:"
+  },
+  {
+   "t": "h1",
+   "html": "Tell Us What Your Property Needs"
+  },
+  {
+   "t": "p",
+   "html": "<strong>One repair. Several outstanding jobs. Or a complete property project.</strong>"
+  },
+  {
+   "t": "p",
+   "html": "You don't need to prepare a technical specification or work out which trades you need."
+  },
+  {
+   "t": "p",
+   "html": "Tell MyFixMan what's happening, where the property is and what you'd like done."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "TELL MyFixMan WHAT YOU NEED →"
+  }
+ ]
+}

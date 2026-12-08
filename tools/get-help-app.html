@@ -1,0 +1,288 @@
+<div id="mfm">
+<style>
+#mfm{--navy:#0B1B4D;--orange:#F26B1D;--soft:#F3F5FB;--line:#D9DEEC;--muted:#4A5578;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--navy);max-width:560px;margin:0 auto;padding:0 4px;box-sizing:border-box}
+#mfm *{box-sizing:border-box}
+.mfm-app{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 10px 30px rgba(11,27,77,.08)}
+.mfm-top{background:var(--navy);color:#fff;padding:18px 20px 16px}
+.mfm-brand{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:20px}
+.mfm-brand b{color:var(--orange)}
+.mfm-brand small{font-weight:500;font-size:13px;color:#C9D2EE}
+.mfm-bars{display:flex;gap:6px;margin:14px 0 8px}
+.mfm-bars span{flex:1;height:5px;border-radius:4px;background:#2A3A72}
+.mfm-bars span.on{background:var(--orange)}
+.mfm-steplabel{font-size:13px;color:#C9D2EE}
+.mfm-body{padding:22px 20px}
+.mfm-step{display:none}
+.mfm-step.on{display:block}
+.mfm-step h2{font-size:28px;line-height:1.15;margin:0 0 6px;font-weight:800}
+.mfm-help{color:var(--muted);font-size:15px;line-height:1.5;margin:0 0 16px}
+.mfm-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mfm-tile{position:relative;display:block;cursor:pointer}
+.mfm-tile input{position:absolute;opacity:0;pointer-events:none}
+.mfm-tile span{display:flex;flex-direction:column;gap:3px;min-height:74px;border:2px solid var(--line);border-radius:16px;padding:13px;background:#fff;transition:.15s}
+.mfm-tile strong{font-size:16px}
+.mfm-tile em{font-style:normal;font-size:12px;color:var(--muted)}
+.mfm-tile input:checked+span{border-color:var(--orange);background:#FFF6F0}
+.mfm-label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}
+.mfm-input,.mfm-textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px;font:inherit;font-size:16px;color:var(--navy);background:#fff}
+.mfm-textarea{min-height:110px;resize:vertical}
+.mfm-input:focus,.mfm-textarea:focus{outline:none;border-color:var(--navy)}
+.mfm-photo{display:block;border:2px dashed var(--line);border-radius:16px;padding:20px;text-align:center;cursor:pointer;margin-top:14px}
+.mfm-photo strong{display:block;font-size:16px}
+.mfm-photo small{color:var(--muted);font-size:13px}
+.mfm-photo input{display:none}
+#photoNames{font-size:13px;color:var(--muted);margin-top:6px}
+.mfm-price{display:flex;align-items:center;gap:8px;border:2px solid var(--navy);border-radius:16px;padding:12px 16px}
+.mfm-price b{font-size:30px}
+.mfm-price input{border:0;outline:0;font:inherit;font-size:30px;font-weight:800;width:100%;color:var(--navy);background:transparent}
+.mfm-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.mfm-chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:inherit;font-weight:700;color:var(--navy);cursor:pointer}
+.mfm-chip.on{border-color:var(--orange);background:#FFF6F0}
+.mfm-check{display:flex;gap:10px;align-items:center;font-size:15px;cursor:pointer;margin-top:6px}
+.mfm-check input{width:22px;height:22px}
+.mfm-note{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.5}
+.mfm-when{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.mfm-when label{display:block;cursor:pointer}
+.mfm-when input{position:absolute;opacity:0;pointer-events:none}
+.mfm-when span{display:block;text-align:center;border:1.5px solid var(--line);border-radius:12px;padding:12px;font-weight:700}
+.mfm-when input:checked+span{border-color:var(--orange);background:#FFF6F0}
+.mfm-error{display:none;background:#FFF1EA;color:#984119;padding:10px 12px;border-radius:10px;font-size:14px;margin-top:12px}
+.mfm-error.on{display:block}
+.mfm-nav{display:flex;gap:10px;padding:14px 20px 20px;border-top:1px solid var(--line)}
+.mfm-back{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:16px 20px;font:inherit;font-weight:700;color:var(--navy);cursor:pointer}
+.mfm-next{flex:1;border:0;background:var(--orange);color:#fff;border-radius:999px;padding:16px;font:inherit;font-size:17px;font-weight:800;cursor:pointer}
+.mfm-next:disabled{opacity:.6}
+.mfm-wa{display:block;text-align:center;margin:14px 0 4px;font-size:15px;font-weight:700;color:var(--navy)}
+.mfm-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:13px;color:var(--muted);padding:14px 4px 4px}
+#mfm-success{display:none;padding:26px 20px}
+.mfm-tick{width:72px;height:72px;border-radius:50%;background:#FFF1E8;color:var(--orange);font-size:38px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.mfm-track{background:var(--soft);border-radius:16px;padding:16px;margin:16px 0}
+.mfm-track div{display:flex;gap:12px;align-items:flex-start;margin:10px 0}
+.mfm-track i{width:20px;height:20px;flex:none;border-radius:50%;background:#C9D0E3;margin-top:2px}
+.mfm-track i.on{background:var(--orange)}
+.mfm-track strong{display:block;font-size:15px}
+.mfm-track small{color:var(--muted);font-size:13px}
+.mfm-green{display:block;text-align:center;background:#25A55F;color:#fff!important;border-radius:999px;padding:15px;font-weight:800;text-decoration:none}
+#mfm-loading{display:none;position:fixed;inset:0;z-index:99999;background:rgba(11,27,77,.8);align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:18px}
+</style>
+
+<div class="mfm-app" id="mfm-app">
+<div class="mfm-top">
+<div class="mfm-brand"><span>My<b>Fix</b>Man</span><small>★ 5.0 on Google</small></div>
+<div class="mfm-bars" id="bars"><span class="on"></span><span></span><span></span><span></span></div>
+<div class="mfm-steplabel" id="stepLabel">Step 1 of 4 · The job</div>
+</div>
+
+<form id="mfm-form" action="https://formsubmit.co/myfixmanone@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New MyFixMan job – name your price">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://myfixman.co.uk/get-help?success=1">
+<input type="text" name="_honey" style="position:absolute;left:-9999px;opacity:0" tabindex="-1" autocomplete="off">
+
+<div class="mfm-body">
+
+<div class="mfm-step on" id="step1">
+<h2>What needs fixing?</h2>
+<p class="mfm-help">Tap one. Got a list of jobs? Pick “Several jobs”.</p>
+<div class="mfm-tiles">
+<label class="mfm-tile"><input type="radio" name="Service" value="Handyman"><span><strong>Handyman</strong><em>Shelves, doors, TV</em></span></label>
+<label class="mfm-tile"><input type="radio" name="Service" value="Plumbing"><span><strong>Plumbing</strong><em>Leaks, taps, toilets</em></span></label>
+<label class="mfm-tile"><input type="radio" name="Service" value="Electrical"><span><strong>Electrical</strong><em>Sockets, lights</em></span></label>
+<label class="mfm-tile"><input type="radio" name="Service" value="Painting & Decorating"><span><strong>Painting</strong><em>Rooms, ceilings</em></span></label>
+<label class="mfm-tile"><input type="radio" name="Service" value="Plastering"><span><strong>Plastering</strong><em>Cracks, holes</em></span></label>
+<label class="mfm-tile"><input type="radio" name="Service" value="Flooring"><span><strong>Flooring</strong><em>Laminate, boards</em></span></label>
+<label class="mfm-tile"><input type="radio" name="Service" value="Bathroom"><span><strong>Bathroom</strong><em>Seals to refits</em></span></label>
+<label class="mfm-tile"><input type="radio" name="Service" value="Kitchen"><span><strong>Kitchen</strong><em>Repairs to refits</em></span></label>
+<label class="mfm-tile"><input type="radio" name="Service" value="End of Tenancy / Landlord"><span><strong>End of tenancy</strong><em>Landlords & agents</em></span></label>
+<label class="mfm-tile"><input type="radio" name="Service" value="Several jobs / Other"><span><strong>Several jobs</strong><em>Or something else</em></span></label>
+</div>
+<div class="mfm-error" id="err1"></div>
+</div>
+
+<div class="mfm-step" id="step2">
+<h2>Tell us about it</h2>
+<p class="mfm-help">A sentence or two is enough.</p>
+<label class="mfm-label" for="description">What's happening?</label>
+<textarea class="mfm-textarea" id="description" name="Job Description" placeholder="e.g. Kitchen tap dripping and a cupboard door hanging off"></textarea>
+<div class="mfm-note">Got photos? After you post, one tap sends them to us on WhatsApp.</div>
+<div class="mfm-error" id="err2"></div>
+</div>
+
+<div class="mfm-step" id="step3">
+<h2>Name your price</h2>
+<p class="mfm-help">What would you like to pay? We accept it or send a fair counter-offer within minutes (8am–8pm).</p>
+<div class="mfm-price"><b>£</b><input type="number" inputmode="numeric" min="1" step="1" name="Customer Price" id="price" placeholder="120"></div>
+<div class="mfm-chips" id="chips">
+<button type="button" class="mfm-chip" data-v="80">£80</button>
+<button type="button" class="mfm-chip" data-v="120">£120</button>
+<button type="button" class="mfm-chip" data-v="200">£200</button>
+<button type="button" class="mfm-chip" data-v="350">£350</button>
+</div>
+<label class="mfm-check"><input type="checkbox" name="Price Option" value="Not sure - please send me a quote" id="notsure">Not sure – just send me a quote</label>
+<div class="mfm-note">Minimum job £69. Nothing goes ahead until you agree the price.</div>
+<div class="mfm-error" id="err3"></div>
+</div>
+
+<div class="mfm-step" id="step4">
+<h2>Where and when?</h2>
+<label class="mfm-label" for="postcode">Postcode</label>
+<input class="mfm-input" type="text" name="Postcode" id="postcode" placeholder="e.g. SW6 2AB" autocomplete="postal-code">
+<span class="mfm-label">When suits you?</span>
+<div class="mfm-when">
+<label><input type="radio" name="When Needed" value="Today"><span>Today</span></label>
+<label><input type="radio" name="When Needed" value="Tomorrow"><span>Tomorrow</span></label>
+<label><input type="radio" name="When Needed" value="This week"><span>This week</span></label>
+<label><input type="radio" name="When Needed" value="Flexible" checked><span>Flexible</span></label>
+</div>
+<label class="mfm-label" for="name">Your name</label>
+<input class="mfm-input" type="text" name="Name" id="name" placeholder="First name" autocomplete="given-name">
+<label class="mfm-label" for="mobile">Mobile (we reply on WhatsApp)</label>
+<input class="mfm-input" type="tel" name="Mobile" id="mobile" placeholder="07…" autocomplete="tel">
+<label class="mfm-label" for="email">Email (optional)</label>
+<input class="mfm-input" type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email">
+<div class="mfm-note">We only use your details to reply about this job.</div>
+<div class="mfm-error" id="err4"></div>
+</div>
+
+</div>
+
+<div class="mfm-nav" id="nav">
+<button type="button" class="mfm-back" id="backBtn" style="display:none">Back</button>
+<button type="button" class="mfm-next" id="nextBtn">Continue</button>
+</div>
+</form>
+
+<div id="mfm-success">
+<div class="mfm-tick">✓</div>
+<h2 style="font-size:28px;margin:0 0 6px">Job posted!</h2>
+<p class="mfm-help">Keep your phone close – we reply within minutes (8am–8pm). You don't need to send it again.</p>
+<div class="mfm-track">
+<div><i class="on"></i><span><strong>Job received</strong><small>Just now</small></span></div>
+<div><i class="on"></i><span><strong>We reply on WhatsApp</strong><small>We accept your price or send a counter-offer</small></span></div>
+<div><i></i><span><strong>You agree a price and a time</strong><small>Nothing goes ahead without your OK</small></span></div>
+<div><i></i><span><strong>Job done, with photos</strong><small>12-month guarantee on our work</small></span></div>
+</div>
+<a class="mfm-green" id="okWa" href="https://wa.me/447446464688" target="_blank" rel="noopener">Send photos on WhatsApp</a>
+<a class="mfm-wa" href="https://myfixman.co.uk/" target="_top">Back to MyFixMan</a>
+</div>
+<div id="mfm-fallback" style="display:none;padding:26px 20px">
+<h2 style="font-size:28px;margin:0 0 6px">One last tap</h2>
+<p class="mfm-help">Our job form didn't go through just now. Tap below and your job is sent to us on WhatsApp – it's already written for you.</p>
+<a class="mfm-green" id="fbWa" href="https://wa.me/447446464688" target="_blank" rel="noopener">Send my job on WhatsApp</a>
+<a class="mfm-wa" href="tel:07446464688">Or call us: 07446 464688</a>
+</div>
+</div>
+
+<a class="mfm-wa" href="https://wa.me/447446464688?text=Hi%20MyFixMan%2C%20I%27d%20like%20to%20book%20a%20job.%20My%20postcode%20is%3A%20" target="_blank" rel="noopener">Prefer WhatsApp? Send your job there</a>
+<div class="mfm-trust"><span>Fully insured · £5m public liability</span><span>12-month guarantee</span><span>8am–8pm, 7 days</span></div>
+
+<div id="mfm-loading">Sending your job…</div>
+
+<script>
+(function(){
+var step=1;
+var labels=['','Step 1 of 4 · The job','Step 2 of 4 · Details','Step 3 of 4 · Your price','Step 4 of 4 · Where & when'];
+function el(id){return document.getElementById(id);}
+function err(n,msg){var e=el('err'+n);if(!msg){e.classList.remove('on');return;}e.textContent=msg;e.classList.add('on');}
+function show(n){
+step=n;
+document.querySelectorAll('.mfm-step').forEach(function(s){s.classList.remove('on');});
+el('step'+n).classList.add('on');
+document.querySelectorAll('#bars span').forEach(function(b,i){b.classList.toggle('on',i<n);});
+el('stepLabel').textContent=labels[n];
+el('backBtn').style.display=n>1?'block':'none';
+el('nextBtn').textContent=n===4?'Post my job':'Continue';
+try{el('mfm-app').scrollIntoView({behavior:'smooth',block:'start'});}catch(x){}
+}
+function valid(n){
+err(n,'');
+if(n===1&&!document.querySelector('input[name="Service"]:checked')){err(1,'Please tap the type of job.');return false;}
+if(n===2){
+if(el('description').value.trim().length<4){err(2,'Please tell us a little about the job.');return false;}
+}
+if(n===3){
+var p=el('price').value.trim();
+if(!p&&!el('notsure').checked){el('notsure').checked=true;}
+}
+if(n===4){
+if(el('postcode').value.trim().length<3){err(4,'Please add your postcode.');return false;}
+if(!el('name').value.trim()){err(4,'Please add your name.');return false;}
+if(el('mobile').value.replace(/\D/g,'').length<10){err(4,'Please add a mobile number so we can reply.');return false;}
+}
+return true;
+}
+document.querySelectorAll('.mfm-tile input').forEach(function(r){
+r.addEventListener('change',function(){err(1,'');setTimeout(function(){show(2);},180);});
+});
+document.querySelectorAll('#chips .mfm-chip').forEach(function(c){
+c.addEventListener('click',function(){
+document.querySelectorAll('#chips .mfm-chip').forEach(function(x){x.classList.remove('on');});
+c.classList.add('on');el('price').value=c.getAttribute('data-v');el('notsure').checked=false;
+});
+});
+el('price').addEventListener('input',function(){if(this.value){el('notsure').checked=false;}});
+el('notsure').addEventListener('change',function(){if(this.checked){el('price').value='';document.querySelectorAll('#chips .mfm-chip').forEach(function(x){x.classList.remove('on');});}});
+
+el('backBtn').addEventListener('click',function(){if(step>1){show(step-1);}});
+el('nextBtn').addEventListener('click',function(){
+if(!valid(step)){return;}
+if(step<4){show(step+1);return;}
+el('nextBtn').disabled=true;el('nextBtn').textContent='Sending…';
+el('mfm-loading').style.display='flex';
+var data={},fd=new FormData(el('mfm-form'));
+fd.forEach(function(v,k){if(k==='_next'||k==='_honey'||typeof v!=='string'){return;}data[k]=data[k]?data[k]+', '+v:v;});
+if(el('mfm-form').querySelector('input[name="_honey"]').value){showSuccess(data);return;}
+var done=false,timer=setTimeout(function(){if(!done){done=true;showFallback(data);}},20000);
+function ok(){if(done){return;}done=true;clearTimeout(timer);showSuccess(data);}
+function bad(){if(done){return;}done=true;clearTimeout(timer);showFallback(data);}
+function post(url,body){return fetch(url,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json();}).then(function(j){if(j&&(j.success===true||j.success==='true')){return true;}throw new Error('x');});}
+var w3={};for(var k in data){if(k.charAt(0)!=='_'){w3[k]=data[k];}}
+w3.access_key='f50392ec-e5c3-497c-9f1e-2ffb98ed894b';w3.subject='New MyFixMan job – name your price';w3.from_name='MyFixMan website';
+if(data['email']){w3.replyto=data['email'];}
+post('https://api.web3forms.com/submit',w3).then(ok).catch(function(){
+post('https://formsubmit.co/ajax/myfixmanone@gmail.com',data).then(ok).catch(bad);
+});
+});
+function jobText(d){
+return 'Hi MyFixMan, here is my job:\n'+
+'Job: '+(d['Service']||'')+'\n'+
+'Details: '+(d['Job Description']||'')+'\n'+
+'My price: '+(d['Customer Price']?'£'+d['Customer Price']:'Not sure - please quote')+'\n'+
+'Postcode: '+(d['Postcode']||'')+'\n'+
+'When: '+(d['When Needed']||'')+'\n'+
+'Name: '+(d['Name']||'')+'\n'+
+'Mobile: '+(d['Mobile']||'');
+}
+function finish(){
+el('mfm-loading').style.display='none';
+el('mfm-form').style.display='none';
+document.querySelector('.mfm-bars').style.display='none';
+try{el('mfm-app').scrollIntoView({behavior:'smooth',block:'start'});}catch(x){}
+}
+function showSuccess(d){
+finish();el('stepLabel').textContent='Done';
+el('okWa').href='https://wa.me/447446464688?text='+encodeURIComponent('Hi MyFixMan, I just posted a job ('+(d['Service']||'')+', '+(d['Postcode']||'')+'). Here are my photos:');
+el('mfm-success').style.display='block';
+}
+function showFallback(d){
+finish();el('stepLabel').textContent='Almost done';
+el('fbWa').href='https://wa.me/447446464688?text='+encodeURIComponent(jobText(d));
+el('mfm-fallback').style.display='block';
+}
+function successDetected(){
+try{if(new URLSearchParams(window.location.search).get('success')==='1'){return true;}}catch(x){}
+try{if(window.parent!==window&&new URLSearchParams(window.parent.location.search).get('success')==='1'){return true;}}catch(x){}
+try{if(document.referrer&&document.referrer.indexOf('success=1')>-1){return true;}}catch(x){}
+return false;
+}
+if(successDetected()){
+el('mfm-form').style.display='none';
+document.querySelector('.mfm-bars').style.display='none';
+el('stepLabel').textContent='Done';
+el('mfm-success').style.display='block';
+try{sessionStorage.removeItem('mfmPending');}catch(x){}
+}
+})();
+</script>
+</div>

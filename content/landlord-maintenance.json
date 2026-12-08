@@ -1,0 +1,65 @@
+{
+ "path": "/landlord-maintenance",
+ "title": "Landlord Maintenance London | Repairs Between Lets | MyFixMan",
+ "meta": "Repairs for London landlords: tenant call-outs, EICR remedial work and end-of-tenancy fixes. One contact for every trade, with photos and written quotes.",
+ "h1": "Property Maintenance for London Landlords",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Property Maintenance for London Landlords"
+  },
+  {
+   "t": "h4",
+   "html": "One contact for every repair in your rental"
+  },
+  {
+   "t": "p",
+   "html": "A tenant reports a leak on a Sunday. The check-out report lists a dozen small jobs. The electrical report comes back with remedial work. Normally that means finding a plumber, an electrician, a decorator and a handyman, and chasing each one. With MyFixMan you send everything to one contact, get one written quote, and we coordinate the trades. We work for landlords with one flat and for those with several properties across West, South West and Central London."
+  },
+  {
+   "t": "h4",
+   "html": "Tenant repairs, handled properly"
+  },
+  {
+   "t": "p",
+   "html": "Forward us your tenant's message, or let your tenant contact us directly once you have authorised it. We arrange access with the tenant, check the problem and send you photos with a written quote before any work starts. If you prefer, you can set a spending limit: jobs below it we simply fix and report back, and anything above it waits for your approval. Same-day and urgent repairs are possible 8am to 8pm, 7 days a week, when availability allows."
+  },
+  {
+   "t": "h4",
+   "html": "Turnaround between tenancies"
+  },
+  {
+   "t": "p",
+   "html": "Send us the check-out or inventory report and we will quote every item on it in one go: patching and repainting walls, resealing baths and showers, fixing doors, handles and blinds, replacing tired taps and fittings, repairing flooring and making good any damage. We do the work in the right order and send before and after photos, so the property is ready for photos, viewings and the next tenant as quickly as possible. Full details are on our <a href=\"/end-of-tenancy-repairs\">end of tenancy repairs</a> page."
+  },
+  {
+   "t": "h4",
+   "html": "Safety and compliance repairs"
+  },
+  {
+   "t": "p",
+   "html": "In England, landlords must have the electrical installation inspected and tested at least every 5 years, and any remedial work listed in the report must be done within 28 days. Our qualified, certified electricians can carry out that remedial work and give you written confirmation to pass on to your tenant and the council. We also fit and replace smoke and carbon monoxide alarms, and fix leaks and the causes of damp at the source. The Renters' Rights Act will also bring a Decent Homes Standard and Awaab's Law (deadlines for fixing damp and other serious hazards) to private rentals, with dates still being set. Keeping on top of repairs now protects your tenants, your property and your position. This is general information, not legal advice: check the latest GOV.UK guidance for your property."
+  },
+  {
+   "t": "h4",
+   "html": "Clear quotes, photos and payment"
+  },
+  {
+   "t": "p",
+   "html": "Every job is quoted in writing with a clear scope before work starts. Small jobs are paid on completion; for larger projects we take 50% on acceptance and 50% on completion. You receive photos of the finished work for your records. MyFixMan is fully insured with £5 million public liability cover."
+  },
+  {
+   "t": "h4",
+   "html": "Get in touch"
+  },
+  {
+   "t": "p",
+   "html": "Send your job list, report or tenant's message on WhatsApp to 07446 464688, or email <a href=\"mailto:myfixmanone@gmail.com\">myfixmanone@gmail.com</a>. We cover Westminster, Pimlico, Mayfair, Belgravia, Chelsea, Kensington, Fulham, Battersea, Wandsworth, Putney, Wimbledon and Richmond. If you live abroad, see how we look after properties for <a href=\"/overseas-property-owners\">overseas owners</a>. If you have a long list of jobs, see how we handle <a href=\"/multiple-home-repairs\">multiple home repairs</a> in one visit."
+  },
+  {
+   "t": "cta",
+   "href": "https://wa.me/447446464688",
+   "text": "WhatsApp for a quote"
+  }
+ ]
+}

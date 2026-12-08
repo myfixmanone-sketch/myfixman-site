@@ -1,0 +1,65 @@
+{
+ "path": "/socket-stopped-working",
+ "title": "Socket Stopped Working? What To Check | London | MyFixMan",
+ "meta": "A plug socket gone dead? How to check the trip switch safely, spot warning signs and know when to call an electrician. Chelsea, Kensington & West London.",
+ "h1": "Plug Socket Stopped Working? What To Check First",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Plug Socket Stopped Working? What To Check First"
+  },
+  {
+   "t": "h4",
+   "html": "First, stop using it and check for warning signs"
+  },
+  {
+   "t": "p",
+   "html": "Unplug whatever was in the socket and leave it unused for now. Look and sniff first. A burning smell, brown or black marks around the holes, a cracked faceplate, buzzing or crackling, or a socket that feels warm are all signs of overheating. If you notice any of these, switch that circuit off at the consumer unit (fuse box) with dry hands and have an electrician look at it. Never open a socket, and never use one that is wet."
+  },
+  {
+   "t": "h4",
+   "html": "Finding the cause"
+  },
+  {
+   "t": "p",
+   "html": "Work out how much has stopped. Plug a lamp you know works into the dead socket, then into others nearby. If the lamp lights but your kettle still won't, the problem is the appliance or the fuse in its plug. If only one socket is dead, the fault is probably in that socket or its wiring. If a whole room has lost power, a protective switch in the consumer unit has most likely turned off. If nothing in the home works, ask a neighbour whether they have power: a wider power cut can be reported free on 105, the national number for your local electricity network."
+  },
+  {
+   "t": "h4",
+   "html": "What is safe to check yourself"
+  },
+  {
+   "t": "p",
+   "html": "Open the consumer unit cover and look for a switch in the down or off position. Most modern boards have RCDs, which cut the power when they detect electricity leaking to earth, plus a smaller circuit breaker for each circuit. Unplug everything on the affected sockets, then push the switch firmly back up once. If it stays on, plug appliances back in one at a time; if it trips as a particular one goes in, stop using that appliance until it has been checked. If the switch won't stay on with everything unplugged, leave it off and book an electrician. Leave older boards with rewirable fuses to a qualified electrician."
+  },
+  {
+   "t": "h4",
+   "html": "Flats, tenants and landlords"
+  },
+  {
+   "t": "p",
+   "html": "In most flats the consumer unit is inside your own front door, often in a hallway cupboard. Lighting and power in shared corridors belong to the building, so report faults there to the managing agent. Tenants: let your landlord or agent know by email or message, attaching a photo of the socket and the consumer unit, and don't arrange electrical repairs yourself unless they agree. <a href=\"/landlord-maintenance\">Landlords in England</a> must keep the electrical installation safe and in working order, and privately rented homes need it inspected and tested by a qualified person at least every five years."
+  },
+  {
+   "t": "h4",
+   "html": "Next steps: note what happened"
+  },
+  {
+   "t": "p",
+   "html": "Before the electrician visits, note when the socket stopped, what was plugged in, whether anything tripped, and whether there has been recent drilling, a leak or a new appliance nearby. Photograph the socket and the consumer unit with its labels. Water from <a href=\"/ceiling-water-leak\">a leak above</a> can reach wiring, so if a socket failed after a leak, keep that circuit switched off until it has been checked."
+  },
+  {
+   "t": "h4",
+   "html": "How MyFixMan puts it right"
+  },
+  {
+   "t": "p",
+   "html": "Socket faults are handled by qualified, certified electricians. They test the circuit, find out why the power has gone and explain the fix, whether that is a new socket, repairing damaged wiring or an appliance that is tripping the circuit. You get a written quote before any work starts, and nothing extra is done without your approval. Our minimum call-out charge is £69, our workmanship comes with a 12-month guarantee, and we are fully insured with £5 million public liability cover. If the fault has left scorched paint, cracked plaster or old drill holes, we can make good the wall and redecorate too, so one contact covers the whole job. Our hours are 8am to 8pm, seven days a week, across Chelsea, Kensington, Fulham, Battersea, Wandsworth, Putney and nearby areas. Send a photo and your postcode on WhatsApp (07446 464688) or through our <a href=\"/get-help\">Get Help page</a>."
+  },
+  {
+   "t": "cta",
+   "href": "https://wa.me/447446464688",
+   "text": "WhatsApp for a quote"
+  }
+ ]
+}
