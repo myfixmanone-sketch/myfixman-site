@@ -70,6 +70,9 @@ NAV = [
         ("Wandsworth", "/home-repairs-wandsworth"), ("Putney", "/property-services-putney"),
         ("Wimbledon", "/wimbledon-handyman"), ("Richmond", "/richmond-property-service"),
     ]),
+    # Price guides: the daily price-page task appends ("<label>", "/<slug>") here.
+    ("Prices", [
+    ]),
     ("Guides", [
         ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
         ("Dripping tap", "/dripping-tap"), ("Toilet keeps running", "/toilet-keeps-running"),
@@ -176,11 +179,11 @@ def header():
     menus = "".join(
         f'<details><summary>{esc(name)}</summary><div class="menu">'
         + "".join(f'<a href="{href}">{esc(label)}</a>' for label, href in items)
-        + "</div></details>" for name, items in NAV)
+        + "</div></details>" for name, items in NAV if items)
     mob = "".join(
         f'<details><summary>{esc(name)}</summary>'
         + "".join(f'<a href="{href}">{esc(label)}</a>' for label, href in items)
-        + "</details>" for name, items in NAV)
+        + "</details>" for name, items in NAV if items)
     return f"""<div class="topbar">Name your price · Reply in minutes, 8am–8pm · 12-month guarantee · <a href="tel:{TEL}">{PHONE}</a></div>
 <header class="site"><div class="wrap hdr">
 <a class="logo" href="/" aria-label="MyFixMan home">My<b>Fix</b>Man</a>
@@ -192,7 +195,7 @@ def header():
 def footer():
     cols = "".join(
         f"<div><h4>{esc(name)}</h4><ul>" + "".join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href in items) + "</ul></div>"
-        for name, items in NAV)
+        for name, items in NAV if items)
     return f"""<footer class="site"><div class="wrap"><div class="cols">
 <div><h4>MyFixMan</h4><ul><li><a href="tel:{TEL}">{PHONE}</a></li><li><a href="{WA}">WhatsApp us</a></li><li><a href="mailto:myfixmanone@gmail.com">myfixmanone@gmail.com</a></li><li><a href="/get-help">Get a quote</a></li><li><a href="/about-myfixman">About us</a></li></ul><p>8am–8pm, 7 days</p></div>
 {cols}</div>
