@@ -280,18 +280,20 @@ def build():
             rest_html = render_blocks(blocks[1:] if first["t"] == "h1" else blocks)
             h1 = first["html"] if first["t"] == "h1" else esc(d["h1"])
             body = f'<div class="wrap content"><h1>{h1}</h1>{img}{rest_html}{QUOTE_CARD}</div>'
-        out_dir = DIST if path == "/" else DIST / path.strip("/")
-        out_dir.mkdir(parents=True, exist_ok=True)
-        (out_dir / "index.html").write_text(doc(path, title, d["meta"], body))
+        # /slug.html: GitHub Pages serves /slug from it with a 200 (a folder would 301 to /slug/,
+        # which wouldn't match the canonical URL without the slash).
+        out_file = DIST / "index.html" if path == "/" else DIST / (path.strip("/") + ".html")
+        out_file.parent.mkdir(parents=True, exist_ok=True)
+        out_file.write_text(doc(path, title, d["meta"], body))
         paths.append(path)
     # 404 page
     (DIST / "404.html").write_text(doc("/404", "Page not found | MyFixMan", "Page not found.",
         f'<div class="wrap content"><h1>Sorry, that page has moved</h1><p>Tell us what needs fixing and we will reply within minutes, 8am–8pm.</p><p><a class="btn" href="/get-help">Post your job</a></p></div>'))
     # GitHub Pages can't send 301s: also write meta-refresh pages for the old URLs.
     for old_path, target in (("/landlords", "/landlord-maintenance"), ("/ols/products", "/")):
-        d_ = DIST / old_path.strip("/")
-        d_.mkdir(parents=True, exist_ok=True)
-        (d_ / "index.html").write_text(f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Moved | MyFixMan</title><link rel="canonical" href="{page_url(target)}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={target}"></head><body><p>This page has moved: <a href="{target}">continue</a>.</p></body></html>')
+        f_ = DIST / (old_path.strip("/") + ".html")
+        f_.parent.mkdir(parents=True, exist_ok=True)
+        f_.write_text(f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Moved | MyFixMan</title><link rel="canonical" href="{page_url(target)}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={target}"></head><body><p>This page has moved: <a href="{target}">continue</a>.</p></body></html>')
     (DIST / "CNAME").write_text("myfixman.co.uk\n")
     (DIST / ".nojekyll").write_text("")
     # redirects (Cloudflare Pages _redirects, real 301s)
