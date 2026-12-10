@@ -73,6 +73,7 @@ NAV = [
     # Price guides: the daily price-page task appends ("<label>", "/<slug>") here.
     ("Prices", [
         ("Handyman cost in London", "/handyman-cost-london"),
+        ("Plumber cost in London", "/plumber-cost-london"),
     ]),
     ("Guides", [
         ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
