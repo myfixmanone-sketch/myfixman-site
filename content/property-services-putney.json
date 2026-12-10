@@ -1,12 +1,12 @@
 {
  "path": "/property-services-putney",
- "title": "Handyman & Property Repairs Putney | MyFixMan",
+ "title": "Handyman Putney SW15 | Property Maintenance | MyFixMan",
  "meta": "Need home repairs in Putney? MyFixMan provides handyman, plumbing, electrical, decorating, maintenance and refurbishment services. Tell us what needs fixing.",
- "h1": "Property Services & Home Repairs in Putney",
+ "h1": "Handyman & Property Maintenance in Putney",
  "blocks": [
   {
    "t": "h1",
-   "html": "Property Services &amp; Home Repairs in Putney"
+   "html": "Handyman &amp; Property Maintenance in Putney"
   },
   {
    "t": "h4",
@@ -26,23 +26,68 @@
   },
   {
    "t": "p",
+   "html": "<strong>Deodar Road and the Charlwood Road villas</strong>"
+  },
+  {
+   "t": "p",
+   "html": "Several of Putney's quieter streets sit inside Wandsworth conservation areas. On Deodar Road, the gabled red-brick houses put up in the years just after 1896 have timber sash or casement windows, and their rear gardens run down to the Thames; the council's appraisal notes they are the only houses in the borough with that relationship to the river. A short walk south, the Charlwood Road and Lifford Street area keeps semi-detached villas from the mid-1800s next to later Victorian terraces, many with canted bays and sliding sashes. In homes like these we ease and re-cord sticking sashes rather than replacing them, mend original joinery where it can be saved, use materials that let older solid walls breathe, and flag any outside change that might need Wandsworth Council's consent before we quote."
+  },
+  {
+   "t": "p",
    "html": "<strong>Common jobs we handle in Putney</strong>"
   },
   {
    "t": "p",
-   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • door and sash window adjustments • ceiling and wall repairs after leaks • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
+   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • <a href=\"/sash-window-stuck\">door and sash window adjustments</a> • <a href=\"/ceiling-water-leak\">ceiling and wall repairs after leaks</a> • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
   },
   {
    "t": "p",
-   "html": "<strong>For landlords, agents and owners who live elsewhere</strong>"
+   "html": "<a href=\"/landlord-maintenance\"><strong>For landlords, agents and owners who live elsewhere</strong></a>"
   },
   {
    "t": "p",
    "html": "We can collect keys or meet tenants, send photos before and after, and coordinate several trades in one visit. Send a photo or your job list on WhatsApp to 07446 464688 for a clear written quote."
   },
   {
+   "t": "h2",
+   "html": "Putney: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "What does a visit cost in Putney?"
+  },
+  {
    "t": "p",
-   "html": "<strong>GET A FREE QUOTE →</strong>"
+   "html": "Every visit carries a £69 minimum call-out, confirmed before we book you in. Larger jobs get a written quote first, and nothing extra is done unless you approve it. For typical costs across London, see our <a href=\"/handyman-cost-london\">handyman price guide</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Do you cover Roehampton and Putney Heath?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. We cover the whole SW15 postcode, including East and West Putney, Putney Heath and Roehampton. Not sure about your street? Send your postcode and we'll confirm."
+  },
+  {
+   "t": "h3",
+   "html": "My house is in a conservation area. Can you still help?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. In an unlisted house, most repairs inside need no permission, but changing windows, doors or the front of the building can. We point out anything that might need consent before quoting, and where an original feature can be repaired we say so."
+  },
+  {
+   "t": "h3",
+   "html": "Can I suggest my own price?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Send us the job and your budget, and we'll either agree to it or come back with a different figure and the reason for it, usually within minutes between 8am and 8pm."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Get a free quote"
   }
  ]
 }
