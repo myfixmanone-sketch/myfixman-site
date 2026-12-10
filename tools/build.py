@@ -75,6 +75,7 @@ NAV = [
         ("Handyman cost in London", "/handyman-cost-london"),
         ("Plumber cost in London", "/plumber-cost-london"),
         ("Electrician cost in London", "/electrician-cost-london"),
+        ("Painter cost in London", "/painter-cost-london"),
     ]),
     ("Guides", [
         ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
