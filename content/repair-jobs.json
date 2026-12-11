@@ -66,6 +66,10 @@
   },
   {
    "t": "li",
+   "html": "<a href=\"/lights-flickering\">Lights flickering</a>"
+  },
+  {
+   "t": "li",
    "html": "<a href=\"/multiple-home-repairs\">Several repairs in one property</a>"
   },
   {
