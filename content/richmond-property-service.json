@@ -1,12 +1,12 @@
 {
  "path": "/richmond-property-service",
- "title": "Property Maintenance Richmond | Handyman & Repairs | MyFixMan",
+ "title": "Handyman Richmond TW9 | Property Maintenance | MyFixMan",
  "meta": "Need property repairs in Richmond? MyFixMan provides handyman, plumbing, electrical, decorating, maintenance and refurbishment services across Richmond.",
- "h1": "Property Repairs & Maintenance in Richmond",
+ "h1": "Handyman & Property Maintenance in Richmond",
  "blocks": [
   {
    "t": "h1",
-   "html": "Property Repairs &amp; Maintenance in Richmond"
+   "html": "Handyman &amp; Property Maintenance in Richmond"
   },
   {
    "t": "h4",
@@ -26,19 +26,63 @@
   },
   {
    "t": "p",
+   "html": "<strong>Richmond Hill, the Green and their brick terraces</strong>"
+  },
+  {
+   "t": "p",
+   "html": "Much of central Richmond lies within the borough's conservation areas. The Richmond Hill conservation area, first designated in 1969, is built mainly in stock brick, with painted timber sash windows and slate roofs, and a few stucco-fronted groups such as the Italianate terrace at 28–40 Richmond Hill. Down by Richmond Green, early Georgian houses including the Grade I listed Maids of Honour Row sit alongside houses from later periods. The council's 2023 appraisal of Richmond Hill lists uPVC replacement windows, oversized dormers and lost front boundaries among the changes it flags as harming the area. That shapes how we work here: we overhaul tired timber sashes before anyone talks about new windows, patch old plaster with materials that suit it, match paint on joinery and railings, and raise anything on the outside of the house that may need consent from Richmond upon Thames Council before we price it."
+  },
+  {
+   "t": "p",
    "html": "<strong>Common jobs we handle in Richmond</strong>"
   },
   {
    "t": "p",
-   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • door and sash window adjustments • ceiling and wall repairs after leaks • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
+   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • <a href=\"/sash-window-stuck\">door and sash window adjustments</a> • <a href=\"/ceiling-water-leak\">ceiling and wall repairs after leaks</a> • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
   },
   {
    "t": "p",
-   "html": "<strong>For landlords, agents and owners who live elsewhere</strong>"
+   "html": "<a href=\"/landlord-maintenance\"><strong>For landlords, agents and owners who live elsewhere</strong></a>"
   },
   {
    "t": "p",
    "html": "We can collect keys or meet tenants, send photos before and after, and coordinate several trades in one visit. Send a photo or your job list on WhatsApp to 07446 464688 for a clear written quote."
+  },
+  {
+   "t": "h2",
+   "html": "Richmond: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "How much is a call-out in Richmond?"
+  },
+  {
+   "t": "p",
+   "html": "Our minimum charge for any visit is £69, and you'll know that figure before we arrange a time. Anything larger gets a written quote ahead of the work, and nothing is added without your say-so. Typical London costs are in our <a href=\"/handyman-cost-london\">handyman price guide</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Which parts of Richmond do you cover?"
+  },
+  {
+   "t": "p",
+   "html": "TW9 and TW10, which takes in Kew, North Sheen, Richmond Hill, Ham and Petersham, and we also cover East Sheen. Give us your postcode with the job and we'll tell you when we can come."
+  },
+  {
+   "t": "h3",
+   "html": "Can you work on a listed house?"
+  },
+  {
+   "t": "p",
+   "html": "Yes, with care. Listed building consent can apply to inside work as well as outside, so we ask whether your home is listed when you first get in touch. Where consent may be needed, we tell you before quoting and leave the application to you or your architect."
+  },
+  {
+   "t": "h3",
+   "html": "I rent my home. Can I book a repair myself?"
+  },
+  {
+   "t": "p",
+   "html": "You can send us the details, but please get your landlord's or letting agent's agreement first, as they usually pay for and sign off repairs. We're happy to send the quote straight to them."
   },
   {
    "t": "cta",
