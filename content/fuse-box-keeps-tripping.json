@@ -1,0 +1,157 @@
+{
+ "path": "/fuse-box-keeps-tripping",
+ "title": "Fuse Box Keeps Tripping? Causes and What to Do | MyFixMan",
+ "meta": "Fuse box or RCD keeps tripping? Read what the pattern tells you, the safe checks to try, when to call an electrician and how it gets fixed. West London.",
+ "h1": "Fuse Box Keeps Tripping? Finding the Cause Safely",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Fuse Box Keeps Tripping? Finding the Cause Safely"
+  },
+  {
+   "t": "p",
+   "html": "When a switch in your consumer unit (most people still call it the fuse box) flips down again and again, it is doing its job: cutting the power because something on that circuit isn't right. The pattern of the trips usually points to why."
+  },
+  {
+   "t": "h2",
+   "html": "Which switch is tripping?"
+  },
+  {
+   "t": "p",
+   "html": "Open the cover and look for the switch that has dropped. Modern boards have up to three kinds:"
+  },
+  {
+   "t": "li",
+   "html": "<strong>An RCD</strong> (often wider, with a small T or Test button) watches for electricity leaking to earth and switches off in a fraction of a second to protect people from shock. One RCD often covers several circuits."
+  },
+  {
+   "t": "li",
+   "html": "<strong>A circuit breaker (MCB)</strong>, one per circuit that reacts to overloading or a short circuit."
+  },
+  {
+   "t": "li",
+   "html": "<strong>An RCBO</strong> does both jobs for a single circuit, so only that circuit goes off."
+  },
+  {
+   "t": "p",
+   "html": "Older boards with pull-out rewirable fuses have none of this protection. If yours looks like that, leave it alone and ask an electrician to inspect it."
+  },
+  {
+   "t": "h2",
+   "html": "Reading the pattern"
+  },
+  {
+   "t": "li",
+   "html": "<strong>It trips the moment you push it back up,</strong> even with everything unplugged. That suggests a fault in the fixed wiring or a fitting on that circuit. Leave it off."
+  },
+  {
+   "t": "li",
+   "html": "<strong>It trips when one appliance runs,</strong> such as the washing machine mid-cycle, the kettle or an immersion heater. A worn heating element or damaged lead is a common culprit."
+  },
+  {
+   "t": "li",
+   "html": "<strong>It trips when it rains or on damp mornings.</strong> Moisture in an outdoor socket, garden light or a bathroom fitting can let current leak to earth."
+  },
+  {
+   "t": "li",
+   "html": "<strong>A breaker trips when lots is switched on together,</strong> for example heaters, the oven and the tumble dryer at once. That points to overloading the circuit."
+  },
+  {
+   "t": "li",
+   "html": "<strong>It trips at random, or overnight.</strong> Look for anything on a timer; on older installations, small leakages from many devices can add up."
+  },
+  {
+   "t": "h2",
+   "html": "Checks you can safely do"
+  },
+  {
+   "t": "p",
+   "html": "Use dry hands and don't remove any covers or screws from the board. Unplug everything on the affected circuits, then push the tripped switch firmly up once. If it holds, plug appliances back in one by one. When the trip returns, the last item connected is the likely cause: keep it unplugged and have it checked or replaced."
+  },
+  {
+   "t": "p",
+   "html": "If the trips line up with wet weather, switch off and stop using outdoor sockets and garden lighting until they have been looked at. Never plug one extension lead into another. Press the RCD's test button now and then: if it doesn't switch off, have it replaced. If no switch has dropped and neighbours are dark too, it's a power cut: call 105."
+  },
+  {
+   "t": "h2",
+   "html": "When to stop and call an electrician"
+  },
+  {
+   "t": "p",
+   "html": "Leave the circuit off and get it tested if any of these apply:"
+  },
+  {
+   "t": "li",
+   "html": "the switch won't stay up with every appliance unplugged"
+  },
+  {
+   "t": "li",
+   "html": "you smell burning, hear buzzing from the board, or see scorch marks on a socket or plug"
+  },
+  {
+   "t": "li",
+   "html": "tripping began after a leak, drilling into a wall or new fixings"
+  },
+  {
+   "t": "li",
+   "html": "the board has rewirable fuses, or the same switch has tripped several times this week"
+  },
+  {
+   "t": "p",
+   "html": "Never hold a switch up, tape it in place or fit a bigger fuse to stop the tripping. That defeats the protection against shocks and fires. If water is involved, read our page on <a href=\"/ceiling-water-leak\">a leak coming through the ceiling</a> first."
+  },
+  {
+   "t": "h2",
+   "html": "What the fix usually involves"
+  },
+  {
+   "t": "p",
+   "html": "At MyFixMan, <a href=\"/electrical\">electrical work</a> is done only by qualified, certified electricians. They start with tests such as insulation resistance testing to pinpoint which circuit, cable or fitting is leaking. Typical outcomes are replacing a faulty appliance connection or outdoor fitting, drying out and resealing a damp accessory, repairing a damaged cable, or splitting circuits so one fault doesn't take everything down. An old board may need upgrading; the electrician explains why before you decide."
+  },
+  {
+   "t": "p",
+   "html": "Tenants should report repeated tripping to the landlord or agent rather than arranging electrical repairs themselves. Landlords can add it to a <a href=\"/landlord-maintenance\">planned maintenance visit</a>."
+  },
+  {
+   "t": "h2",
+   "html": "Questions people ask"
+  },
+  {
+   "t": "h3",
+   "html": "Is it safe to keep resetting the trip switch?"
+  },
+  {
+   "t": "p",
+   "html": "One reset after unplugging everything is fine. Repeated resets without finding the cause are not: the trip is a warning."
+  },
+  {
+   "t": "h3",
+   "html": "What will it cost to sort out?"
+  },
+  {
+   "t": "p",
+   "html": "That depends on what the tests find, so you receive a written price before any repair. Every job has a £69 minimum, booking is free and no VAT is added as we aren't VAT-registered. Our <a href=\"/electrician-cost-london\">London electrician price guide</a> covers what affects the bill."
+  },
+  {
+   "t": "h3",
+   "html": "Can you make good any damage at the same time?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Patching plaster around a replaced socket or repainting after a cable repair can sit on the same quote."
+  },
+  {
+   "t": "h2",
+   "html": "Getting it booked"
+  },
+  {
+   "t": "p",
+   "html": "Tell us your postcode, which switch trips, when it happens, and send a photo of the board with its labels. Say what you would pay and we come back fast, any day from 8am to 8pm, agreeing to it or proposing another figure. Work only begins once you approve the written price. Our workmanship carries a 12-month guarantee, our £5 million public liability policy means we are fully insured, and MyFixMan holds a 5.0 Google rating. Browse other <a href=\"/repair-jobs\">repairs we handle</a>."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Post your job and name your price"
+  }
+ ]
+}
