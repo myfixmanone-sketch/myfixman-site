@@ -78,6 +78,7 @@ NAV = [
         ("Electrician cost in London", "/electrician-cost-london"),
         ("Painter cost in London", "/painter-cost-london"),
         ("End of tenancy repair costs", "/end-tenancy-repair-cost"),
+        ("Bathroom refit cost in London", "/bathroom-refit-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
