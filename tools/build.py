@@ -6,6 +6,7 @@ Usage:
 """
 import html
 import json
+from urllib.parse import quote
 import os
 import re
 import shutil
@@ -116,6 +117,17 @@ nav.main .menu a:hover{background:var(--soft)}
 .hero h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 0 14px;letter-spacing:-.5px}
 .hero p{font-size:19px;max-width:720px;color:#DCE3F7;margin:0 0 22px}
 .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.sr{position:absolute;left:-9999px}
+.jobbox{display:flex;gap:10px;flex-wrap:wrap;background:#fff;border-radius:18px;padding:10px;max-width:720px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.jobbox input{flex:1 1 260px;border:0;font:inherit;font-size:18px;padding:12px 10px;color:var(--navy);min-width:0}
+.jobbox input:focus{outline:2px solid var(--orange);border-radius:10px}
+.jobbox .btn{flex:0 0 auto}
+.card .jobbox{box-shadow:none;border:1.5px solid var(--line)}
+.popular{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;max-width:760px}
+.popular a{font-size:14px;padding:7px 13px;border-radius:999px;text-decoration:none;font-weight:600;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.card .popular a{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.hero .small{font-size:15px;margin:14px 0 0;color:#C9D2EE}
+.hero .small a{color:#fff}
 .trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:14px;color:#C9D2EE}
 main .content{padding:36px 0 56px}
 .content h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;color:var(--navy);margin:0 0 18px}
@@ -144,6 +156,7 @@ footer.site ul{list-style:none;padding:0;margin:0}footer.site li{margin:4px 0}
  .mbar a{flex:1;text-align:center;padding:12px 6px;border-radius:12px;font-weight:800;text-decoration:none;font-size:15px}
  .mbar .call{background:var(--soft);color:var(--navy)}.mbar .wa{background:var(--green-btn);color:#fff}.mbar .post{background:var(--orange-btn);color:#fff}
  .mobnav{display:block}
+ .jobbox .btn{flex:1 1 100%}
  header.site{position:static}
  .mobnav details details summary{padding-left:32px;font-weight:600}
  .mobnav details details a{padding-left:48px}
@@ -170,6 +183,11 @@ def jsonld():
         "telephone": TEL,
         "email": "myfixmanone@gmail.com",
         "slogan": "One call. Every trade. Everything fixed.",
+        "description": "London multi-trade property repairs: handyman, plumbing, electrical, painting and decorating, plastering, flooring, bathroom and kitchen work, end-of-tenancy and landlord maintenance. Customers name their price; written price before work; 12-month workmanship guarantee.",
+        "priceRange": "From £69",
+        "currenciesAccepted": "GBP",
+        "knowsAbout": ["Handyman services", "Plumbing repairs", "Electrical repairs", "Painting and decorating", "Plastering", "Flooring", "Bathroom renovation", "Kitchen renovation", "Property maintenance", "End of tenancy repairs", "Landlord maintenance"],
+        "sameAs": ["https://nextdoor.co.uk/page/2doo4you"],
         "areaServed": ["Chelsea", "Kensington", "Belgravia", "Knightsbridge", "Mayfair", "Westminster", "Pimlico",
                        "Notting Hill", "Holland Park", "Fulham", "Battersea", "Wandsworth", "Putney", "Wimbledon", "Richmond"],
         "openingHoursSpecification": [{
@@ -178,6 +196,37 @@ def jsonld():
             "opens": "08:00", "closes": "20:00"}],
     }
     return json.dumps(data, ensure_ascii=False)
+
+
+def strip_tags(h):
+    return html.unescape(re.sub(r"<[^>]+>", "", h)).strip()
+
+
+def page_schema(path, title, meta, blocks):
+    """WebPage (+ FAQPage when the page has question headings) for search engines and AI answers."""
+    graph = [{"@type": "WebPage", "@id": page_url(path) + "#page", "url": page_url(path),
+              "name": title, "description": meta, "inLanguage": "en-GB",
+              "isPartOf": {"@type": "WebSite", "@id": SITE + "/#site", "name": "MyFixMan", "url": SITE + "/"},
+              "about": {"@id": SITE + "/#business"}, "publisher": {"@id": SITE + "/#business"},
+              "dateModified": date.today().isoformat()}]
+    faqs, i = [], 0
+    while i < len(blocks):
+        b = blocks[i]
+        if b["t"] in ("h3", "h4") and strip_tags(b["html"]).endswith("?"):
+            ans, j = [], i + 1
+            while j < len(blocks) and blocks[j]["t"] in ("p", "li"):
+                ans.append(strip_tags(blocks[j]["html"]))
+                j += 1
+            if ans:
+                faqs.append({"@type": "Question", "name": strip_tags(b["html"]),
+                             "acceptedAnswer": {"@type": "Answer", "text": " ".join(ans)}})
+            i = j
+            continue
+        i += 1
+    if len(faqs) >= 2:
+        graph.append({"@type": "FAQPage", "@id": page_url(path) + "#faq", "mainEntity": faqs})
+    data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{data}</script>'
 
 
 def header():
@@ -217,7 +266,7 @@ def doc(path, title, meta, body, extra_head=""):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(meta)}"><meta property="og:url" content="{page_url(path)}"><meta property="og:type" content="website">
 <style>{CSS}</style>
 <script type="application/ld+json">{jsonld()}</script>{extra_head}
-</head><body>{header()}<main>{body}</main>{footer()}</body></html>"""
+</head><body>{header()}<main>{body}</main>{footer()}<script>try{{if(!sessionStorage.getItem('mfmLanding')){{var r=document.referrer,h='';try{{h=r?new URL(r).hostname:'';}}catch(e){{}}if(h!==location.hostname){{sessionStorage.setItem('mfmLanding',location.pathname+(h?' from '+h:' (direct)'));}}}}}}catch(e){{}}</script></body></html>"""
 
 
 def render_blocks(blocks, skip_first_h1=False):
@@ -248,9 +297,58 @@ def render_blocks(blocks, skip_first_h1=False):
     return "\n".join(out)
 
 
+POPULAR = [("TV mounting", "Mount my TV on the wall"), ("Leaking tap", "Fix a leaking tap"),
+           ("Socket not working", "Socket stopped working"), ("Paint a room", "Paint a room"),
+           ("Shelves & pictures", "Put up shelves and pictures"), ("Door won't close", "Door won't close properly"),
+           ("Flat-pack assembly", "Assemble flat-pack furniture"), ("End of tenancy repairs", "End of tenancy repairs")]
+
+
+def jobbox(heading_id="job"):
+    chips = "".join(f'<a href="/get-help?job={quote(q)}">{esc(lbl)}</a>' for lbl, q in POPULAR)
+    return (f'<form class="jobbox" action="/get-help" method="get">'
+            f'<label for="{heading_id}" class="sr">What do you need done?</label>'
+            f'<input id="{heading_id}" name="job" type="text" maxlength="200" autocomplete="off" '
+            f'placeholder="What do you need done?">'
+            f'<button class="btn" type="submit">Get a price</button></form>'
+            f'<div class="popular">{chips}</div>')
+
+
 QUOTE_CARD = f"""<div class="card"><h2>Name your price for this job</h2>
 <p>Tell us what needs doing and what you'd like to pay. We reply within minutes, 8am–8pm, 7 days: we accept your price or send a counter-offer with the reason. Nothing goes ahead until you agree.</p>
-<p><a class="btn" href="/get-help">Post your job</a> &nbsp; <a class="btn wa" href="{WA}">WhatsApp {PHONE}</a></p></div>"""
+{jobbox("job2")}
+<p style="margin-top:16px">Prefer to talk? <a href="tel:{TEL}">Call {PHONE}</a> or <a href="{WA}">WhatsApp us</a>.</p></div>"""
+
+
+INDEXNOW_KEY = "7f3c9a1e5b2d4c6e8a0f1b3d5e7c9a2b"
+
+
+def llms_txt(pages):
+    groups = {"Services": [], "Prices": [], "Repair jobs and problems": [], "Areas": [], "Landlords and agents": [], "Other": []}
+    nav_group = {}
+    for name, items in NAV:
+        for _, href in items:
+            nav_group[href] = name
+    for path, title, meta in sorted(pages):
+        if path in ("/", "/get-help"):
+            continue
+        g = nav_group.get(path, "Repair jobs and problems")
+        g = {"Guides": "Repair jobs and problems"}.get(g, g)
+        groups.setdefault(g, []).append(f"- [{title}]({page_url(path)}): {meta}")
+    out = ["# MyFixMan", "",
+           "> MyFixMan Ltd is a London multi-trade property repairs business (company no. 17474214, England and Wales) covering West and South-West London: "
+           "Chelsea, Kensington, Belgravia, Knightsbridge, South Kensington, Holland Park, Notting Hill, Westminster, Pimlico, Mayfair, Fulham, Battersea, Wandsworth, Putney, Wimbledon and Richmond.",
+           "",
+           "Key facts (for accurate answers):",
+           "- One point of contact for handyman, plumbing, electrical, painting and decorating, plastering, flooring, bathroom, kitchen, end-of-tenancy and landlord maintenance work.",
+           "- Customers post a job and name their price at https://myfixman.co.uk/get-help; MyFixMan replies within minutes, 8am–8pm, 7 days, accepting the price or sending a counter-offer.",
+           "- Minimum job £69. Not VAT-registered. No booking fee. Written price before any work; nothing goes ahead until the customer agrees.",
+           "- 12-month workmanship guarantee. Fully insured with £5 million public liability cover. Electrical work by qualified, certified electricians.",
+           "- Does not do gas or boiler work and does not offer a 24-hour emergency service.",
+           f"- Phone/WhatsApp {PHONE}, email myfixmanone@gmail.com.", ""]
+    for g, lines in groups.items():
+        if lines:
+            out += [f"## {g}", ""] + lines + [""]
+    return "\n".join(out)
 
 
 def build():
@@ -260,6 +358,7 @@ def build():
     shutil.copytree(ROOT / "assets", DIST / "assets")
     app = (ROOT / "tools" / "get-help-app.html").read_text()
     paths = []
+    pages_info = []
     for f in sorted(CONTENT.glob("*.json")):
         d = json.loads(f.read_text())
         path = d["path"]
@@ -271,7 +370,8 @@ def build():
             sub = re.sub(r"</?strong>", "", blocks[1]["html"]) if len(blocks) > 1 and blocks[1]["t"] == "p" else ""
             rest = blocks[3:] if len(blocks) > 2 and blocks[2]["t"] == "cta" else blocks[2:]
             body = f"""<section class="hero"><div class="wrap"><h1>{h1}</h1><p>{sub}</p>
-<div class="ctas"><a class="btn" href="/get-help">Post your job</a><a class="btn ghost" href="tel:{TEL}">Call {PHONE}</a><a class="btn wa" href="{WA}">WhatsApp</a></div>
+{jobbox("job")}
+<p class="small">Or <a href="tel:{TEL}">call {PHONE}</a> · <a href="{WA}">WhatsApp us</a></p>
 <div class="trust"><span>★ 5.0 on Google</span><span>Fully insured · £5m public liability</span><span>12-month guarantee</span><span>8am–8pm, 7 days</span></div></div></section>
 <div class="wrap content">{render_blocks(rest)}{QUOTE_CARD}</div>"""
         elif path == "/get-help":
@@ -289,7 +389,8 @@ def build():
         # which wouldn't match the canonical URL without the slash).
         out_file = DIST / "index.html" if path == "/" else DIST / (path.strip("/") + ".html")
         out_file.parent.mkdir(parents=True, exist_ok=True)
-        out_file.write_text(doc(path, title, d["meta"], body))
+        out_file.write_text(doc(path, title, d["meta"], body, page_schema(path, title, d["meta"], blocks)))
+        pages_info.append((path, title, d["meta"]))
         paths.append(path)
     # 404 page
     (DIST / "404.html").write_text(doc("/404", "Page not found | MyFixMan", "Page not found.",
@@ -307,7 +408,12 @@ def build():
     if STAGING:
         (DIST / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
     else:
-        (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+        bots = ["Googlebot", "Bingbot", "Google-Extended", "GPTBot", "OAI-SearchBot", "ChatGPT-User",
+                "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Applebot", "Applebot-Extended"]
+        rules = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)
+        (DIST / "robots.txt").write_text(rules + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+        (DIST / "llms.txt").write_text(llms_txt(pages_info))
+        (DIST / (INDEXNOW_KEY + ".txt")).write_text(INDEXNOW_KEY)
     today = date.today().isoformat()
     urls = "".join(f"<url><loc>{page_url(p)}</loc><lastmod>{today}</lastmod></url>" for p in sorted(paths))
     (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')

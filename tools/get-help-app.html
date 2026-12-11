@@ -78,6 +78,7 @@
 <input type="hidden" name="_captcha" value="false">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_next" value="https://myfixman.co.uk/get-help?success=1">
+<input type="hidden" name="Came from" id="camefrom" value="">
 <input type="text" name="_honey" style="position:absolute;left:-9999px;opacity:0" tabindex="-1" autocomplete="off">
 
 <div class="mfm-body">
@@ -276,6 +277,33 @@ try{if(window.parent!==window&&new URLSearchParams(window.parent.location.search
 try{if(document.referrer&&document.referrer.indexOf('success=1')>-1){return true;}}catch(x){}
 return false;
 }
+
+// Prefill from the one-line job box (?job=...) and record where the visitor came from.
+(function(){
+var q;try{q=new URLSearchParams(window.location.search);}catch(x){return;}
+var src=[];try{var r=document.referrer;if(r){var u=new URL(r);src.push(u.hostname===location.hostname?'page '+u.pathname:u.hostname);}}catch(x){}
+['utm_source','utm_medium','utm_campaign'].forEach(function(k){var v=q.get(k);if(v){src.push(k.replace('utm_','')+'='+v);}});
+try{var prev=sessionStorage.getItem('mfmLanding');if(prev){src.push('landed on '+prev);}}catch(x){}
+el('camefrom').value=src.join(' · ')||'direct';
+var job=(q.get('job')||'').trim().slice(0,300);
+if(!job){return;}
+el('description').value=job;
+var t=job.toLowerCase(),map=[
+['End of Tenancy / Landlord',/tenan|landlord|letting|inventory|check.?out/],
+['Several jobs / Other',/several|list of|few jobs|multiple|odd jobs|bits and bobs/],
+['Handyman',/\btv\b|mount|shel(f|ves)|picture|mirror|curtain|blind|flat.?pack|assembl/],
+['Electrical',/socket|light|switch|fuse|trip|electric|wiring|spotlight|extractor|smoke alarm|eicr/],
+['Plumbing',/tap|leak|toilet|sink|drain|block|pipe|plumb|shower|radiator|washing machine|dishwasher|cistern|water/],
+['Painting & Decorating',/paint|decorat|wallpaper|ceiling stain/],
+['Plastering',/plaster|crack|hole in (the )?wall|skim/],
+['Flooring',/floor|laminate|carpet|skirting|boards/],
+['Bathroom',/bathroom|bath\b|tile|grout|seal|silicone/],
+['Kitchen',/kitchen|worktop|cupboard|cabinet/],
+['Handyman',/furniture|door|lock|hinge|handle|fence|gate|gutter|window/]];
+for(var i=0;i<map.length;i++){if(map[i][1].test(t)){
+var r=document.querySelector('input[name="Service"][value="'+map[i][0]+'"]');
+if(r){r.checked=true;show(2);}return;}}
+})();
 if(successDetected()){
 el('mfm-form').style.display='none';
 document.querySelector('.mfm-bars').style.display='none';
