@@ -81,6 +81,7 @@ NAV = [
         ("Bathroom refit cost in London", "/bathroom-refit-cost"),
         ("Ceiling repair cost after a leak", "/ceiling-repair-cost"),
         ("Plastering cost in London", "/plastering-cost-london"),
+        ("Kitchen fitting cost in London", "/kitchen-fitting-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
