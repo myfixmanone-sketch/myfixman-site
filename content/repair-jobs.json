@@ -1,0 +1,81 @@
+{
+ "path": "/repair-jobs",
+ "title": "Repair Jobs We Do in London | Name Your Price | MyFixMan",
+ "meta": "Repair jobs and household problems MyFixMan handles across West London. Post your job, name your price and we reply within minutes, 8am–8pm, 7 days.",
+ "h1": "Repair jobs we do in London – post yours and name your price",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Repair jobs we do in London – post yours and name your price"
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan is one contact for everyday repairs across Chelsea, Kensington, Fulham, Battersea, Wandsworth, Putney, Wimbledon, Richmond and nearby areas. Below are the jobs we take on and the household problems we help with, each with a practical guide. Can't see yours? Post it anyway – if it's a property repair, we can usually help."
+  },
+  {
+   "t": "p",
+   "html": "Post your job, name the price you'd like to pay and we reply within minutes, 8am–8pm, 7 days, accepting it or sending a counter-offer. Nothing goes ahead until you agree."
+  },
+  {
+   "t": "h2",
+   "html": "Jobs"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/tv-wall-mounting\">TV wall mounting</a>"
+  },
+  {
+   "t": "h2",
+   "html": "Problems"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/ceiling-water-leak\">Water coming through the ceiling</a>"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/leak-under-kitchen-sink\">Leak under the kitchen sink</a>"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/dripping-tap\">Dripping tap</a>"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/toilet-keeps-running\">Toilet keeps running or won't flush</a>"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/shower-sealant-leaking\">Shower or bath sealant leaking</a>"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/black-mould-in-bathroom\">Black mould in the bathroom</a>"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/door-not-closing\">Door sticking or won't close</a>"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/sash-window-stuck\">Sash window stuck or rattling</a>"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/socket-stopped-working\">Plug socket stopped working</a>"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/multiple-home-repairs\">Several repairs in one property</a>"
+  },
+  {
+   "t": "p",
+   "html": "Wondering about cost first? See our <a href=\"/handyman-cost-london\">handyman</a>, <a href=\"/plumber-cost-london\">plumber</a>, <a href=\"/electrician-cost-london\">electrician</a> and <a href=\"/painter-cost-london\">painter</a> price guides for London."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Post your job and name your price"
+  }
+ ]
+}

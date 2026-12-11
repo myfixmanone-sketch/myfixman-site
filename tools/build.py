@@ -80,7 +80,7 @@ NAV = [
         ("End of tenancy repair costs", "/end-tenancy-repair-cost"),
     ]),
     ("Guides", [
-        ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
+        ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
         ("Dripping tap", "/dripping-tap"), ("Toilet keeps running", "/toilet-keeps-running"),
         ("Shower sealant leaking", "/shower-sealant-leaking"), ("Black mould in bathroom", "/black-mould-in-bathroom"),
         ("Door not closing", "/door-not-closing"), ("Sash window stuck", "/sash-window-stuck"),
