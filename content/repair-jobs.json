@@ -90,6 +90,10 @@
   },
   {
    "t": "li",
+   "html": "<a href=\"/radiator-cold-at-top\">Radiator cold at the top</a>"
+  },
+  {
+   "t": "li",
    "html": "<a href=\"/multiple-home-repairs\">Several repairs in one property</a>"
   },
   {
