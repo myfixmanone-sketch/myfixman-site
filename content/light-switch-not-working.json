@@ -18,7 +18,7 @@
   },
   {
    "t": "li",
-   "html": "<strong>The bulb has gone.</strong> The most common reason, especially when only one light is out. LEDs can fail with no visible sign."
+   "html": "<strong>The bulb has gone.</strong> The commonest reason, especially when one light is out."
   },
   {
    "t": "li",
@@ -30,7 +30,7 @@
   },
   {
    "t": "li",
-   "html": "<strong>Two-way switching on stairs and landings.</strong> Where a light is controlled from two places, a fault in either switch or the connecting cable can make one switch work only when the other is in a certain position."
+   "html": "<strong>Two-way switching on stairs and landings.</strong> With two switches for one light, a fault in either, or in the cable between them, can stop one working."
   },
   {
    "t": "li",
@@ -98,7 +98,7 @@
   },
   {
    "t": "p",
-   "html": "Our <a href=\"/electrical\">electrical work</a> is done by qualified, certified electricians. They isolate the circuit, test the switch and wiring, and tell you what they found before fixing anything. Typical outcomes are a new switch or faceplate, a remade loose connection, a replacement dimmer suited to LED bulbs, a new pull-cord switch, or tracing a fault in a two-way circuit. Brittle old wiring or heat damage may need more, and you hear why and what it costs first."
+   "html": "Our <a href=\"/electrical\">electrical work</a> is done by qualified, certified electricians. They isolate the circuit, test the switch and wiring, and tell you what they found before fixing anything. Typical fixes: a new switch, a remade loose connection, an LED-compatible dimmer, a new pull-cord switch or a traced two-way fault. Brittle old wiring or heat damage may need more, and you hear why and what it costs first."
   },
   {
    "t": "h2",
@@ -119,6 +119,14 @@
   {
    "t": "p",
    "html": "Mistakes with mains wiring can cause shocks or fires, and bathroom work and new circuits carry extra rules. Unless you are trained, use an electrician."
+  },
+  {
+   "t": "h3",
+   "html": "Why does my landing light work from only one switch?"
+  },
+  {
+   "t": "p",
+   "html": "A fault in one switch or the linking cable. It needs testing, not guesswork."
   },
   {
    "t": "h3",
