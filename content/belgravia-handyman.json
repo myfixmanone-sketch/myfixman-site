@@ -1,16 +1,16 @@
 {
  "path": "/belgravia-handyman",
- "title": "Handyman & Property Repairs Belgravia & Knightsbridge | MyFixMan",
- "meta": "Repairs, plumbing, electrical, decorating and refurbishment for Belgravia and Knightsbridge homes. Based in SW1, 20+ years' experience, fully insured. WhatsApp for a quote.",
- "h1": "Property Repairs in Belgravia & Knightsbridge",
+ "title": "Handyman Belgravia & Knightsbridge SW1 | MyFixMan",
+ "meta": "Handyman and property repairs in Belgravia and Knightsbridge, SW1W and SW1X: plumbing, electrics, decorating and refurbishment. Written quote first, 8am–8pm.",
+ "h1": "Handyman & Property Repairs in Belgravia & Knightsbridge",
  "blocks": [
   {
    "t": "h1",
-   "html": "Property Repairs in Belgravia &amp; Knightsbridge"
+   "html": "Handyman &amp; Property Repairs in Belgravia &amp; Knightsbridge"
   },
   {
    "t": "h4",
-   "html": "Based in SW1, minutes from Belgravia and Knightsbridge"
+   "html": "Repairs and maintenance across Belgravia and Knightsbridge"
   },
   {
    "t": "p",
@@ -42,19 +42,63 @@
   },
   {
    "t": "h4",
+   "html": "Mews houses behind the squares"
+  },
+  {
+   "t": "p",
+   "html": "Behind the grand squares run Belgravia's cobbled mews, such as Ebury Mews, first built as stables and coach houses for the big houses on the neighbouring streets. Many are now homes of two or three storeys, often with a garage at street level, and they sit inside the Belgravia conservation area that Westminster first designated in 1968. Rooms in a converted mews house are often compact and the stairs narrow, so we plan parking and deliveries on the cobbles in advance, carry materials in by hand and keep dust away from the rooms you are still living in."
+  },
+  {
+   "t": "h4",
    "html": "Common jobs we handle"
   },
   {
    "t": "p",
-   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • sticking doors and sash windows • ceiling and wall repairs after leaks • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
+   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • <a href=\"/sash-window-stuck\">sticking doors and sash windows</a> • <a href=\"/ceiling-water-leak\">ceiling and wall repairs after leaks</a> • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
   },
   {
    "t": "h4",
-   "html": "For landlords, agents and owners who live elsewhere"
+   "html": "<a href=\"/landlord-maintenance\">For landlords, agents and owners who live elsewhere</a>"
   },
   {
    "t": "p",
    "html": "We can collect keys or meet tenants, send photos before and after, and coordinate several trades in one visit. Send a photo or your job list on WhatsApp to 07446 464688 for a clear written quote. Live abroad? See how we handle <a href=\"/overseas-property-owners\">repairs for owners living overseas</a>."
+  },
+  {
+   "t": "h2",
+   "html": "Belgravia: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "What does a visit cost in Belgravia?"
+  },
+  {
+   "t": "p",
+   "html": "Every visit has a £69 minimum charge, which we tell you when we book. Bigger jobs get a written quote before we start, and if we spot something else while we're there, we ask you first instead of adding it to the bill. You can also name your price and we'll tell you honestly whether it works."
+  },
+  {
+   "t": "h3",
+   "html": "Will my job need the Grosvenor Estate's consent?"
+  },
+  {
+   "t": "p",
+   "html": "Like-for-like repairs and redecoration are less likely to need it than alterations, but your lease is what decides. We put the work in writing so you or your managing agent can check first, and we don't begin alteration work until that's settled."
+  },
+  {
+   "t": "h3",
+   "html": "Can you work in a mews house with no parking?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Tell us which mews you're in when you get in touch, and we'll plan loading and deliveries around it, bring materials in smaller batches and keep the lane and your neighbours' garages clear."
+  },
+  {
+   "t": "h3",
+   "html": "How do I book a job?"
+  },
+  {
+   "t": "p",
+   "html": "Send a short description, a photo if you have one and your postcode through our <a href=\"/get-help\">Get Help page</a> or on WhatsApp to 07446 464688. Our replies come within minutes, from 8am to 8pm on any day of the week."
   },
   {
    "t": "cta",
