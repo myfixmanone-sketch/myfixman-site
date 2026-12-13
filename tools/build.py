@@ -88,6 +88,7 @@ NAV = [
         ("Sash window repair cost", "/sash-window-repair-cost"),
         ("Curtain and blind fitting cost", "/curtain-blind-cost"),
         ("Shelf and picture hanging cost", "/shelf-picture-cost"),
+        ("Flat pack assembly cost", "/flat-pack-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
