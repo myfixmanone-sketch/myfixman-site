@@ -37,6 +37,10 @@
    "html": "<a href=\"/flat-pack-assembly\">Flat pack furniture assembly</a>"
   },
   {
+   "t": "li",
+   "html": "<a href=\"/picture-mirror-hanging\">Pictures, mirrors and gallery walls</a>"
+  },
+  {
    "t": "h2",
    "html": "Problems"
   },
