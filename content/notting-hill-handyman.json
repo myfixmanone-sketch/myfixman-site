@@ -1,12 +1,12 @@
 {
  "path": "/notting-hill-handyman",
- "title": "Handyman & Repairs Notting Hill & Holland Park W11 | MyFixMan",
+ "title": "Handyman Notting Hill & Holland Park W11 | MyFixMan",
  "meta": "Repairs, decorating, plumbing and electrics for Notting Hill and Holland Park homes, flats and landlords. One contact, written quotes, 8am-8pm 7 days.",
- "h1": "Repairs & Maintenance in Notting Hill & Holland Park",
+ "h1": "Handyman & Property Repairs in Notting Hill & Holland Park",
  "blocks": [
   {
    "t": "h1",
-   "html": "Repairs &amp; Maintenance in Notting Hill &amp; Holland Park"
+   "html": "Handyman &amp; Property Repairs in Notting Hill &amp; Holland Park"
   },
   {
    "t": "h4",
@@ -26,11 +26,60 @@
   },
   {
    "t": "h4",
+   "html": "Colville and Powis Squares: tall houses split into flats"
+  },
+  {
+   "t": "p",
+   "html": "North of Westbourne Grove, the streets around Colville Square and Powis Square were built up from about 1860 with tall, narrow terraced houses meant for single well-off families. That did not last: a 1928 Royal Commission report found nearly all of them had been turned into tenements, and today most are divided into flats, while the garden of Colville Square is still protected by the London Squares Preservation Act 1931. When a house has been split up and altered by different owners over a century, pipework, wiring and floors rarely follow the original plan, so a leak can travel down two storeys before it shows. We trace it back to the flat it starts in, agree access with the other flat owners or the managing agent, and put what we found and fixed in writing."
+  },
+  {
+   "t": "h4",
    "html": "Common jobs we handle in Notting Hill &amp; Holland Park"
   },
   {
    "t": "p",
-   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • sash window and door adjustments • ceiling and wall repairs after leaks • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes. Landlords, agents and owners who live elsewhere: we can collect keys or meet tenants, send photos before and after, and coordinate several trades in one visit. Send a photo or your job list on WhatsApp to 07446 464688 for a clear written quote."
+   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • <a href=\"/sash-window-stuck\">sash window and door adjustments</a> • <a href=\"/ceiling-water-leak\">ceiling and wall repairs after leaks</a> • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes. <a href=\"/landlord-maintenance\">Landlords, agents and owners who live elsewhere</a>: we can collect keys or meet tenants, send photos before and after, and coordinate several trades in one visit. Send a photo or your job list on WhatsApp to 07446 464688 for a clear written quote."
+  },
+  {
+   "t": "h2",
+   "html": "Notting Hill: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "Is there a minimum charge for a visit in W11?"
+  },
+  {
+   "t": "p",
+   "html": "Yes, £69, and we tell you that when you book, before anyone travels. Larger jobs are priced in writing before we start, and nothing gets added later unless you have said yes to it. If you have a budget in mind, name your price and we will say straight away whether we can work to it."
+  },
+  {
+   "t": "h3",
+   "html": "Do you cover Holland Park and Ladbroke Grove as well?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. All of W11 is on our list, including Notting Hill, Holland Park, Ladbroke Grove, Portobello and Notting Hill Gate. Send your postcode with your first message and we will confirm the visit."
+  },
+  {
+   "t": "h3",
+   "html": "My flat is in a converted house. Who sorts out access to the other flats?"
+  },
+  {
+   "t": "p",
+   "html": "Tell us who manages the building and we will contact the managing agent or your neighbours to agree a time. If the fault starts in someone else's flat, we explain what we found so the right person can approve the repair."
+  },
+  {
+   "t": "h3",
+   "html": "How do I send you the details?"
+  },
+  {
+   "t": "p",
+   "html": "Use our <a href=\"/get-help\">Get Help page</a> or WhatsApp 07446 464688 with a photo, a line about the problem and your postcode. Messages that arrive from 8am to 8pm, any day, usually get an answer within minutes."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Get a free quote"
   }
  ]
 }
