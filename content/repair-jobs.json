@@ -1,20 +1,20 @@
 {
  "path": "/repair-jobs",
  "title": "Repair Jobs We Do in London | Name Your Price | MyFixMan",
- "meta": "Repair jobs and household problems MyFixMan handles across West London. Post your job, name your price and we reply within minutes, 8am\u20138pm, 7 days.",
- "h1": "Repair jobs we do in London \u2013 post yours and name your price",
+ "meta": "Repair jobs and household problems MyFixMan handles across West London. Post your job, name your price and we reply within minutes, 8am–8pm, 7 days.",
+ "h1": "Repair jobs we do in London – post yours and name your price",
  "blocks": [
   {
    "t": "h1",
-   "html": "Repair jobs we do in London \u2013 post yours and name your price"
+   "html": "Repair jobs we do in London – post yours and name your price"
   },
   {
    "t": "p",
-   "html": "MyFixMan is one contact for everyday repairs across Chelsea, Kensington, Fulham, Battersea, Wandsworth, Putney, Wimbledon, Richmond and nearby areas. Below are the jobs we take on and the household problems we help with, each with a practical guide. Can't see yours? Post it anyway \u2013 if it's a property repair, we can usually help."
+   "html": "MyFixMan is one contact for everyday repairs across Chelsea, Kensington, Fulham, Battersea, Wandsworth, Putney, Wimbledon, Richmond and nearby areas. Below are the jobs we take on and the household problems we help with, each with a practical guide. Can't see yours? Post it anyway – if it's a property repair, we can usually help."
   },
   {
    "t": "p",
-   "html": "Post your job, name the price you'd like to pay and we reply within minutes, 8am\u20138pm, 7 days, accepting it or sending a counter-offer. Nothing goes ahead until you agree."
+   "html": "Post your job, name the price you'd like to pay and we reply within minutes, 8am–8pm, 7 days, accepting it or sending a counter-offer. Nothing goes ahead until you agree."
   },
   {
    "t": "h2",
@@ -39,6 +39,10 @@
   {
    "t": "li",
    "html": "<a href=\"/picture-mirror-hanging\">Pictures, mirrors and gallery walls</a>"
+  },
+  {
+   "t": "li",
+   "html": "<a href=\"/door-lock-replacement\">Changing door locks</a>"
   },
   {
    "t": "h2",
