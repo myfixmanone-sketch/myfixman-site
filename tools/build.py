@@ -92,6 +92,7 @@ NAV = [
         ("Mould removal cost in London", "/mould-repair-cost"),
         ("Landlord maintenance costs", "/landlord-maintenance-cost"),
         ("Tiling cost in London", "/tiling-cost-london"),
+        ("Skirting board cost in London", "/skirting-board-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
