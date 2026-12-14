@@ -93,6 +93,7 @@ NAV = [
         ("Landlord maintenance costs", "/landlord-maintenance-cost"),
         ("Tiling cost in London", "/tiling-cost-london"),
         ("Skirting board cost in London", "/skirting-board-cost"),
+        ("Coving and cornice repair cost", "/coving-cornice-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
