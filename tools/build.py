@@ -90,6 +90,7 @@ NAV = [
         ("Shelf and picture hanging cost", "/shelf-picture-cost"),
         ("Flat pack assembly cost", "/flat-pack-cost"),
         ("Mould removal cost in London", "/mould-repair-cost"),
+        ("Landlord maintenance costs", "/landlord-maintenance-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
