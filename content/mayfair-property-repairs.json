@@ -1,12 +1,12 @@
 {
  "path": "/mayfair-property-repairs",
- "title": "Handyman & Property Repairs Mayfair W1 | MyFixMan",
+ "title": "Handyman Mayfair W1 | Property Maintenance | MyFixMan",
  "meta": "Repairs, decorating, plumbing and electrics for Mayfair townhouses, mews and mansion flats. One contact, written quotes, 8am-8pm 7 days.",
- "h1": "Property Repairs & Maintenance in Mayfair",
+ "h1": "Handyman & Property Maintenance in Mayfair",
  "blocks": [
   {
    "t": "h1",
-   "html": "Property Repairs &amp; Maintenance in Mayfair"
+   "html": "Handyman &amp; Property Maintenance in Mayfair"
   },
   {
    "t": "h4",
@@ -42,11 +42,19 @@
   },
   {
    "t": "h4",
+   "html": "Mount Street and Shepherd Market: flats above shops"
+  },
+  {
+   "t": "p",
+   "html": "Mount Street was rebuilt between 1880 and 1900 as long ranges of shops with flats or houses on the floors above, and several of those terraces, faced in red brick or buff terracotta, are now Grade II listed. In a building like this, water from a flat bathroom can come through a shop ceiling before anyone upstairs notices, so we find where it starts, agree access with the shop, the flat and the managing agent, and keep noisy work outside trading hours where the building asks for it. A few minutes away, Shepherd Market was laid out by Edward Shepherd from 1735 on the site of the old May Fair, and its narrow lanes of small older buildings make parking and deliveries hard, so we plan materials and access before the day rather than on it."
+  },
+  {
+   "t": "h4",
    "html": "Common jobs we handle in Mayfair"
   },
   {
    "t": "p",
-   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • sash window and door adjustments • ceiling and wall repairs after leaks • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
+   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • <a href=\"/sash-window-stuck\">sash window and door adjustments</a> • <a href=\"/ceiling-water-leak\">ceiling and wall repairs after leaks</a> • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
   },
   {
    "t": "h4",
@@ -55,6 +63,42 @@
   {
    "t": "p",
    "html": "We can collect keys or meet tenants, send photos before and after, and coordinate several trades in one visit. Send a photo or your job list on WhatsApp to 07446 464688 for a clear written quote. Live abroad? See how we handle <a href=\"/overseas-property-owners\">repairs for owners living overseas</a>."
+  },
+  {
+   "t": "h2",
+   "html": "Mayfair: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "What does a visit in Mayfair cost?"
+  },
+  {
+   "t": "p",
+   "html": "Our minimum charge is £69, and you hear about it when you book, not on the day. Anything bigger is quoted in writing first, and we do not add work without your approval. You are also welcome to name your price and we will tell you honestly whether it covers the job."
+  },
+  {
+   "t": "h3",
+   "html": "Can you look after a Mayfair property on a regular basis?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Landlords, agents and owners abroad can tell us how often the property should be checked and what to look at, and we agree the plan and the price in writing before the first visit. Our <a href=\"/landlord-maintenance\">landlord maintenance page</a> explains how it works."
+  },
+  {
+   "t": "h3",
+   "html": "My block has a porter and fixed working hours. Is that a problem?"
+  },
+  {
+   "t": "p",
+   "html": "Not at all. Give us the building rules and the porter or management contact, and we will book the visit around them, protect the lift and common parts, and send our insurance details beforehand if the building needs them."
+  },
+  {
+   "t": "h3",
+   "html": "What is the quickest way to get a quote?"
+  },
+  {
+   "t": "p",
+   "html": "Fill in our <a href=\"/get-help\">Get Help page</a> or send a WhatsApp to 07446 464688 with a photo, a short description and your W1 postcode. Messages sent any day from 8am to 8pm normally get a reply from us within minutes."
   },
   {
    "t": "cta",
