@@ -1,12 +1,12 @@
 {
  "path": "/westminster-and-pimlico",
- "title": "Handyman & Property Repairs Westminster & Pimlico SW1 | MyFixMan",
+ "title": "Handyman Westminster & Pimlico SW1 | Repairs | MyFixMan",
  "meta": "Repairs, decorating, plumbing and electrics for Pimlico, Victoria and Westminster homes and landlords. One contact, written quotes, 8am-8pm 7 days.",
- "h1": "Property Repairs & Maintenance in Westminster & Pimlico",
+ "h1": "Handyman & Property Maintenance in Westminster & Pimlico",
  "blocks": [
   {
    "t": "h1",
-   "html": "Property Repairs &amp; Maintenance in Westminster &amp; Pimlico"
+   "html": "Handyman &amp; Property Maintenance in Westminster &amp; Pimlico"
   },
   {
    "t": "h4",
@@ -42,11 +42,19 @@
   },
   {
    "t": "h4",
+   "html": "Churchill Gardens and Lillington Gardens: post-war flats"
+  },
+  {
+   "t": "p",
+   "html": "Pimlico is not only white stucco. Between Lupus Street and the river, Churchill Gardens was built from 1946 to 1962 to designs by Powell and Moya: around 1,600 homes in 32 blocks, made a conservation area in 1990, with several of its blocks now Grade II listed. A short walk north, the red-brick blocks of Lillington Gardens were designed by Darbourne and Darke for the City of Westminster, and several of those are listed as well. Many flats on both estates now belong to leaseholders or are let to tenants. The jobs we see inside them are worn kitchens and bathrooms, tired decoration and dated sockets and lighting, while windows, shared pipework and the outside of the block are often the freeholder's responsibility under the lease. Send us the relevant part of your lease, or tell us what the estate office has said, and we will quote only for the work that is yours to arrange."
+  },
+  {
+   "t": "h4",
    "html": "Common jobs we handle in Westminster &amp; Pimlico"
   },
   {
    "t": "p",
-   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • sash window and door adjustments • ceiling and wall repairs after leaks • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
+   "html": "Leaks and dripping taps • toilet and shower repairs • sockets, lighting and electrical faults • sash window and door adjustments • <a href=\"/ceiling-water-leak\">ceiling and wall repairs after leaks</a> • painting and redecoration • flooring repairs • bathroom and kitchen updates • end-of-tenancy refreshes."
   },
   {
    "t": "h4",
@@ -55,6 +63,42 @@
   {
    "t": "p",
    "html": "We can collect keys or meet tenants, send photos before and after, and coordinate several trades in one visit. Send a photo or your job list on WhatsApp to 07446 464688 for a clear written quote. Live abroad? See how we handle <a href=\"/overseas-property-owners\">repairs for owners living overseas</a>."
+  },
+  {
+   "t": "h2",
+   "html": "Westminster and Pimlico: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "How much is a visit in Pimlico or Westminster?"
+  },
+  {
+   "t": "p",
+   "html": "Each visit has a minimum charge of £69, and you are told this while booking. Larger jobs are quoted in writing up front, and nothing is added unless you say yes. If you already have a figure in mind, name your price; we will say plainly if it is enough for the job."
+  },
+  {
+   "t": "h3",
+   "html": "Do you work in flats on Churchill Gardens or Lillington Gardens?"
+  },
+  {
+   "t": "p",
+   "html": "Yes, for leaseholders and for landlords who let flats there. Tenants need their landlord's written agreement before we change anything. Landlords who want the flat looked after between tenancies can read about our <a href=\"/landlord-maintenance\">landlord maintenance service</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Can you sort out several small jobs in one visit?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Put everything on one list, say a tap that drips, a dead socket and a sticking door, and we price it as one visit with one written quote. Our <a href=\"/handyman-cost-london\">handyman price guide</a> explains what usually affects the cost in London."
+  },
+  {
+   "t": "h3",
+   "html": "How do I ask for a quote?"
+  },
+  {
+   "t": "p",
+   "html": "Fill in the <a href=\"/get-help\">Get Help page</a>, or message us on WhatsApp at 07446 464688, adding a photo, a short note on what is wrong and your SW1 postcode. We are open 8am to 8pm, seven days, and usually answer within minutes."
   },
   {
    "t": "cta",
