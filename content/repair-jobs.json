@@ -154,6 +154,10 @@
   },
   {
    "t": "li",
+   "html": "<a href=\"/window-wont-lock\">Window handle won't lock</a>"
+  },
+  {
+   "t": "li",
    "html": "<a href=\"/multiple-home-repairs\">Several repairs in one property</a>"
   },
   {
