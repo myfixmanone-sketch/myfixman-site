@@ -61,6 +61,10 @@
    "html": "<a href=\"/extractor-fan-fitting\">Extractor fan fitting</a>"
   },
   {
+   "t": "li",
+   "html": "<a href=\"/light-fitting-replacement\">Changing a light fitting</a>"
+  },
+  {
    "t": "h2",
    "html": "Problems"
   },
