@@ -98,6 +98,7 @@ NAV = [
         ("Wallpapering cost in London", "/wallpapering-cost"),
         ("Lock change cost in London", "/lock-change-cost"),
         ("Shower installation cost", "/shower-install-cost"),
+        ("Radiator replacement cost", "/radiator-cost-london"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
