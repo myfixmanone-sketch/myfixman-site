@@ -65,6 +65,10 @@
    "html": "<a href=\"/light-fitting-replacement\">Changing a light fitting</a>"
   },
   {
+   "t": "li",
+   "html": "<a href=\"/extra-socket-installation\">Adding extra sockets</a>"
+  },
+  {
    "t": "h2",
    "html": "Problems"
   },
