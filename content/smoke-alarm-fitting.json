@@ -1,0 +1,141 @@
+{
+ "path": "/smoke-alarm-fitting",
+ "title": "Smoke Alarm Fitting in London | MyFixMan",
+ "meta": "Smoke, heat and carbon monoxide alarms fitted across London, incl. mains-wired by certified electricians. Landlord rules, placement and how to book.",
+ "h1": "Smoke alarm fitting in London",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Smoke alarm fitting in London"
+  },
+  {
+   "t": "p",
+   "html": "A working smoke alarm on every floor costs little, yet many London flats and houses still rely on a single ageing unit stuck to the hallway ceiling. Whether you need one new alarm, a chirping unit swapped or full coverage for a house, this page sets out the options and the booking steps."
+  },
+  {
+   "t": "h2",
+   "html": "Which kind of alarm?"
+  },
+  {
+   "t": "li",
+   "html": "<strong>Sealed battery alarms:</strong> a ten-year sealed battery, no wiring and a quick fit to the ceiling. Ideal for most flats and for adding coverage fast."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Mains-wired alarms:</strong> powered from the lighting circuit with a backup battery. Fitting or replacing these is electrical work, so it goes to one of our certified electricians."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Interlinked alarms:</strong> when one sounds, they all sound. Useful in houses over several floors. Many current models link by radio, so no new cables are needed."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Heat alarms:</strong> recommended for kitchens, where cooking fumes set off ordinary smoke alarms. A heat alarm supplements smoke alarms elsewhere; it does not replace them."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Carbon monoxide alarms:</strong> wall or shelf mounted near a fuel-burning appliance such as a boiler, wood burner or open fire."
+  },
+  {
+   "t": "h2",
+   "html": "Where alarms should go"
+  },
+  {
+   "t": "p",
+   "html": "The usual advice is a smoke alarm on the ceiling of each hallway and landing, as near the centre as practical and at least 30cm from walls and light fittings. Avoid bathrooms, where steam causes false alarms, and spots right beside the oven or toaster. Tall period stairwells need a proper ladder or platform, so mention them."
+  },
+  {
+   "t": "h2",
+   "html": "What changes the time it takes"
+  },
+  {
+   "t": "li",
+   "html": "How many alarms you need and how many floors they cover."
+  },
+  {
+   "t": "li",
+   "html": "Ceiling type: plasterboard, lath and plaster, or concrete in purpose-built blocks."
+  },
+  {
+   "t": "li",
+   "html": "Whether old mains-wired units are being swapped like for like or new cabling is needed."
+  },
+  {
+   "t": "li",
+   "html": "Pairing an interlinked set and testing that every unit sounds together."
+  },
+  {
+   "t": "li",
+   "html": "Access: high stairwells, lift and porter arrangements, and permit parking."
+  },
+  {
+   "t": "p",
+   "html": "We searched for published London prices for smoke alarm fitting in December 2026 and found only figures on booking platforms and trade-lead websites, not independent sources, so no figures appear here. For a sense of how short electrical visits are billed, read our <a href=\"/electrician-cost-london\">London electrician price guide</a>."
+  },
+  {
+   "t": "h2",
+   "html": "Rules for landlords in England"
+  },
+  {
+   "t": "p",
+   "html": "Since October 2022, landlords in England, including social landlords, must have at least one smoke alarm on every storey containing a room used as living accommodation, and a carbon monoxide alarm in any such room with a fixed combustion appliance (gas cookers are excluded). Each alarm must be checked as working on the first day of every new tenancy, and faulty alarms must be repaired or replaced once the landlord is told about them. Councils enforce this and can fine up to £5,000. Licensed HMOs follow their own licence conditions."
+  },
+  {
+   "t": "p",
+   "html": "Keep a dated record of the check-in test. We can test and replace alarms between tenancies alongside other jobs under our <a href=\"/landlord-maintenance\">landlord maintenance service</a> or an <a href=\"/end-of-tenancy-repairs\">end of tenancy repair visit</a>."
+  },
+  {
+   "t": "h2",
+   "html": "A note for tenants"
+  },
+  {
+   "t": "p",
+   "html": "Testing alarms during the tenancy and changing any replaceable batteries is normally down to you. If an alarm keeps chirping after a new battery, fails the test button or is missing, report it to your landlord or agent in writing rather than paying for a replacement yourself."
+  },
+  {
+   "t": "h2",
+   "html": "Booking it with us"
+  },
+  {
+   "t": "p",
+   "html": "Describe the job on our <a href=\"/get-help\">get help page</a>: how many floors, which rooms, and whether you have alarms already. Add photos of any existing alarm and of the ceiling, and suggest a fair figure. Any day, 8am to 8pm, a reply reaches you within minutes: we accept it or propose ours with the reasoning. You get that price in writing, and no one turns up until you approve it. The smallest job we take is £69, we charge nothing for booking and add no VAT, since we are not VAT-registered. Workmanship carries a 12-month guarantee, and our public liability insurance is £5 million."
+  },
+  {
+   "t": "h2",
+   "html": "Frequently asked questions"
+  },
+  {
+   "t": "h3",
+   "html": "My alarm chirps every minute. Is it broken?"
+  },
+  {
+   "t": "p",
+   "html": "Usually it is a low battery. Replace the battery if it is the changeable type; a sealed unit that chirps has reached the end of its life and needs replacing. Most makers say any alarm should be swapped after about ten years, and the date is normally printed on the back."
+  },
+  {
+   "t": "h3",
+   "html": "Can you fit carbon monoxide alarms too?"
+  },
+  {
+   "t": "p",
+   "html": "Yes, we can fit battery CO alarms in the right position. We do not do gas or boiler work, so if a CO alarm sounds, get everyone outside, open windows if safe, and ring the gas emergency line, 0800 111 999, from outside."
+  },
+  {
+   "t": "h3",
+   "html": "Should I get mains-wired or battery alarms?"
+  },
+  {
+   "t": "p",
+   "html": "Sealed battery alarms suit most existing homes and flats. Mains-wired, interlinked alarms are normally expected in new builds and major refurbishments under Building Regulations; tell us if your work is part of a larger project."
+  },
+  {
+   "t": "p",
+   "html": "For other electrical work see our <a href=\"/electrical\">electrical services</a>, or look through <a href=\"/repair-jobs\">every repair job and problem we handle</a>."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Post your alarm job – name your price"
+  }
+ ]
+}

@@ -69,6 +69,10 @@
    "html": "<a href=\"/extra-socket-installation\">Adding extra sockets</a>"
   },
   {
+   "t": "li",
+   "html": "<a href=\"/smoke-alarm-fitting\">Smoke and CO alarms</a>"
+  },
+  {
    "t": "h2",
    "html": "Problems"
   },
