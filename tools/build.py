@@ -103,6 +103,7 @@ NAV = [
         ("Floor sanding cost in London", "/floor-sanding-cost"),
         ("Toilet replacement cost", "/toilet-replacement-cost"),
         ("Exterior painting cost", "/exterior-painting-cost"),
+        ("Underfloor heating cost", "/underfloor-heating-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
