@@ -1,185 +1,185 @@
 {
-  "path": "/landlord-maintenance-cost",
-  "title": "Landlord Maintenance Cost London 2026 | MyFixMan",
-  "meta": "What maintaining a London rental costs in 2026: yearly budgets, agent fees, EICR and alarm prices, repair costs, and how landlords can name their own price.",
-  "h1": "What Does Rental Property Maintenance Cost in London?",
-  "blocks": [
-    {
-      "t": "h1",
-      "html": "What Does Rental Property Maintenance Cost in London?"
-    },
-    {
-      "t": "h2",
-      "html": "The quick answer"
-    },
-    {
-      "t": "p",
-      "html": "Landlord guides commonly suggest setting aside about 1% of a property's value a year for upkeep, and recent research puts a typical UK rental at roughly £1,400–£3,800 a year. On London values the 1% rule points to several thousand pounds, though a well-kept flat with no boiler or roof of its own often needs much less."
-    },
-    {
-      "t": "p",
-      "html": "MyFixMan covers the repair side for landlords and agents without a monthly retainer. You pay per job, from a £69 minimum, with nothing added for VAT (we are not registered) and no fee for booking. You can suggest your own figure for any job on our <a href=\"/get-help\">Get Help page</a>."
-    },
-    {
-      "t": "h2",
-      "html": "Market estimates: what London landlords typically pay"
-    },
-    {
-      "t": "p",
-      "html": "<strong>Market estimates only: none of these are MyFixMan's prices.</strong> Each line names its source; lines marked UK-wide are national figures, the rest are typical published London prices (all checked December 2026). National averages tend to understate capital costs."
-    },
-    {
-      "t": "li",
-      "html": "Yearly upkeep rule of thumb: about 1% of the property's value (Checkatrade landlord cost guide, updated August 2026, UK-wide)"
-    },
-    {
-      "t": "li",
-      "html": "Average spend on maintenance per rental: £1,374 a year, up 26% since 2022 (Towergate Direct research, February 2025, UK-wide)"
-    },
-    {
-      "t": "li",
-      "html": "Suggested repair fund covering ten common jobs: £3,832 a year, almost a quarter of average rent; this includes boilers, heating and roofs (Adiuvo research, November 2025, UK-wide)"
-    },
-    {
-      "t": "li",
-      "html": "Within that fund: electrics £691 a year, plumbing £632, repainting £251, locks and security £203 (Adiuvo, UK-wide)"
-    },
-    {
-      "t": "li",
-      "html": "Full management by a letting agent: 12–15% of monthly rent in mainstream boroughs, 18–20% or more in prime central areas, plus around 10% added to contractor invoices (August London fee guide, November 2026)"
-    },
-    {
-      "t": "li",
-      "html": "EICR electrical inspection, London and South East: £180–£250 for a studio or one-bed flat, £220–£300 for a two-bed, £250–£350 for a three-bed house (Fantastic Services, updated September 2026); Housekeep quotes a lower £80–£220 for London flats"
-    },
-    {
-      "t": "li",
-      "html": "Smoke alarm fitted in London: £50–£105, median about £65 (Airtasker London data, December 2026)"
-    },
-    {
-      "t": "h2",
-      "html": "Where the money actually goes"
-    },
-    {
-      "t": "p",
-      "html": "<strong>Reactive repairs.</strong> Dripping taps, running toilets, tripped circuits and sticking doors make up most tenant calls. Each is small; a separate visit for every one is what swells the yearly total."
-    },
-    {
-      "t": "p",
-      "html": "<strong>Compliance work.</strong> An electrical inspection is due at least every five years, smoke alarms are needed on each storey, and faults flagged in the report must be put right by a deadline, at extra cost."
-    },
-    {
-      "t": "p",
-      "html": "<strong>Wear between tenancies.</strong> Repainting, resealing and small plaster repairs come round at almost every change of tenant; see our <a href=\"/end-tenancy-repair-cost\">end of tenancy repair prices</a> for those figures."
-    },
-    {
-      "t": "p",
-      "html": "<strong>Heating and boilers.</strong> Many landlord budgets include them, yet only a Gas Safe engineer may work on them, and that is outside what MyFixMan offers."
-    },
-    {
-      "t": "h2",
-      "html": "Why London rentals cost more to look after"
-    },
-    {
-      "t": "li",
-      "html": "<strong>Access.</strong> Arranging entry with working tenants, collecting keys and permit parking add time to each visit."
-    },
-    {
-      "t": "li",
-      "html": "<strong>Period conversions.</strong> Victorian and Edwardian flats in Fulham, Battersea and Kensington have old pipework, sash windows and lath-and-plaster ceilings that need more care than a new build."
-    },
-    {
-      "t": "li",
-      "html": "<strong>Leasehold rules.</strong> In mansion blocks, work on shared pipes, outside walls or windows may need the freeholder's or managing agent's agreement first."
-    },
-    {
-      "t": "h2",
-      "html": "Ways landlords can spend less"
-    },
-    {
-      "t": "li",
-      "html": "Save non-urgent requests up and book them as one visit, so travel and set-up are paid once."
-    },
-    {
-      "t": "li",
-      "html": "Ask tenants to send photos or a short video, so the job is priced correctly before anyone goes round."
-    },
-    {
-      "t": "li",
-      "html": "Fix small faults early: a weeping tap (see our <a href=\"/dripping-tap\">dripping tap guide</a>) is cheap now and costly once it damages the ceiling below."
-    },
-    {
-      "t": "li",
-      "html": "Line up the EICR and any remedial work together, so the electrician is not called out twice."
-    },
-    {
-      "t": "h2",
-      "html": "A note for tenants and agents"
-    },
-    {
-      "t": "p",
-      "html": "Tenants should report repairs in writing with dated photos and arrange work only with permission. Agents managing several London flats can send us the whole list at once through our <a href=\"/landlord-maintenance\">landlord maintenance service</a>."
-    },
-    {
-      "t": "h2",
-      "html": "MyFixMan's prices: name yours"
-    },
-    {
-      "t": "p",
-      "html": "Describe the repair, give the postcode and put forward a figure you think is fair. Any day from 8am to 8pm we normally answer within minutes: yes to your offer, or a counter-offer with the reason. You receive the agreed figure in writing, and work begins only after you approve it."
-    },
-    {
-      "t": "p",
-      "html": "One contact covers <a href=\"/plumbing\">plumbing</a>, <a href=\"/electrical\">electrical work</a> by qualified, certified electricians, decorating and general repairs. Our work is guaranteed for 12 months, we are insured for £5 million public liability, and landlords and homeowners have rated us 5.0 on Google."
-    },
-    {
-      "t": "cta",
-      "href": "/get-help",
-      "text": "Send your repair list and name your price"
-    },
-    {
-      "t": "h2",
-      "html": "Landlord maintenance costs: questions we hear"
-    },
-    {
-      "t": "h3",
-      "html": "Do I need a monthly maintenance contract?"
-    },
-    {
-      "t": "p",
-      "html": "Not necessarily. A contract suits those who want a fixed monthly outlay; for one or two well-kept flats, paying per job is often cheaper. We work per job, with no subscription."
-    },
-    {
-      "t": "h3",
-      "html": "How much should I set aside each month for a London flat?"
-    },
-    {
-      "t": "p",
-      "html": "Published rules of thumb run from about 1% of the value a year to nearly a quarter of the rent; the building's age and whether you cover a boiler and shared areas decide where you land."
-    },
-    {
-      "t": "h3",
-      "html": "Can tenants contact you directly?"
-    },
-    {
-      "t": "p",
-      "html": "Yes, with the landlord's or agent's permission. We agree a visit time with the tenant and send the written price to whoever pays the bill."
-    },
-    {
-      "t": "h3",
-      "html": "Do you add VAT or a booking fee?"
-    },
-    {
-      "t": "p",
-      "html": "Neither. MyFixMan is not registered for VAT and charges nothing to book, so the figure you accept is what you pay."
-    },
-    {
-      "t": "h3",
-      "html": "Which areas do you cover?"
-    },
-    {
-      "t": "p",
-      "html": "Rentals in Belgravia, Mayfair, Westminster and Pimlico; Chelsea, Knightsbridge, Holland Park, Notting Hill, Kensington and South Kensington; and south-west across Fulham, Battersea, Wandsworth, Putney, Wimbledon and Richmond."
-    }
-  ]
+ "path": "/landlord-maintenance-cost",
+ "title": "Landlord Maintenance Cost London 2026 | MyFixMan",
+ "meta": "What maintaining a London rental costs in 2026: yearly budgets, agent fees, EICR and alarm prices, repair costs, and how landlords can name their own price.",
+ "h1": "What Does Rental Property Maintenance Cost in London?",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "What Does Rental Property Maintenance Cost in London?"
+  },
+  {
+   "t": "h2",
+   "html": "The quick answer"
+  },
+  {
+   "t": "p",
+   "html": "Landlord guides commonly suggest setting aside about 1% of a property's value a year for upkeep, and recent research puts a typical UK rental at roughly £1,400–£3,800 a year. On London values the 1% rule points to several thousand pounds, though a well-kept flat with no boiler or roof of its own often needs much less."
+  },
+  {
+   "t": "p",
+   "html": "MyFixMan covers the repair side for landlords and agents without a monthly retainer. You pay per job, from a £69 minimum, with nothing added for VAT (we are not registered) and no fee for booking. You can suggest your own figure for any job on our <a href=\"/get-help\">Get Help page</a>."
+  },
+  {
+   "t": "h2",
+   "html": "Market estimates: what London landlords typically pay"
+  },
+  {
+   "t": "p",
+   "html": "<strong>Market estimates only: none of these are MyFixMan's prices.</strong> Each line names its source; lines marked UK-wide are national figures, the rest are typical published London prices (all checked December 2026). National averages tend to understate capital costs."
+  },
+  {
+   "t": "li",
+   "html": "Yearly upkeep rule of thumb: about 1% of the property's value (Checkatrade landlord cost guide, updated August 2026, UK-wide)"
+  },
+  {
+   "t": "li",
+   "html": "Average spend on maintenance per rental: £1,374 a year, up 26% since 2022 (Towergate Direct research, February 2025, UK-wide)"
+  },
+  {
+   "t": "li",
+   "html": "Suggested repair fund covering ten common jobs: £3,832 a year, almost a quarter of average rent; this includes boilers, heating and roofs (Adiuvo research, November 2025, UK-wide)"
+  },
+  {
+   "t": "li",
+   "html": "Within that fund: electrics £691 a year, plumbing £632, repainting £251, locks and security £203 (Adiuvo, UK-wide)"
+  },
+  {
+   "t": "li",
+   "html": "Full management by a letting agent: 12–15% of monthly rent in mainstream boroughs, 18–20% or more in prime central areas, plus around 10% added to contractor invoices (August London fee guide, November 2026)"
+  },
+  {
+   "t": "li",
+   "html": "EICR electrical inspection, London and South East: £180–£250 for a studio or one-bed flat, £220–£300 for a two-bed, £250–£350 for a three-bed house (Fantastic Services, updated September 2026); Housekeep quotes a lower £80–£220 for London flats"
+  },
+  {
+   "t": "li",
+   "html": "Smoke alarm fitted in London: £50–£105, median about £65 (Airtasker London data, December 2026)"
+  },
+  {
+   "t": "h2",
+   "html": "Where the money actually goes"
+  },
+  {
+   "t": "p",
+   "html": "<strong>Reactive repairs.</strong> Dripping taps, running toilets, tripped circuits and sticking doors make up most tenant calls. Each is small; a separate visit for every one is what swells the yearly total."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Compliance work.</strong> An electrical inspection is due at least every five years, smoke alarms are needed on each storey, and faults flagged in the report must be put right by a deadline, at extra cost."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Wear between tenancies.</strong> Repainting, resealing and small plaster repairs come round at almost every change of tenant; see our <a href=\"/end-tenancy-repair-cost\">end of tenancy repair prices</a> for those figures."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Heating and boilers.</strong> Many landlord budgets include them, yet only a Gas Safe engineer may work on them, and that is outside what MyFixMan offers."
+  },
+  {
+   "t": "h2",
+   "html": "Why London rentals cost more to look after"
+  },
+  {
+   "t": "li",
+   "html": "<strong>Access.</strong> Arranging entry with working tenants, collecting keys and permit parking add time to each visit."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Period conversions.</strong> Victorian and Edwardian flats in Fulham, Battersea and Kensington have old pipework, sash windows and lath-and-plaster ceilings that need more care than a new build."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Leasehold rules.</strong> In mansion blocks, work on shared pipes, outside walls or windows may need the freeholder's or managing agent's agreement first."
+  },
+  {
+   "t": "h2",
+   "html": "Ways landlords can spend less"
+  },
+  {
+   "t": "li",
+   "html": "Save non-urgent requests up and book them as one visit, so travel and set-up are paid once."
+  },
+  {
+   "t": "li",
+   "html": "Ask tenants to send photos or a short video, so the job is priced correctly before anyone goes round."
+  },
+  {
+   "t": "li",
+   "html": "Fix small faults early: a weeping tap (see our <a href=\"/dripping-tap\">dripping tap guide</a>) is cheap now and costly once it damages the ceiling below."
+  },
+  {
+   "t": "li",
+   "html": "Line up the EICR and any remedial work together, so the electrician is not called out twice."
+  },
+  {
+   "t": "h2",
+   "html": "A note for tenants and agents"
+  },
+  {
+   "t": "p",
+   "html": "Tenants should report repairs in writing with dated photos and arrange work only with permission. Agents managing several London flats can send us the whole list at once through our <a href=\"/landlord-maintenance\">landlord maintenance service</a>."
+  },
+  {
+   "t": "h2",
+   "html": "MyFixMan's prices: name yours"
+  },
+  {
+   "t": "p",
+   "html": "Describe the repair, give the postcode and put forward a figure you think is fair. Any day from 8am to 8pm we normally answer within minutes: yes to your offer, or a counter-offer with the reason. You receive the agreed figure in writing, and work begins only after you approve it."
+  },
+  {
+   "t": "p",
+   "html": "One contact covers <a href=\"/plumbing\">plumbing</a>, <a href=\"/electrical\">electrical work</a> by qualified, certified electricians, decorating and general repairs. Our work is guaranteed for 12 months and we are insured for £5 million public liability."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Send your repair list and name your price"
+  },
+  {
+   "t": "h2",
+   "html": "Landlord maintenance costs: questions we hear"
+  },
+  {
+   "t": "h3",
+   "html": "Do I need a monthly maintenance contract?"
+  },
+  {
+   "t": "p",
+   "html": "Not necessarily. A contract suits those who want a fixed monthly outlay; for one or two well-kept flats, paying per job is often cheaper. We work per job, with no subscription."
+  },
+  {
+   "t": "h3",
+   "html": "How much should I set aside each month for a London flat?"
+  },
+  {
+   "t": "p",
+   "html": "Published rules of thumb run from about 1% of the value a year to nearly a quarter of the rent; the building's age and whether you cover a boiler and shared areas decide where you land."
+  },
+  {
+   "t": "h3",
+   "html": "Can tenants contact you directly?"
+  },
+  {
+   "t": "p",
+   "html": "Yes, with the landlord's or agent's permission. We agree a visit time with the tenant and send the written price to whoever pays the bill."
+  },
+  {
+   "t": "h3",
+   "html": "Do you add VAT or a booking fee?"
+  },
+  {
+   "t": "p",
+   "html": "Neither. MyFixMan is not registered for VAT and charges nothing to book, so the figure you accept is what you pay."
+  },
+  {
+   "t": "h3",
+   "html": "Which areas do you cover?"
+  },
+  {
+   "t": "p",
+   "html": "Rentals in Belgravia, Mayfair, Westminster and Pimlico; Chelsea, Knightsbridge, Holland Park, Notting Hill, Kensington and South Kensington; and south-west across Fulham, Battersea, Wandsworth, Putney, Wimbledon and Richmond."
+  }
+ ]
 }
