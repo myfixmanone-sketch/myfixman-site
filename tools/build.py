@@ -396,7 +396,7 @@ def build():
             body = f"""<section class="hero"><div class="wrap"><h1>{h1}</h1><p>{sub}</p>
 {jobbox("job")}
 <p class="small">Or <a href="tel:{TEL}">call {PHONE}</a> · <a href="{WA}">WhatsApp us</a></p>
-<div class="trust"><span>★ 5.0 on Google</span><span>Fully insured · £5m public liability</span><span>12-month guarantee</span><span>8am–8pm, 7 days</span></div></div></section>
+<div class="trust"><span>Written price before work</span><span>Fully insured · £5m public liability</span><span>12-month guarantee</span><span>8am–8pm, 7 days</span></div></div></section>
 <div class="wrap content">{render_blocks(rest)}{QUOTE_CARD}</div>"""
         elif path == "/get-help":
             body = f'<div class="wrap content"><h1>{blocks[0]["html"]}</h1>{app}</div>'
