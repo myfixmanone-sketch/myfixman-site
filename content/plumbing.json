@@ -14,7 +14,7 @@
   },
   {
    "t": "cta",
-   "href": "/plumbing#5be51334-fdad-4d9d-aaf7-ab2f76bf8163",
+   "href": "/get-help",
    "text": "CHECK PLUMBER AVAILABILITY →"
   },
   {
@@ -66,6 +66,22 @@
    "html": "MyFixMan provides plumbing services across London, with particular focus on <strong>West, South West and Central London</strong>, including <strong>Wandsworth, Putney, Battersea, Wimbledon, Richmond, Fulham, Chelsea, Kensington, Westminster and Ealing</strong>."
   },
   {
+   "t": "h3",
+   "html": "Hard water, older pipework and flats above flats"
+  },
+  {
+   "t": "p",
+   "html": "Thames Water says all the water in its region is hard, because so much of it has passed through chalk and limestone. In London homes that means limescale building up on taps, shower heads and toilet valves, and it is a common reason a tap drips or a cistern keeps refilling. Often the fix is a new cartridge, washer or fill valve rather than a whole new fitting."
+  },
+  {
+   "t": "p",
+   "html": "Much of the housing across West and South West London is Victorian or Edwardian, and plenty of it has old pipework under the floors. Thames Water says lead pipes are unlikely in a house built after 1970, or in one where all the pipework has been replaced since then. If we come across lead or badly corroded pipe during a job, we point it out and price any replacement separately, in writing, before touching it."
+  },
+  {
+   "t": "p",
+   "html": "In flats, a small leak rarely stays where it starts: water travels along joists and turns up in the ceiling of the flat below. Find your stop tap before you need it (often under the kitchen sink, sometimes in a hallway cupboard or a communal riser). If water is coming through, turn it off and let your managing agent or the neighbour downstairs know."
+  },
+  {
    "t": "p",
    "html": "Not sure what's causing the problem? <strong>That's fine. Tell us what's wrong, upload a photo and we'll determine the appropriate next step.</strong>"
   },
@@ -74,9 +90,45 @@
    "html": "<strong>Leaking pipe? Dripping tap? Toilet problem? Tell MyFixMan what's wrong.</strong>"
   },
   {
+   "t": "h2",
+   "html": "Plumbing: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "Is there a call-out charge for a plumber?"
+  },
+  {
+   "t": "p",
+   "html": "Every visit carries a £69 minimum charge, which you will know about before booking. Bigger plumbing jobs are quoted in writing first, and no extra work goes ahead unless you agree to it. You can also name your price and we will say honestly whether it covers the job. Our <a href=\"/plumber-cost-london\">plumber cost guide</a> explains what affects plumbing prices in London."
+  },
+  {
+   "t": "h3",
+   "html": "Can you fix a dripping tap and a running toilet on the same visit?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. List every plumbing problem when you get in touch, for example a tap that drips, a cistern that never stops filling and a loose shower screen, and we price them together as one visit. Our short guide on <a href=\"/dripping-tap\">why a tap keeps dripping</a> can help you describe what is happening."
+  },
+  {
+   "t": "h3",
+   "html": "My tenant has reported a leak. Can you deal with them directly?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Once you agree, we arrange access with the tenant, send you photos of what we find and quote you in writing before any repair. Tenants booking themselves need the landlord’s or agent’s agreement first. If you look after several lets, see our <a href=\"/landlord-maintenance\">landlord maintenance service</a>."
+  },
+  {
+   "t": "h3",
+   "html": "How quickly will you get back to me?"
+  },
+  {
+   "t": "p",
+   "html": "Our hours are 8am to 8pm, every day of the week, and we normally reply within minutes. Send a photo of the problem with your postcode through the <a href=\"/get-help\">Get Help page</a> or on WhatsApp at 07446 464688. Same-day visits depend on availability."
+  },
+  {
    "t": "cta",
-   "href": "/plumbing",
-   "text": "Plumbing Repairs"
+   "href": "/get-help",
+   "text": "Get a free plumbing quote →"
   }
  ]
 }
