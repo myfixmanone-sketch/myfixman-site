@@ -14,7 +14,7 @@
   },
   {
    "t": "p",
-   "html": "Socket not working? Lights flickering? Power keeps tripping?"
+   "html": "<a href=\"/socket-stopped-working\">Socket not working?</a> <a href=\"/lights-flickering\">Lights flickering?</a> <a href=\"/fuse-box-keeps-tripping\">Power keeps tripping?</a>"
   },
   {
    "t": "p",
@@ -41,6 +41,22 @@
    "html": "MyFixMan provides electrical services across London, with particular focus on <strong>West, South West and Central London</strong>, including <strong>Wandsworth, Putney, Battersea, Wimbledon, Richmond, Fulham, Chelsea, Kensington, Westminster and Ealing</strong>."
   },
   {
+   "t": "h3",
+   "html": "Older wiring, Part P and landlord checks"
+  },
+  {
+   "t": "p",
+   "html": "Many homes across West and South West London are Victorian or Edwardian houses and conversions, and their wiring has often been altered bit by bit over the decades. Worth mentioning when you get in touch: an old fuse box with fuses that pull out, sockets or plugs that feel warm, a burning smell, or a board with no RCD (the trip switch with a test button). We explain what we find and price any further work in writing before it starts."
+  },
+  {
+   "t": "p",
+   "html": "Some electrical jobs are notifiable under Part P of the Building Regulations. Hammersmith &amp; Fulham Council’s building control guidance lists a new circuit, a replacement consumer unit and changes to circuits in a bathroom or shower room as notifiable work. If your job is one of these, we say so at the quoting stage and tell you how it will be signed off, so you have the paperwork when you sell or let."
+  },
+  {
+   "t": "p",
+   "html": "If you let a home in England, government guidance says the electrics must be checked by a properly qualified person at least every five years, and tenants must be given proof of the check. When a report lists items that need putting right, send it to us: we price each item in writing and arrange access with your tenant."
+  },
+  {
    "t": "p",
    "html": "Not sure what's causing the electrical problem? <strong>Tell us what's happening, upload a photo and we'll determine the appropriate next step.</strong>"
   },
@@ -49,9 +65,45 @@
    "html": "<strong>Socket not working? Lights flickering? Power keeps tripping? Tell MyFixMan what's wrong.</strong>"
   },
   {
+   "t": "h2",
+   "html": "Electrical work: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "How much does it cost to call out an electrician?"
+  },
+  {
+   "t": "p",
+   "html": "There is a £69 minimum charge for any visit, and you hear about it before you book. Larger electrical jobs get a written price first, and no extra work goes on the bill without your approval. You can also suggest a figure yourself, and we will be straight with you about whether that price works for the job. For typical figures, see our <a href=\"/electrician-cost-london\">electrician cost guide</a>."
+  },
+  {
+   "t": "h3",
+   "html": "My power keeps tripping. What should I check before I call?"
+  },
+  {
+   "t": "p",
+   "html": "Note which switch on the board has gone off and what was running at the time. Unplug the appliances on that circuit and reset the switch once. If it trips again straight away, leave it off and get in touch. Never keep forcing a switch that will not stay up, and do not take the cover off the consumer unit yourself."
+  },
+  {
+   "t": "h3",
+   "html": "Do you work for landlords and letting agents?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. We can meet your tenant at the property, report back with photos and give you a written price before anything is done. A tenant booking electrical work directly needs permission from the landlord or letting agent beforehand. If you manage more than one property, our <a href=\"/landlord-maintenance\">landlord maintenance service</a> keeps repairs in one place."
+  },
+  {
+   "t": "h3",
+   "html": "How do I book an electrician?"
+  },
+  {
+   "t": "p",
+   "html": "Use the <a href=\"/get-help\">Get Help page</a> or WhatsApp 07446 464688: describe the fault and add a photo of the board or fitting with your postcode. Messages are answered between 8am and 8pm every day, usually within minutes, and same-day visits depend on availability. Every electrical job is handled by qualified, certified electricians."
+  },
+  {
    "t": "cta",
-   "href": "/electrical#8b8b73fa-0fb2-425e-a9ea-9c4a2fbfad5f",
-   "text": "CHECK ELECTRICIAN AVAILABILITY"
+   "href": "/get-help",
+   "text": "CHECK ELECTRICIAN AVAILABILITY →"
   }
  ]
 }
