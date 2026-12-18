@@ -77,6 +77,10 @@
       "html": "<a href=\"/tile-regrouting\">Regrouting tiles</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/cracked-tile-replacement\">Replacing a cracked tile</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
@@ -187,3 +191,4 @@
     }
   ]
 }
+
