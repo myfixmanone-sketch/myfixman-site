@@ -178,6 +178,10 @@
     },
     {
       "t": "li",
+      "html": "<a href=\"/tiles-falling-off\">Tiles coming loose or falling off</a>"
+    },
+    {
+      "t": "li",
       "html": "<a href=\"/multiple-home-repairs\">Several repairs in one property</a>"
     },
     {
@@ -191,4 +195,3 @@
     }
   ]
 }
-

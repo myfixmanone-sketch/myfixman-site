@@ -1,0 +1,137 @@
+{
+  "path": "/tiles-falling-off",
+  "title": "Tiles Falling Off the Wall? Causes and Fixes | MyFixMan",
+  "meta": "Tiles coming loose in a shower or on a floor? Why tiles detach, safe checks to do, when to stop and how the repair works. Post your job and name your price.",
+  "h1": "Tiles Falling Off the Wall or Floor? Causes and What to Do",
+  "blocks": [
+    {
+      "t": "h1",
+      "html": "Tiles Falling Off the Wall or Floor? Causes and What to Do"
+    },
+    {
+      "t": "p",
+      "html": "A tile that drops off a shower wall, or a floor tile that rocks underfoot, is rarely just bad luck. Tiles let go because the bond behind them has failed, and the reason for that failure decides whether the fix is a quick re-stick or a wall that needs rebuilding."
+    },
+    {
+      "t": "h2",
+      "html": "Why tiles come loose"
+    },
+    {
+      "t": "li",
+      "html": "<strong>Water getting behind them.</strong> Cracked grout or split silicone lets shower water soak the adhesive and board until they soften."
+    },
+    {
+      "t": "li",
+      "html": "<strong>The wrong backing in a wet area.</strong> Standard plasterboard or bare plaster in a shower breaks down when wet; showers need cement board or a waterproofed surface."
+    },
+    {
+      "t": "li",
+      "html": "<strong>Too much weight for the wall.</strong> Tile industry guidance (Topps Tiles and the Tile Association) limits the load to roughly 20kg per square metre on plaster and 32kg on plasterboard, including adhesive, so heavy porcelain or stone can overload a plastered wall."
+    },
+    {
+      "t": "li",
+      "html": "<strong>Poor preparation.</strong> Tiles over gloss paint, dust, wallpaper or old tiles have nothing sound to grip, and cement adhesive on unprimed gypsum plaster can fail."
+    },
+    {
+      "t": "li",
+      "html": "<strong>Patchy adhesive.</strong> Dabs instead of a full bed leave hollows that lift, especially on floors."
+    },
+    {
+      "t": "li",
+      "html": "<strong>Movement and heat.</strong> Springy boards, settling, missing movement joints or heat from a cooker or underfloor heating can shear the bond."
+    },
+    {
+      "t": "h2",
+      "html": "Safe checks you can do"
+    },
+    {
+      "t": "li",
+      "html": "Tap the tiles around the gap gently with a coin or the handle of a screwdriver. A dull, hollow note means the tile has lost its bond."
+    },
+    {
+      "t": "li",
+      "html": "Press the edge of the hole with a gloved finger. Firm, dry board is a good sign; soft, crumbling or damp material means water has been at it."
+    },
+    {
+      "t": "li",
+      "html": "Look for cracked grout, gaps or mouldy silicone along the bath or tray."
+    },
+    {
+      "t": "li",
+      "html": "Check the ceiling or the room underneath for stains."
+    },
+    {
+      "t": "li",
+      "html": "Keep the fallen tiles. If they are whole, they can often go back on."
+    },
+    {
+      "t": "h2",
+      "html": "When to stop and leave it to a professional"
+    },
+    {
+      "t": "p",
+      "html": "Stop using that shower if tiles have come off inside it, because every use pushes more water into the wall. Keep well away from anything electrical: if loose or wet tiles are near a socket, light switch, shaver point or the cable to an electric shower, do not touch the fitting and have a qualified electrician check it. Tiles bulging or sagging as a sheet can fall without warning, so clear the space below and leave them alone. Stains on the ceiling below mean a leak; see <a href=\"/bath-leaking-into-ceiling\">bath leaking through a ceiling</a> for first steps."
+    },
+    {
+      "t": "h2",
+      "html": "What the repair usually involves"
+    },
+    {
+      "t": "p",
+      "html": "A loose tile or two on sound, dry plaster can usually be taken off, cleaned of old adhesive and refixed with the right adhesive and a fresh grout line. Where the board behind is soft or wet, the tiles in that area have to come off so the damaged section can be cut out and replaced before retiling and sealing. The cause is fixed in the same visit: new silicone, regrouting, a leaking waste sorted or a floor screwed down and overboarded. Our guides to <a href=\"/cracked-tile-replacement\">replacing a cracked tile</a> and <a href=\"/tile-regrouting\">regrouting</a> cover those smaller jobs, and our <a href=\"/plastering\">plastering service</a> covers damaged walls before new tiling goes on."
+    },
+    {
+      "t": "h2",
+      "html": "Landlords and tenants"
+    },
+    {
+      "t": "p",
+      "html": "Loose shower tiles are the landlord's repair. Tenants should report them promptly by email with dated photos rather than gluing them back, as water behind tiles is easier to stop early. Landlords can have loose tiles, failed sealant and grout dealt with in one visit through our <a href=\"/landlord-maintenance\">landlord maintenance</a> work, with before and after photos for the file."
+    },
+    {
+      "t": "h2",
+      "html": "Getting it fixed"
+    },
+    {
+      "t": "p",
+      "html": "Send photos of the gap, the wall around it and any ceiling stain on our <a href=\"/get-help\">get help</a> page, together with the price that seems right to you. Any day, 8am to 8pm, we usually respond within minutes, agreeing or proposing a different amount and explaining what it covers. You get that price written down, and no one comes round until you have accepted it. Jobs start from £69 with nothing to pay for booking, and VAT is never added since we are not registered. Tile repairs carry a twelve-month workmanship guarantee, with £5 million public liability insurance behind every visit."
+    },
+    {
+      "t": "h2",
+      "html": "Loose tiles: questions people ask"
+    },
+    {
+      "t": "h3",
+      "html": "Can I just glue a fallen tile back on?"
+    },
+    {
+      "t": "p",
+      "html": "Only if the wall behind is dry and firm and you know why it fell. Grab adhesive on a wet or crumbling backing will fail again."
+    },
+    {
+      "t": "h3",
+      "html": "Is one hollow-sounding tile a problem?"
+    },
+    {
+      "t": "p",
+      "html": "One hollow tile on a dry wall may sit happily for years. Several in a shower, or hollow spots that spread, point to water or a failing bond and are worth checking before they drop."
+    },
+    {
+      "t": "h3",
+      "html": "Why do floor tiles come loose?"
+    },
+    {
+      "t": "p",
+      "html": "Usually floor movement or a patchy adhesive bed. Timber floors need to be rigid, often overboarded, before tiling, and larger floors need movement joints at the edges."
+    },
+    {
+      "t": "p",
+      "html": "Bigger jobs such as a full retile come under <a href=\"/bathroom-renovation\">bathroom renovation</a>, and you can see every other problem we handle on the <a href=\"/repair-jobs\">household repairs list</a>."
+    },
+    {
+      "t": "cta",
+      "href": "/get-help",
+      "text": "Post your loose tile job and name a price"
+    }
+  ]
+}
