@@ -26,7 +26,7 @@
   },
   {
    "t": "p",
-   "html": "<strong>Typical published London prices, checked December 2026.</strong> They come from other firms' guides, not from us, and conflicting ranges are both listed."
+   "html": "<strong>Typical published London prices, checked December 2026.</strong> Rewire figures here come from other firms' guides, not from us, and conflicting ranges are both listed."
   },
   {
    "t": "li",
@@ -187,7 +187,7 @@
   },
   {
    "t": "p",
-   "html": "Prime central postcodes such as Mayfair, Belgravia and Chelsea, plus Holland Park, Fulham, Battersea, Putney, Wimbledon, Richmond and neighbouring areas."
+   "html": "Central areas such as Mayfair, Belgravia and Chelsea, plus Holland Park, Fulham, Battersea, Putney, Wimbledon, Richmond and nearby."
   }
  ]
 }
