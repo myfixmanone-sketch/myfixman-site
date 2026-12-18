@@ -81,6 +81,10 @@
       "html": "<a href=\"/cracked-tile-replacement\">Replacing a cracked tile</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/plasterboard-hole-repair\">Patching holes in plasterboard</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
