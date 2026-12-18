@@ -108,6 +108,7 @@ NAV = [
         ("Bath replacement cost", "/bath-replacement-cost"),
         ("Rewiring cost in London", "/rewire-cost-london"),
         ("Fuse box replacement cost", "/fuse-box-cost-london"),
+        ("Kitchen worktop cost", "/kitchen-worktop-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
