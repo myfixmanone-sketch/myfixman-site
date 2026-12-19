@@ -89,6 +89,10 @@
       "html": "<a href=\"/wall-crack-repair\">Filling cracks in walls</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/laminate-floor-repair\">Repairing laminate flooring</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
