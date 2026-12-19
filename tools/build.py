@@ -113,6 +113,7 @@ NAV = [
         ("Basin and vanity unit cost", "/basin-vanity-cost"),
         ("EICR cost in London", "/eicr-cost-london"),
         ("Wall panelling cost in London", "/wall-panelling-cost"),
+        ("Outside tap cost in London", "/outside-tap-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
