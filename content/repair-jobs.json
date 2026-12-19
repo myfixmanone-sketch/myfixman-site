@@ -205,6 +205,10 @@
       "html": "<a href=\"/multiple-home-repairs\">Several repairs in one property</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/gate-wont-close\">Garden gate won't close or latch</a>"
+    },
+    {
       "t": "p",
       "html": "Wondering about cost first? See our <a href=\"/handyman-cost-london\">handyman</a>, <a href=\"/plumber-cost-london\">plumber</a>, <a href=\"/electrician-cost-london\">electrician</a> and <a href=\"/painter-cost-london\">painter</a> price guides for London."
     },
