@@ -97,6 +97,10 @@
       "html": "<a href=\"/kitchen-cupboard-door-repair\">Fixing kitchen cupboard doors</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/fence-panel-repair\">Fence panels and posts</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
