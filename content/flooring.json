@@ -25,6 +25,22 @@
    "html": "MyFixMan provides flooring services across London, with particular focus on <strong>West, South West and Central London</strong>, including <strong>Wandsworth, Putney, Battersea, Wimbledon, Richmond, Fulham, Chelsea, Kensington, Westminster and Ealing</strong>."
   },
   {
+   "t": "h3",
+   "html": "Victorian ground floors and flats above other flats"
+  },
+  {
+   "t": "p",
+   "html": "Many terraced houses in Fulham, Battersea, Putney and Wandsworth were built with suspended timber ground floors: boards laid on joists over an open void, with air bricks in the outside walls letting air move underneath. Historic England points out that these vents are easily obstructed, for instance when the ground outside has been raised. Before a new floor goes over old boards, we check that the boards are firm, look for soft or damp timber, and make sure nothing we fit cuts off that airflow. Where original boards have to come up, they are lifted carefully so they can go back in their place."
+  },
+  {
+   "t": "p",
+   "html": "In flats, the lease matters as much as the floor itself. The Leasehold Advisory Service explains that a lease may require floors to stay carpeted or covered with a noise-reducing material, and that replacing carpet with laminate or wood could then breach it; even where carpet is not required, the landlord’s permission may still be needed. Read the lease, or check with the managing agent, before any boards are ordered, and we will price whatever underlay or conditions the building’s consent sets out."
+  },
+  {
+   "t": "p",
+   "html": "If only a few boards are damaged, swapping them is often enough and costs far less than a new floor. See <a href=\"/laminate-floor-repair\">how damaged laminate boards are repaired</a>."
+  },
+  {
    "t": "p",
    "html": "Not sure which flooring option is right? <strong>Tell us what you have now and what you want to achieve.</strong>"
   },
@@ -33,9 +49,45 @@
    "html": "<strong>New floor. Better finish. MyFixMan.</strong>"
   },
   {
+   "t": "h2",
+   "html": "Flooring: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "How much does it cost to fit or repair a floor?"
+  },
+  {
+   "t": "p",
+   "html": "Small floor repairs start at our £69 minimum charge, which you know before anyone visits. Larger jobs get a written quote from your photos and room sizes, or after a visit, and nothing is added to it without your approval. You can also suggest your own figure, and we will say honestly whether the job can be done properly for it. For typical London prices, see our <a href=\"/flooring-cost-london\">flooring cost guide</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Do you also sort out the skirting, doors and decorating?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. A new floor often means trimming doors so they clear it, refitting or replacing skirting and touching up the walls afterwards. We handle those jobs too, so you have one contact and one written price for the whole room."
+  },
+  {
+   "t": "h3",
+   "html": "Can you replace flooring between tenancies?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Worn hallway floors and boards swollen by kitchen or bathroom leaks are typical end-of-tenancy items. We can arrange access with the agent or tenant, send photos and price the work in writing. A tenant needs the landlord or letting agent to agree before booking any flooring work. Read more about our <a href=\"/landlord-maintenance\">landlord maintenance service</a>."
+  },
+  {
+   "t": "h3",
+   "html": "What should I send for a flooring quote?"
+  },
+  {
+   "t": "p",
+   "html": "Rough room sizes, photos of the current floor and doorways, the flooring you have chosen if you already know, which floor the flat is on and whether there is a lift, plus your postcode. Send them through the <a href=\"/get-help\">Get Help page</a> or by WhatsApp to 07446 464688. We answer from 8am to 8pm every day, normally within minutes."
+  },
+  {
    "t": "cta",
-   "href": "/flooring#775bf215-5310-41a7-9fc4-7346af7b9372",
-   "text": "TELL US ABOUT YOUR FLOOR"
+   "href": "/get-help",
+   "text": "Get a free flooring quote →"
   }
  ]
 }
