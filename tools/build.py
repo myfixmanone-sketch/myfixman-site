@@ -115,6 +115,7 @@ NAV = [
         ("Wall panelling cost in London", "/wall-panelling-cost"),
         ("Outside tap cost in London", "/outside-tap-cost"),
         ("Artex removal cost in London", "/artex-removal-cost"),
+        ("Leak detection cost in London", "/leak-detection-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
