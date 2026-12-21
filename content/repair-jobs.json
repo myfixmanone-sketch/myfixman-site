@@ -109,6 +109,10 @@
       "html": "<a href=\"/tenancy-touch-up-painting\">Touch-up painting before check-out</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/bath-panel-replacement\">Replacing a bath panel</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
