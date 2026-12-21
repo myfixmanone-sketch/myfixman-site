@@ -1,0 +1,169 @@
+{
+ "path": "/doorbell-not-working",
+ "title": "Doorbell Not Working? Causes and Fixes | London | MyFixMan",
+ "meta": "Doorbell gone silent? Causes for wireless, wired and smart doorbells, safe checks to try, when to call an electrician, and how to get a price from MyFixMan.",
+ "h1": "Doorbell Not Working? Find Out Why It Has Gone Quiet",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Doorbell Not Working? Find Out Why It Has Gone Quiet"
+  },
+  {
+   "t": "p",
+   "html": "A silent doorbell means missed deliveries and visitors left on the step. Most failures have simple causes, and several can be checked in minutes without tools. What matters first is knowing which kind of bell you have: battery wireless, wired chime, or a smart video doorbell."
+  },
+  {
+   "t": "h2",
+   "html": "Likely causes"
+  },
+  {
+   "t": "li",
+   "html": "<strong>Flat batteries</strong> in the push, the chime or both. Cold weather drains them faster."
+  },
+  {
+   "t": "li",
+   "html": "<strong>A worn or wet push button.</strong> Rain and frost corrode or stick the contacts."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Lost pairing</strong> on a wireless set, often after a battery change or power cut."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Range and interference.</strong> Thick walls, metal doors or a new porch can block the signal."
+  },
+  {
+   "t": "li",
+   "html": "<strong>A failed bell transformer</strong> on a wired system. It steps mains down to low voltage and usually sits near the fuse board."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Loose or broken bell wire</strong>, often where it passes through a replaced or planed door frame."
+  },
+  {
+   "t": "li",
+   "html": "<strong>A sticky chime mechanism.</strong> Old chimes have plungers that gather dust and stop striking."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Wi-Fi or app settings</strong> on a smart doorbell: a new router password, weak signal at the door, or notifications off."
+  },
+  {
+   "t": "h2",
+   "html": "Safe checks you can do yourself"
+  },
+  {
+   "t": "li",
+   "html": "Fit fresh batteries of the type printed in the instructions, in the push and the chime, the right way round."
+  },
+  {
+   "t": "li",
+   "html": "Re-pair a wireless set using the maker's steps."
+  },
+  {
+   "t": "li",
+   "html": "Bring a plug-in or portable chime into the hallway next to the door. If it rings there, the problem is range rather than a fault."
+  },
+  {
+   "t": "li",
+   "html": "Check the chime's volume switch and any \"silent\" or night mode."
+  },
+  {
+   "t": "li",
+   "html": "For a smart doorbell, check the app, the battery level and whether the Wi-Fi signal reaches the front door."
+  },
+  {
+   "t": "li",
+   "html": "If every light on one circuit is also off, look at the fuse board from a dry floor: a switch in the off position can be put back up once. If it trips again, leave it off."
+  },
+  {
+   "t": "h2",
+   "html": "When to stop and call a professional"
+  },
+  {
+   "t": "p",
+   "html": "Battery bells are low risk. Wired bells are not: the transformer has mains electricity on one side. Do not open the transformer, the fuse board or any wiring behind a faceplate. Get a qualified electrician if:"
+  },
+  {
+   "t": "li",
+   "html": "the transformer feels hot, smells of burning or hums loudly;"
+  },
+  {
+   "t": "li",
+   "html": "you see scorch marks, melted plastic or bare wires anywhere on the system;"
+  },
+  {
+   "t": "li",
+   "html": "water has got into the push or the chime and a fuse or trip switch has gone;"
+  },
+  {
+   "t": "li",
+   "html": "you want a wired or smart doorbell powered from the mains rather than batteries."
+  },
+  {
+   "t": "p",
+   "html": "In a block of flats, the door entry phone and the communal front-door buzzer usually belong to the building. Report those faults to the managing agent rather than booking a repair yourself. Tenants should report a broken doorbell to the landlord or agent, with a short description of what has already been tried."
+  },
+  {
+   "t": "h2",
+   "html": "What the fix usually involves"
+  },
+  {
+   "t": "p",
+   "html": "Often a new push, chime or wireless kit is cheaper than chasing an old fault. On wired systems an electrician tests the transformer output and the bell wire, then replaces whichever part has failed. A battery wireless set avoids new cable through a decorated hallway, though range needs testing in solid-walled period houses. Smart doorbells may need a compatible transformer or chime adaptor, checked before anything is bought."
+  },
+  {
+   "t": "p",
+   "html": "All electrical work, including wired doorbells and transformers, is done by <a href=\"/electrical\">qualified, certified electricians</a>. It can be added to other small jobs on one visit through our <a href=\"/trusted-handyman\">handyman service</a>, or for rental homes through <a href=\"/landlord-maintenance\">landlord maintenance</a>."
+  },
+  {
+   "t": "h2",
+   "html": "Getting it sorted with MyFixMan"
+  },
+  {
+   "t": "p",
+   "html": "Tell us about the doorbell on our <a href=\"/get-help\">get help form</a>, with a photo of the push and chime and a figure that feels fair. From 8am to 8pm each day we normally answer within minutes, either taking your figure or naming ours with the reason. Your price is confirmed in writing, and an electrician or handyman is only booked once you accept."
+  },
+  {
+   "t": "p",
+   "html": "Small jobs begin at £69, posting costs nothing and, since MyFixMan is not registered for VAT, no VAT is charged. Doorbell repairs come with a 12-month guarantee on our workmanship, and £5 million of public liability cover protects every doorbell visit."
+  },
+  {
+   "t": "h2",
+   "html": "Doorbell questions"
+  },
+  {
+   "t": "h3",
+   "html": "Why did my wireless doorbell stop after I changed the batteries?"
+  },
+  {
+   "t": "p",
+   "html": "Some sets lose their pairing when the power drops, and some need batteries of a specific type. Re-pair the push and chime following the maker's steps, and if it still fails, the push itself may be faulty."
+  },
+  {
+   "t": "h3",
+   "html": "Can a wired doorbell be replaced with a video doorbell?"
+  },
+  {
+   "t": "p",
+   "html": "Often, yes, if the existing transformer supplies the voltage it needs. Send us the model you have in mind and a photo of the old setup so the electrician can check before the visit."
+  },
+  {
+   "t": "h3",
+   "html": "Is a broken doorbell the landlord's job to fix?"
+  },
+  {
+   "t": "p",
+   "html": "It depends on the tenancy agreement, but a doorbell supplied with the property is usually the landlord's to repair. Report it in writing and let the landlord or agent arrange the work."
+  },
+  {
+   "t": "p",
+   "html": "Other household faults, from sticking drawers to frozen pipes, are gathered on our <a href=\"/repair-jobs\">repair jobs page</a> with a short guide for each."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Post your job and name your price"
+  }
+ ]
+}
