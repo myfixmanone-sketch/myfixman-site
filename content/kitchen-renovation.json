@@ -25,6 +25,22 @@
    "html": "MyFixMan provides kitchen renovation services across London, with particular focus on <strong>West, South West and Central London</strong>, including <strong>Wandsworth, Putney, Battersea, Wimbledon, Richmond, Fulham, Chelsea, Kensington, Westminster and Ealing</strong>."
   },
   {
+   "t": "h3",
+   "html": "Narrow rear kitchens, leasehold flats and the regulations"
+  },
+  {
+   "t": "p",
+   "html": "In many Victorian and Edwardian terraces in Fulham, Battersea, Wandsworth and Putney, the kitchen sits in a narrow rear wing beside the side passage. Space is tight, walls are rarely square and the pipework has often been altered more than once, so we check wall condition, floor levels and where the waste can run before suggesting a layout. Knocking through into the side return or removing a wall is building work in its own right, and we tell you at the quote stage if a structural engineer or building control needs to be involved."
+  },
+  {
+   "t": "p",
+   "html": "In a leasehold flat, a new kitchen usually needs the freeholder’s agreement before work starts. Kensington and Chelsea Council, for example, asks its own leaseholders to obtain formal landlord’s consent for kitchen refurbishments and a licence for alterations before walls are moved or removed. Private freeholders and managing agents often set similar conditions, along with working hours and lift bookings in mansion blocks. Read your lease and speak to the managing agent before ordering units; we can give them a written description of the planned work."
+  },
+  {
+   "t": "p",
+   "html": "Some kitchen work also falls under the Building Regulations. In England, adding a new circuit, such as a dedicated cooker supply, or replacing the consumer unit is notifiable electrical work, and we explain how it will be signed off. Where a kitchen needs extract ventilation, Approved Document F sets a minimum of 30 litres per second for a cooker hood, or 60 for an extract fan elsewhere in the room; see our guide to <a href=\"/extractor-fan-fitting\">extractor fan fitting</a>. Gas is outside our work: the law says only a Gas Safe registered engineer may connect or disconnect a gas hob or cooker."
+  },
+  {
    "t": "p",
    "html": "Not sure which trades you'll need? <strong>Tell us what you want to change and we'll determine the appropriate next steps.</strong>"
   },
@@ -33,9 +49,45 @@
    "html": "<strong>One kitchen. Multiple trades. One point of contact. MyFixMan.</strong>"
   },
   {
+   "t": "h2",
+   "html": "Kitchen renovation: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "How is a kitchen renovation priced?"
+  },
+  {
+   "t": "p",
+   "html": "Each kitchen is quoted in writing once we have seen photos and measurements, or the room itself, and the quote sets out what every trade will do. Nothing is added without your approval, you are welcome to name your price for us to consider, and the finished kitchen comes with a 12-month guarantee on our workmanship. Smaller kitchen repairs start at our £69 minimum charge. Our <a href=\"/kitchen-fitting-cost\">kitchen fitting cost guide</a> explains what drives the total."
+  },
+  {
+   "t": "h3",
+   "html": "Will you install units I have ordered from a supplier?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Plenty of customers order units from a kitchen supplier and ask us to install them. Share the supplier’s plan or order list plus some pictures of the space, and we will quote for installing it along with the plumbing, electrics, tiling and decorating it involves. Agree the delivery date with us before you order, so the room is ready when the units arrive."
+  },
+  {
+   "t": "h3",
+   "html": "Do you renovate kitchens in rental properties?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Landlords often replace a tired kitchen between tenancies while the property is empty. We can meet the letting agent on site, send photos, price everything in writing and keep you updated if you live elsewhere. A tenant should only arrange kitchen work after the landlord or letting agent has agreed to it. See our <a href=\"/landlord-maintenance\">landlord maintenance service</a> for regular work."
+  },
+  {
+   "t": "h3",
+   "html": "What should I send for a kitchen quote?"
+  },
+  {
+   "t": "p",
+   "html": "Photos of each wall, rough room measurements, what you want to keep or replace, any plans or supplier quotes you already have, and your postcode. The quickest route is the <a href=\"/get-help\">Get Help page</a>, or a WhatsApp message to 07446 464688. Our team replies from 8am until 8pm, weekends included, and a first reply normally comes within minutes."
+  },
+  {
    "t": "cta",
-   "href": "/kitchen-renovation#6a175d0d-a4eb-4702-b5e2-258395ee56b6",
-   "text": "TELL US ABOUT YOUR KITCHEN"
+   "href": "/get-help",
+   "text": "Get a free kitchen quote →"
   }
  ]
 }
