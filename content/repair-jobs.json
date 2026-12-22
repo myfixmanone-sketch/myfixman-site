@@ -113,6 +113,10 @@
       "html": "<a href=\"/bath-panel-replacement\">Replacing a bath panel</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/key-safe-fitting\">Fitting a key safe</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
