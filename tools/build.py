@@ -123,6 +123,7 @@ NAV = [
         ("Chandelier fitting cost", "/chandelier-fitting-cost"),
         ("Wet room cost in London", "/wet-room-cost"),
         ("Staircase repair cost", "/staircase-repair-cost"),
+        ("Repointing cost", "/repointing-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
