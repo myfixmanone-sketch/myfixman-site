@@ -1,6 +1,6 @@
 {
  "path": "/bathroom-renovation",
- "title": "Bathroom Renovation London | Bathroom Refurbishment | MyFixMan",
+ "title": "Bathroom Renovation London | Refurbishment | MyFixMan",
  "meta": "Bathroom renovation in London for homes, flats and rental properties. Plumbing, tiling, electrical work and fitting coordinated through one contact.",
  "h1": "Bathroom Renovation in London",
  "blocks": [
@@ -29,6 +29,22 @@
    "html": "MyFixMan provides bathroom renovation services across London, with particular focus on <strong>West, South West and Central London</strong>, including <strong>Wandsworth, Putney, Battersea, Wimbledon, Richmond, Fulham, Chelsea, Kensington, Westminster and Ealing</strong>."
   },
   {
+   "t": "h3",
+   "html": "Back-addition bathrooms, flats above flats and the regulations"
+  },
+  {
+   "t": "p",
+   "html": "Across Fulham, Wandsworth, Putney and Battersea, the bathroom in a Victorian or Edwardian terrace is often upstairs in the rear back addition, above the kitchen, or in a room that was turned into a bathroom long after the house was built. Before we suggest a new layout we look at the condition of the floor joists, how far the waste has to travel to the soil stack and what is underneath, because a leak here usually shows up first on the kitchen ceiling. Moving a toilet away from the stack, or adding a shower where there was none, is planned and priced before anything is ordered."
+  },
+  {
+   "t": "p",
+   "html": "In flats, the bigger worry is the home below. We seal the floor and the walls around the shower properly, test every new joint before the tiling goes on and keep you, the managing agent or the neighbour downstairs informed if water has already come through. Wandsworth Council, for example, tells its leaseholders that renewing a bathroom does not normally need its permission unless the work is structural or affects communal drainage, and still suggests checking with the estate manager first. Private leases vary, so read yours or ask your managing agent before booking."
+  },
+  {
+   "t": "p",
+   "html": "Some bathroom work is covered by the Building Regulations. In England, a new circuit (for example for an electric shower) and changes to existing circuits in the spaces around a bath or shower are notifiable, so our certified electricians tell you at quote stage how that part will be signed off. Approved Document F expects a bathroom extract fan to remove at least 15 litres of air per second, which matters in windowless London shower rooms; see our guide to <a href=\"/extractor-fan-fitting\">extractor fan fitting</a>. Work on a gas boiler or gas supply is outside what we do and must be carried out by a Gas Safe registered engineer."
+  },
+  {
    "t": "p",
    "html": "Not sure which trades you'll need? <strong>Tell us what you want to change and we'll determine the appropriate next steps.</strong>"
   },
@@ -37,9 +53,45 @@
    "html": "<strong>One bathroom. Multiple trades. One point of contact. MyFixMan.</strong>"
   },
   {
+   "t": "h2",
+   "html": "Bathroom renovation: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "How do you price a bathroom renovation?"
+  },
+  {
+   "t": "p",
+   "html": "We price every bathroom in writing after seeing photos and measurements, or the room itself, with the plumbing, electrics, tiling and finishing set out separately. If something unexpected turns up once the old suite is out, we explain it and wait for your approval before doing any extra work. You can name your price for us to consider. Smaller bathroom repairs start from the £69 minimum charge, and every finished bathroom comes with 12 months of guarantee on the workmanship. For typical market figures, read our <a href=\"/bathroom-refit-cost\">bathroom refit cost guide</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Can I buy the bath, shower and tiles myself?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Many customers choose their own suite, taps and tiles, and we fit them. Send us the product list or links before you buy, so we can confirm the sizes suit the room, the valves suit your water pressure and the waste can be routed where you want it. We can also suggest what to order if you would rather not choose every item."
+  },
+  {
+   "t": "h3",
+   "html": "Do you renovate bathrooms in rented flats and houses?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Landlords and agents often ask us to replace a worn bathroom between lets, or to repair one after a leak while tenants are living there. We can arrange access, send progress photos and put the price in writing for owners who live elsewhere. Tenants should only book bathroom work once the landlord or letting agent has given permission. More on our <a href=\"/landlord-maintenance\">landlord maintenance service</a>."
+  },
+  {
+   "t": "h3",
+   "html": "What do you need from me for a bathroom quote?"
+  },
+  {
+   "t": "p",
+   "html": "A few photos of the whole room including the floor and ceiling, rough measurements, what you want changed and your postcode. Upload everything on our <a href=\"/get-help\">Get Help page</a>, or WhatsApp the photos to 07446 464688. Someone from the team picks up messages from 8am to 8pm, including Saturdays and Sundays, and a reply typically arrives within minutes."
+  },
+  {
    "t": "cta",
-   "href": "/bathroom-renovation#1f71252e-3807-4d64-a3be-719e9abba20a",
-   "text": "TELL US ABOUT YOUR BATHROOM"
+   "href": "/get-help",
+   "text": "Get a free bathroom quote →"
   }
  ]
 }
