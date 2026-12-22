@@ -117,6 +117,10 @@
       "html": "<a href=\"/key-safe-fitting\">Fitting a key safe</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/door-handle-replacement\">Replacing door handles and latches</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
