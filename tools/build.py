@@ -128,6 +128,7 @@ NAV = [
         ("Gutter repair cost in London", "/gutter-repair-cost"),
         ("Garden lighting cost in London", "/garden-lighting-cost"),
         ("Storage heater cost in London", "/storage-heater-cost"),
+        ("Stopcock replacement cost", "/stopcock-replacement-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
