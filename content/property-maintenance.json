@@ -1,7 +1,7 @@
 {
  "path": "/property-maintenance",
- "title": "Property Maintenance London | Repairs & Maintenance | MyFixMan",
- "meta": "Property maintenance in London for homeowners,landlords and property managers.Handyman,plumbing, electrical, decorating and general repairs through one contact.",
+ "title": "Property Maintenance London | Homes & Landlords | MyFixMan",
+ "meta": "Property maintenance in London for homeowners, landlords and property managers: handyman, plumbing, electrics, decorating and repairs. Written quote first.",
  "h1": "Property Maintenance in London",
  "blocks": [
   {
@@ -37,12 +37,69 @@
    "html": "MyFixMan provides property maintenance across London, with particular focus on <strong>West, South West and Central London</strong>, including <strong>Wandsworth, Putney, Battersea, Wimbledon, Richmond, Fulham, Chelsea, Kensington, Westminster and Ealing</strong>."
   },
   {
+   "t": "h3",
+   "html": "Terraces split into flats: who maintains what"
+  },
+  {
+   "t": "p",
+   "html": "Across Fulham, Chelsea, Wandsworth and the surrounding areas, many of the homes we look after are Victorian and Edwardian terraces, often divided into two or three flats, alongside mansion blocks with a managing agent. The same small jobs tend to come back each year: sealant around baths and showers breaking down, sash windows swelling and sticking after a wet winter, worn paint on stairs and hallways, and dripping taps or running toilets. Putting these on one list for a planned visit means fewer separate call-outs and fewer problems left until they get worse."
+  },
+  {
+   "t": "p",
+   "html": "In a leasehold flat, the lease decides who pays for which repair. Hammersmith &amp; Fulham Council, for example, tells its own leaseholders that the council handles the roof, external walls, window frames, guttering, drains and communal stairs, while the leaseholder looks after the inside: window glass, ceiling plaster, floorboards, internal doors, the plumbing and electrics serving only that flat, and the decoration. Private leases vary, so if a leak or crack might come from the structure or a neighbouring flat, we tell you before quoting and you can raise that part with the freeholder or managing agent."
+  },
+  {
+   "t": "p",
+   "html": "Landlords in England also have checks the law requires, such as a working smoke alarm on each storey people live on, plus a CO alarm in any lived-in room that has a fixed combustion appliance (gas cookers excepted). We can test and fit alarms during a maintenance visit (see <a href=\"/smoke-alarm-fitting\">smoke alarm fitting</a>) and price any repairs listed in an electrical report in writing. Annual gas safety checks are not something we carry out; book a Gas Safe registered engineer for those."
+  },
+  {
    "t": "p",
    "html": "Landlord or property manager with several issues? <strong>Send us the complete job list instead of contacting different trades separately.</strong>"
   },
   {
    "t": "p",
    "html": "<strong>Multiple problems. One contact. MyFixMan.</strong>"
+  },
+  {
+   "t": "h2",
+   "html": "Property maintenance: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "Can you visit on a regular schedule?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Homeowners, landlords and agents can agree a list of checks and small repairs with us and choose how often we come. After each visit you get photos of what was done and a written price for anything else we found, and nothing beyond the agreed list is started without your say-so. Landlords and agents can read more on our <a href=\"/landlord-maintenance\">landlord maintenance page</a>."
+  },
+  {
+   "t": "h3",
+   "html": "How do you charge for maintenance work?"
+  },
+  {
+   "t": "p",
+   "html": "Every visit is quoted in writing before work begins, and our minimum call-out charge is £69. Several small jobs at the same address are priced together as one visit, and you are welcome to suggest your own figure first. Our <a href=\"/handyman-cost-london\">handyman price guide</a> explains what affects the cost of typical jobs in London."
+  },
+  {
+   "t": "h3",
+   "html": "Is your maintenance work guaranteed and insured?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Every job we do carries a 12-month workmanship guarantee. We are also fully insured: MyFixMan carries £5 million in public liability cover. Electrical jobs go to our qualified, certified electricians. If a managing agent or block needs proof of cover before we start, we can send it ahead of the visit."
+  },
+  {
+   "t": "h3",
+   "html": "How do I send you a maintenance list?"
+  },
+  {
+   "t": "p",
+   "html": "Write the jobs down room by room, add photos and the postcode, and post it on our <a href=\"/get-help\">Get Help page</a> or WhatsApp it to 07446 464688. Replies go out 8am–8pm, seven days, normally within minutes, and urgent jobs can be marked ASAP or Today."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Get a free maintenance quote →"
   }
  ]
 }
