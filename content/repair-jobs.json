@@ -121,6 +121,10 @@
       "html": "<a href=\"/door-handle-replacement\">Replacing door handles and latches</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/kitchen-sink-replacement\">Replacing a kitchen sink</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
