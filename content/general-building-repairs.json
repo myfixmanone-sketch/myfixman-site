@@ -25,6 +25,26 @@
    "html": "MyFixMan provides building and property repair services across London, with particular focus on <strong>West, South West and Central London</strong>, including <strong>Wandsworth, Putney, Battersea, Wimbledon, Richmond, Fulham, Chelsea, Kensington, Westminster and Ealing</strong>."
   },
   {
+   "t": "h3",
+   "html": "Party walls, old brickwork and houses split into flats"
+  },
+  {
+   "t": "p",
+   "html": "Much of the housing we work on in Fulham, Battersea, Putney and Wandsworth is Victorian and Edwardian brick terraces. That means most building repairs involve a wall shared with a neighbour, brickwork well over a century old, or a house that has been divided into flats, and each of those changes how a job is planned and priced."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Party walls.</strong> In England and Wales, the Party Wall etc. Act 1996 means work such as cutting into a shared wall for a beam, raising it or rebuilding it needs written notice to the neighbour, normally two months before that work starts. The government’s explanatory booklet says minor jobs such as drilling for shelves, cutting in wiring or sockets, and replastering generally need no notice, provided they cannot affect the wall’s strength or the neighbour’s side. If a job you ask us to price falls under the Act, the quote says so, so that notice can be served before a start date is agreed."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Old brickwork.</strong> Houses built before the early twentieth century were almost always pointed with lime mortar. Local Authority Building Control (LABC) advises replacing lime with lime, because a hard cement mix traps moisture in the wall and can crack the bricks themselves. When we repair or repoint period brickwork, the written quote states which mortar we will use and why; typical prices are in our <a href=\"/repointing-cost\">repointing cost guide</a>."
+  },
+  {
+   "t": "p",
+   "html": "<strong>Flats.</strong> In a converted house or a mansion block, the lease often makes the freeholder responsible for the main walls, roof and structure, so a crack or damp patch inside a flat may need the managing agent involved. If the cause looks like it sits in a part of the building you are not responsible for, we tell you before you pay for a repair."
+  },
+  {
    "t": "p",
    "html": "Not sure which trade you need? <strong>Tell us what's wrong and we'll determine the appropriate next step.</strong>"
   },
@@ -33,9 +53,45 @@
    "html": "<strong>One property. Multiple repairs. MyFixMan.</strong>"
   },
   {
+   "t": "h2",
+   "html": "Building repairs: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "How much do general building repairs cost?"
+  },
+  {
+   "t": "p",
+   "html": "Every job is priced in writing before it begins, from photos or a site visit, and small repairs start at our £69 minimum charge. If something unexpected turns up once work is under way, we stop and check with you before doing more. You can also name the figure you would like to pay, and we will tell you honestly whether the repair can be done properly for it. Our <a href=\"/handyman-cost-london\">handyman price guide</a> shows typical costs for smaller jobs."
+  },
+  {
+   "t": "h3",
+   "html": "Can you deal with several building jobs at one property?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Send the full list, for example a cracked ceiling, a door frame that has dropped and a section of loose render, and we price it as one job with each item shown separately, so you choose what goes ahead. Where part of the work needs another trade, we coordinate it and tell you who is doing what."
+  },
+  {
+   "t": "h3",
+   "html": "Do you carry out building repairs for landlords and managing agents?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Making good after a leak, repairs between tenancies and looking after the fabric of let houses and flats are regular requests. We can arrange access with the tenant, send photos and price each repair in writing. If you rent the property, please check with your landlord or letting agent first. More on our <a href=\"/landlord-maintenance\">landlord maintenance service</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Are you insured, and is the work guaranteed?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. The business is fully insured with £5 million public liability cover, and the workmanship on every job is guaranteed for 12 months. Freeholders and managing agents who need proof of cover before work starts can request it alongside the quote. For a price, use the <a href=\"/get-help\">Get Help page</a> to send photos and your postcode, or send a WhatsApp to 07446 464688 any day between 8am and 8pm."
+  },
+  {
    "t": "cta",
-   "href": "/general-building-repairs#5a6f9673-e7ed-4ae2-8b82-eb561000795f",
-   "text": "TELL US WHAT NEEDS DOING"
+   "href": "/get-help",
+   "text": "Get a free building repair quote →"
   }
  ]
 }
