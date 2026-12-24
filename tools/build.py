@@ -130,6 +130,7 @@ NAV = [
         ("Storage heater cost in London", "/storage-heater-cost"),
         ("Stopcock replacement cost", "/stopcock-replacement-cost"),
         ("Immersion heater cost", "/immersion-heater-cost"),
+        ("Water softener cost", "/water-softener-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
