@@ -131,6 +131,7 @@ NAV = [
         ("Stopcock replacement cost", "/stopcock-replacement-cost"),
         ("Immersion heater cost", "/immersion-heater-cost"),
         ("Water softener cost", "/water-softener-cost"),
+        ("Doorbell fitting cost", "/doorbell-install-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
