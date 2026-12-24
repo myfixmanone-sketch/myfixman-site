@@ -133,6 +133,10 @@
       "html": "<a href=\"/letterbox-fitting\">Fitting or replacing a letterbox</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/door-closer-fitting\">Fitting a door closer</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
