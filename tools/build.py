@@ -134,6 +134,7 @@ NAV = [
         ("Doorbell fitting cost", "/doorbell-install-cost"),
         ("Ceiling fan fitting cost", "/ceiling-fan-cost"),
         ("Electric radiator fitting cost", "/electric-radiator-cost"),
+        ("Carpenter cost in London", "/carpenter-cost-london"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
