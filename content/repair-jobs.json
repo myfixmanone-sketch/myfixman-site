@@ -137,6 +137,10 @@
       "html": "<a href=\"/door-closer-fitting\">Fitting a door closer</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/towel-rail-fitting\">Fitting a heated towel rail</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
