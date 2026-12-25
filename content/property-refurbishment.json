@@ -49,6 +49,62 @@
    "html": "Refurbishment and improvement works for rental properties, investment properties and homes being prepared for sale or letting."
   },
   {
+   "t": "h3",
+   "html": "Refurbishing older West London homes: checks before the strip-out"
+  },
+  {
+   "t": "p",
+   "html": "Much of the housing in Fulham, Battersea, Wandsworth and Putney is Victorian and Edwardian terraces, many of them now split into flats, alongside mansion blocks closer to Chelsea and Kensington. In homes of that age, the real condition of the wiring, pipework, ceilings and floor joists usually only shows once old finishes come off. That is why we look behind the surfaces at the survey visit and tell you in the quote which items depend on what we find, rather than discovering them halfway through the job."
+  },
+  {
+   "t": "p",
+   "html": "The order of work matters as much as the trades. A typical sequence is strip-out and repairs, first-fix plumbing and electrics, plastering, then kitchens, bathrooms and second fix, with decorating and <a href=\"/flooring\">flooring</a> left until last so new finishes are not damaged. Each trade is booked in that order through one contact, so you are not chasing five separate firms to turn up at the right moment."
+  },
+  {
+   "t": "p",
+   "html": "Two checks come before anything is opened up. First, the Health and Safety Executive advises treating buildings built or refurbished before 2000 as likely to contain asbestos, and having materials surveyed before work disturbs the fabric where it could be hidden; if textured ceilings, old floor tiles or boxing look suspect, we say so and pause until they have been tested. Second, planning: Hammersmith &amp; Fulham Council uses Article 4 directions, especially in conservation areas, to remove some permitted development rights, so alterations that elsewhere need no planning permission can need it there. If your house or flat is in a conservation area, check with the council before changing anything on the front of the building."
+  },
+  {
+   "t": "p",
+   "html": "In a leasehold flat, the lease often requires the freeholder's written consent before walls, kitchens or bathrooms are altered. Ask your managing agent early, because a licence for alterations can take longer to arrange than the work itself. For typical figures, see our <a href=\"/flat-refurbishment-cost\">flat refurbishment cost guide</a>."
+  },
+  {
+   "t": "h2",
+   "html": "Refurbishment: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "How do you price a refurbishment?"
+  },
+  {
+   "t": "p",
+   "html": "After the survey visit you receive one written quote, broken down by room and by trade, so you can see where the money goes and decide what to include. Nothing is added to the job unless you approve it first. If you already have a budget in mind, tell us the figure and we will say honestly what it can cover. Smaller repair jobs have a £69 minimum charge."
+  },
+  {
+   "t": "h3",
+   "html": "Can I stay in the property while it is refurbished?"
+  },
+  {
+   "t": "p",
+   "html": "Often, yes, when the work goes room by room. We agree with you which rooms will be out of use and when, and we note in the quote the days you will be without a working kitchen or bathroom, so you can plan around them. For a full strip-out of a house or flat, moving out for part of the work is usually quicker and cleaner."
+  },
+  {
+   "t": "h3",
+   "html": "Do you refurbish rental flats between tenancies?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Landlords and letting agents ask us to bring empty flats back to a lettable standard, from patching and repainting to new flooring, a kitchen or a bathroom, with photos sent as the work progresses. Tenants who want improvements need the agreement of their landlord or agent before we start. Ongoing upkeep is covered on our <a href=\"/landlord-maintenance\">landlord maintenance page</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Is the work insured and guaranteed?"
+  },
+  {
+   "t": "p",
+   "html": "Yes on both counts. We work fully insured with £5 million public liability cover. Any electrics on a refurbishment are handled by certified, qualified electricians, and every job comes with twelve months’ guarantee on workmanship. The simplest way to begin is to list the rooms and jobs, add a few photos and your postcode, and send them via the <a href=\"/get-help\">Get Help page</a>, or message 07446 464688 on WhatsApp. Replies normally come within minutes, between 8am and 8pm on every day of the week."
+  },
+  {
    "t": "h2",
    "html": "Tell us about your refurbishment"
   },
@@ -58,8 +114,8 @@
   },
   {
    "t": "cta",
-   "href": "/property-refurbishment",
-   "text": "Planning a refurbishment?"
+   "href": "/get-help",
+   "text": "Get a free refurbishment quote →"
   }
  ]
 }
