@@ -137,6 +137,7 @@ NAV = [
         ("Carpenter cost in London", "/carpenter-cost-london"),
         ("Grab rail fitting cost", "/grab-rail-cost"),
         ("Cooker hood fitting cost", "/cooker-hood-cost"),
+        ("Cold water tank cost", "/cold-water-tank-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
