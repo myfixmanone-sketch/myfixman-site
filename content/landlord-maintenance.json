@@ -1,6 +1,6 @@
 {
  "path": "/landlord-maintenance",
- "title": "Landlord Maintenance London | Repairs Between Lets | MyFixMan",
+ "title": "Landlord Maintenance London | Rental Repairs | MyFixMan",
  "meta": "Repairs for London landlords: tenant call-outs, EICR remedial work and end-of-tenancy fixes. One contact for every trade, with photos and written quotes.",
  "h1": "Property Maintenance for London Landlords",
  "blocks": [
@@ -42,6 +42,22 @@
   },
   {
    "t": "h4",
+   "html": "Licensed rentals and converted houses in West London"
+  },
+  {
+   "t": "p",
+   "html": "Many of the rentals we look after are flats in Victorian and Edwardian houses that were split up decades ago, or flats in mansion blocks, and some of them fall under a council licensing scheme. Hammersmith &amp; Fulham Council requires a selective licence for privately rented homes on a list of named streets, which in Fulham includes Fulham Road, New King's Road, Wandsworth Bridge Road, Dawes Road and North End Road, and it runs a borough-wide additional licence for many shared houses and bedsits. Kensington and Chelsea brought in its own additional licensing scheme for houses in multiple occupation in June 2023."
+  },
+  {
+   "t": "p",
+   "html": "A licence sets minimum standards for how the home is managed, and the council can inspect. If an inspection or a licence condition leaves you with a list of repairs, pass it on and we will quote every item in writing, agree access with the tenants and send photos once it is finished, so you have a record to show the council. Street lists and scheme dates change, so check your council's current list for your address. We carry out the repairs; we do not make licence applications."
+  },
+  {
+   "t": "p",
+   "html": "In a converted house, a fault often starts in one flat and shows up in another: a shower leak stains the ceiling below, or a blocked shared waste backs up into a neighbour's sink. We note which flat and which part of the building the cause is in, and tell you if it looks like the freeholder's or managing agent's responsibility before you pay for anything. Our guide to a <a href=\"/ceiling-water-leak\">water leak through the ceiling</a> explains the first steps."
+  },
+  {
+   "t": "h4",
    "html": "Clear quotes, photos and payment"
   },
   {
@@ -55,6 +71,42 @@
   {
    "t": "p",
    "html": "Send your job list, report or tenant's message on WhatsApp to 07446 464688, or email <a href=\"mailto:myfixmanone@gmail.com\">myfixmanone@gmail.com</a>. We cover Westminster, Pimlico, Mayfair, Belgravia, Chelsea, Kensington, Fulham, Battersea, Wandsworth, Putney, Wimbledon and Richmond. If you live abroad, see how we look after properties for <a href=\"/overseas-property-owners\">overseas owners</a>. If you have a long list of jobs, see how we handle <a href=\"/multiple-home-repairs\">multiple home repairs</a> in one visit."
+  },
+  {
+   "t": "h2",
+   "html": "Landlord maintenance: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "What does a landlord repair cost?"
+  },
+  {
+   "t": "p",
+   "html": "Each job is priced in writing before anything starts, with a £69 minimum call-out charge. Several jobs at one address go on a single quote, extra work waits for your approval, and you are welcome to name your price first. Typical figures are in our <a href=\"/landlord-maintenance-cost\">landlord maintenance cost guide</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Can my tenant contact you directly?"
+  },
+  {
+   "t": "p",
+   "html": "Yes, once you have told us they may. We agree access times with them, copy you on the photos and the written quote, and start only when you or your agent say yes, unless the job falls under a spending limit you have set."
+  },
+  {
+   "t": "h3",
+   "html": "Do you deal with tenants' damp and mould complaints?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. We look for the cause first, such as a leak, failed sealant or poor ventilation, put that right, then treat and redecorate the affected area. Our page on <a href=\"/black-mould-in-bathroom\">black mould in a bathroom</a> covers what can be checked before we visit."
+  },
+  {
+   "t": "h3",
+   "html": "How do I send you a job?"
+  },
+  {
+   "t": "p",
+   "html": "Use our <a href=\"/get-help\">Get Help page</a>, or send the details and postcode on WhatsApp to 07446 464688. We answer 8am–8pm, seven days a week, usually within minutes. The work itself is guaranteed for a year (12 months), and proof of insurance can go to you or your managing agent before work begins."
   },
   {
    "t": "cta",
