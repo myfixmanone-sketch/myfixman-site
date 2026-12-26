@@ -141,6 +141,7 @@ NAV = [
         ("Kitchen door replacement cost", "/kitchen-door-cost"),
         ("Downlight installation cost", "/downlight-install-cost"),
         ("Socket installation cost", "/socket-install-cost"),
+        ("Boiling water tap fitting cost", "/boiling-tap-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
