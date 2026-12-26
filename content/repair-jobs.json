@@ -149,6 +149,10 @@
       "html": "<a href=\"/stair-gate-fitting\">Fitting stair gates</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/window-restrictor-fitting\">Child-safe window restrictors</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
