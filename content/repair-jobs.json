@@ -153,6 +153,10 @@
       "html": "<a href=\"/window-restrictor-fitting\">Child-safe window restrictors</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/door-trimming\">Trimming doors after new flooring</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
