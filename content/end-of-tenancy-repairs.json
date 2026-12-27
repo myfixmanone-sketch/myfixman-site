@@ -1,6 +1,6 @@
 {
  "path": "/end-of-tenancy-repairs",
- "title": "End of Tenancy Repairs London | Landlords & Tenants | MyFixMan",
+ "title": "End of Tenancy Repairs London | Landlord & Tenant | MyFixMan",
  "meta": "Repairs and redecoration before check-out or between lets in London: patching, painting, sealant, doors, taps and flooring. One contact, with photos.",
  "h1": "End of Tenancy Repairs in London",
  "blocks": [
@@ -22,7 +22,7 @@
   },
   {
    "t": "p",
-   "html": "Holes from pictures and shelves, marked walls, a loose door handle, a broken blind, mouldy silicone round the bath: small jobs that are easy to leave until the last week. Send us photos and your check-out date and we will quote the lot, do it before you hand back the keys and send photos of the finished work. Landlords cannot deduct for fair wear and tear, such as light scuffs or worn carpet, so we focus on actual damage. Check with your landlord or agent before redecorating, as redecoration without permission can itself lead to a claim. This is general information, not legal advice."
+   "html": "<a href=\"/plasterboard-hole-repair\">Holes from pictures and shelves</a>, marked walls, a loose door handle, a broken blind, mouldy silicone round the bath: small jobs that are easy to leave until the last week. Send us photos and your check-out date and we will quote the lot, do it before you hand back the keys and send photos of the finished work. Landlords cannot deduct for fair wear and tear, such as light scuffs or worn carpet, so we focus on actual damage. Check with your landlord or agent before redecorating, as redecoration without permission can itself lead to a claim. This is general information, not legal advice."
   },
   {
    "t": "h4",
@@ -31,6 +31,22 @@
   {
    "t": "p",
    "html": "Send us the check-out report and we will quote every repair on it in one go. We work in the right order, filling and making good before painting, so the property is ready for photos, viewings and the next tenant as soon as possible. You get before and after photos for your records and for any deposit claim. For repairs during a tenancy, see our <a href=\"/landlord-maintenance\">landlord maintenance service</a>."
+  },
+  {
+   "t": "h4",
+   "html": "Check-out week in West London flats"
+  },
+  {
+   "t": "p",
+   "html": "In Hammersmith &amp; Fulham, renting privately is now the most common way to live: the council's borough profile puts it at 37% of households, and three in four homes in the borough are flats or maisonettes. Much of our work between lets is in flats like these across Fulham, Chelsea, Kensington and Battersea, where a managing agent, a porter or a shared staircase sits between us and the front door."
+  },
+  {
+   "t": "p",
+   "html": "Before we book, we ask about the block's rules: the hours when drilling and sanding are allowed, whether the lift has to be reserved or protected, and where materials may be left. Communal floors are covered on the way in, and the stairs and landings are kept clear while we work."
+  },
+  {
+   "t": "p",
+   "html": "Since 1 May 2026, most private tenancies in England have been periodic, and a tenant can usually end one by giving two months' notice. With no fixed end date to plan around, check-out can arrive sooner than expected, so landlords and agents are welcome to send the repair list as soon as notice is given. We price it in writing, schedule the work for the gap between check-out and the next move-in, and send dated photos for the deposit record."
   },
   {
    "t": "h4",
@@ -55,6 +71,42 @@
   {
    "t": "p",
    "html": "Send photos, your postcode and your check-out date on WhatsApp to 07446 464688, or email <a href=\"mailto:myfixmanone@gmail.com\">myfixmanone@gmail.com</a>. We work 8am to 8pm, 7 days a week, across West, South West and Central London. Got a long list of jobs? See how we handle <a href=\"/multiple-home-repairs\">multiple home repairs</a> in one visit."
+  },
+  {
+   "t": "h2",
+   "html": "End of tenancy repairs: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "What will the check-out repairs cost?"
+  },
+  {
+   "t": "p",
+   "html": "Our minimum charge for a visit is £69, and the whole check-out list goes on one written quote before anything is done. Nothing is added without your approval, and you can name your price first. Typical figures for common items are in our <a href=\"/end-tenancy-repair-cost\">end of tenancy repair cost guide</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Will your repairs guarantee I get my deposit back?"
+  },
+  {
+   "t": "p",
+   "html": "Nobody can promise that. Deductions are agreed between tenant and landlord, or decided by the deposit scheme if there is a dispute. What we can do is put right the damage that has been listed and send dated photos of the finished work, which you can use as evidence. Tenants should agree any redecoration with the landlord or agent first."
+  },
+  {
+   "t": "h3",
+   "html": "Can you do the work once the tenant has moved out?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. With the property empty, we agree how the keys are collected and returned, or meet the agent or porter on site, then send photos as each item is finished. For walls and woodwork that only need freshening up, see our <a href=\"/tenancy-touch-up-painting\">tenancy touch-up painting</a> page."
+  },
+  {
+   "t": "h3",
+   "html": "How quickly can you start?"
+  },
+  {
+   "t": "p",
+   "html": "Send the check-out report or photos, the postcode and the date the property must be ready using our <a href=\"/get-help\">Get Help page</a>; WhatsApp on 07446 464688 works too. Messages are answered from 8am to 8pm, seven days, normally within a few minutes, and same-day visits are possible subject to availability. Our workmanship carries a 12-month guarantee."
   },
   {
    "t": "cta",
