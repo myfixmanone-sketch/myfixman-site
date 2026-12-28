@@ -161,6 +161,10 @@
       "html": "<a href=\"/cat-flap-fitting\">Putting in a cat flap</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/dimmer-switch-fitting\">Fitting an LED dimmer switch</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },

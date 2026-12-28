@@ -1,0 +1,161 @@
+{
+ "path": "/dimmer-switch-fitting",
+ "title": "Dimmer Switch Fitting in London | MyFixMan",
+ "meta": "Fitting an LED-compatible dimmer switch in London: trailing-edge vs leading-edge, load limits, smart dimmers, what to send and how to book.",
+ "h1": "Dimmer Switch Fitting in London: LED-Friendly Dimmers Done Properly",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Dimmer Switch Fitting in London: LED-Friendly Dimmers Done Properly"
+  },
+  {
+   "t": "p",
+   "html": "Most dimmer complaints come from a mismatch: a dimmer built for filament bulbs now running a ceiling full of LEDs. Picking the right dimmer for those lamps matters as much as the fitting, and both are mains work for a qualified electrician."
+  },
+  {
+   "t": "h2",
+   "html": "Choosing a dimmer that suits your lights"
+  },
+  {
+   "t": "li",
+   "html": "<strong>Trailing-edge dimmers.</strong> Usually the better match for dimmable LEDs and LED drivers, with smoother, quieter dimming."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Leading-edge dimmers.</strong> The older design for filament and halogen bulbs; with LEDs they often hum or flicker."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Minimum and maximum load.</strong> Each dimmer has an LED wattage range. One small LED can fall below the minimum and flicker; too many lamps overload it."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Dimmable lamps only.</strong> A bulb not marked dimmable will not dim well on any dimmer."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Smart dimmers.</strong> App-controlled dimmers often need a neutral wire at the switch, which many older London homes lack; no-neutral models may need a small load stabiliser at the light."
+  },
+  {
+   "t": "h2",
+   "html": "What changes the time and price"
+  },
+  {
+   "t": "li",
+   "html": "<strong>Number of gangs.</strong> A multi-gang dimmer takes longer to wire and is derated, so each gang carries less load."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Two-way switching.</strong> Lights switched from two places need a two-way-capable dimmer or a master-and-slave pair."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Back box depth.</strong> Dimmers are deeper than plain switches, so a shallow box may need deepening and a little making good."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Metal plates.</strong> Steel and brass plates must be earthed, so an earth at the switch is checked first."
+  },
+  {
+   "t": "li",
+   "html": "<strong>What is found behind the plate.</strong> Old rubber cable, scorching or loose connections are reported to you before work continues."
+  },
+  {
+   "t": "p",
+   "html": "A December 2026 search for London dimmer fitting prices returned figures only from booking platforms and lead-generation websites, so none are given here; your switches get a written price of their own."
+  },
+  {
+   "t": "h2",
+   "html": "What to send us"
+  },
+  {
+   "t": "li",
+   "html": "Pictures of every switch to be changed, plate on, and the lights each one controls."
+  },
+  {
+   "t": "li",
+   "html": "The lamp type and wattage printed on a bulb or driver, or the box it came in."
+  },
+  {
+   "t": "li",
+   "html": "How many places each light is switched from, and whether you want smart or app control."
+  },
+  {
+   "t": "li",
+   "html": "Any dimmer you have already bought, with its model name."
+  },
+  {
+   "t": "li",
+   "html": "Floor, lift, parking and whether you own or rent the home."
+  },
+  {
+   "t": "p",
+   "html": "In bathrooms a dimmer is normally kept outside the room or a pull-cord control is used, so tell us if the light is in a bathroom."
+  },
+  {
+   "t": "h2",
+   "html": "Safety first"
+  },
+  {
+   "t": "p",
+   "html": "Please do not take a switch plate off yourself: a switch box can hold cables from more than one circuit, so one breaker off does not prove it is dead. If a dimmer is warm to the touch, buzzes loudly, smells of burning or shows brown marks around the plate, stop using that light, switch the lighting circuit off at the fuse board where you can do so from a dry floor, and leave it for an electrician. All our dimmers are fitted by qualified, certified electricians, who test the circuit before and after."
+  },
+  {
+   "t": "h2",
+   "html": "Landlords and tenants"
+  },
+  {
+   "t": "p",
+   "html": "Switches are part of the fixed wiring, so tenants should report a faulty dimmer rather than change it. Landlords can group dimmer swaps with other work in one visit via our <a href=\"/landlord-maintenance\">landlord maintenance</a> plans."
+  },
+  {
+   "t": "h2",
+   "html": "How booking works"
+  },
+  {
+   "t": "p",
+   "html": "Post the switches on our <a href=\"/get-help\">get help</a> form with pictures and the sum that seems fair to you. Any day, 8am until 8pm, a reply usually comes within minutes, accepting your number or putting forward ours with a short reason. The price we settle on reaches you in writing, and an electrician is only booked once you have agreed."
+  },
+  {
+   "t": "p",
+   "html": "A dimmer call is charged from £69, nothing is payable for posting, and MyFixMan charges no VAT because it has no VAT registration. Each dimmer we install is covered by our workmanship guarantee for twelve months, and every electrical call is insured, with cover for public liability of £5 million."
+  },
+  {
+   "t": "h2",
+   "html": "Dimmer switch questions"
+  },
+  {
+   "t": "h3",
+   "html": "Why does my new LED bulb flicker on the dimmer?"
+  },
+  {
+   "t": "p",
+   "html": "Usually it is a leading-edge dimmer, or the LED load is under its minimum; a trailing-edge LED dimmer normally cures it. If several lights flicker without a dimmer involved, see our guide to <a href=\"/lights-flickering\">flickering lights</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Can any light switch be changed for a dimmer?"
+  },
+  {
+   "t": "p",
+   "html": "Most can, but the box depth, the number of lights and whether there is a neutral wire decide which dimmer will work. The electrician confirms this from your photos or on arrival."
+  },
+  {
+   "t": "h3",
+   "html": "Do I need a certificate for a new dimmer?"
+  },
+  {
+   "t": "p",
+   "html": "Replacing a switch on an existing circuit is usually not notifiable building work, but our electricians still test it and can give you a record of what was done."
+  },
+  {
+   "t": "p",
+   "html": "For whole fittings rather than switches, read our page on <a href=\"/light-fitting-replacement\">replacing a light fitting</a>, or see our <a href=\"/electrical\">electrical services</a>. Our <a href=\"/repair-jobs\">repair jobs index</a> has a page for each of the other small fixes we handle, from cat flaps to drain smells."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Post your job and name your price"
+  }
+ ]
+}
