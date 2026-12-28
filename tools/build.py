@@ -149,6 +149,7 @@ NAV = [
         ("Gate repair cost", "/gate-repair-cost"),
         ("Cat flap fitting cost", "/cat-flap-cost"),
         ("Patio door repair cost", "/patio-door-repair-cost"),
+        ("Tap replacement cost", "/tap-replacement-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
