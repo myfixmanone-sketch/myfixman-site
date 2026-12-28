@@ -1,0 +1,161 @@
+{
+ "path": "/overflow-pipe-dripping",
+ "title": "Overflow Pipe Dripping Outside? Causes and Fixes | MyFixMan",
+ "meta": "Overflow pipe dripping outside your London home? Find which tank it serves, safe checks, when to get a plumber and how MyFixMan fixes it. Name your price.",
+ "h1": "Overflow Pipe Dripping Outside? Tracing Which Tank Is Behind It",
+ "blocks": [
+  {
+   "t": "h1",
+   "html": "Overflow Pipe Dripping Outside? Tracing Which Tank Is Behind It"
+  },
+  {
+   "t": "p",
+   "html": "A small pipe poking out of an outside wall that drips or runs steadily is a warning pipe doing its job: it is telling you that a tank or cistern indoors is filling past its safe level. The fault is nearly always a valve, and finding which fitting the pipe serves can mostly be done from inside."
+  },
+  {
+   "t": "h2",
+   "html": "Which pipe is it?"
+  },
+  {
+   "t": "li",
+   "html": "<strong>Directly outside a bathroom or WC:</strong> usually the toilet cistern overflow; modern cisterns overflow into the pan instead."
+  },
+  {
+   "t": "li",
+   "html": "<strong>High up under the eaves:</strong> often the cold water storage tank in the loft, or the smaller heating feed-and-expansion tank beside it."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Near the boiler, usually copper and turned towards the wall:</strong> this is the boiler pressure relief pipe, not an overflow. Leave it to a Gas Safe registered engineer; MyFixMan does no boiler or gas work."
+  },
+  {
+   "t": "li",
+   "html": "<strong>White or grey plastic pipe from a condensing boiler:</strong> the condensate pipe, which drips normally while the boiler runs."
+  },
+  {
+   "t": "li",
+   "html": "<strong>Short pipe from a tundish by a hot water cylinder:</strong> an unvented cylinder discharging, which needs a specialist installer qualified for that cylinder."
+  },
+  {
+   "t": "h2",
+   "html": "Likely causes of a running overflow"
+  },
+  {
+   "t": "li",
+   "html": "<strong>A worn fill or float valve washer:</strong> the valve never quite closes, so water creeps up to the overflow."
+  },
+  {
+   "t": "li",
+   "html": "<strong>The float set too high:</strong> often after a new valve or a previous repair."
+  },
+  {
+   "t": "li",
+   "html": "<strong>A stuck, bent or waterlogged float:</strong> common with old brass ballvalves in lofts."
+  },
+  {
+   "t": "li",
+   "html": "<strong>A worn flush valve in the toilet:</strong> water keeps passing into the pan, which looks like an overflow fault."
+  },
+  {
+   "t": "h2",
+   "html": "Safe checks you can make"
+  },
+  {
+   "t": "li",
+   "html": "Flush each toilet in turn and watch the outside pipe; if dripping starts or stops with one cistern, you have found it."
+  },
+  {
+   "t": "li",
+   "html": "Only go into the loft if there are boards to stand on; look, but never lean over an open tank."
+  },
+  {
+   "t": "li",
+   "html": "Gently lift a float arm: if the flow into the tank stops, the valve or float level is at fault."
+  },
+  {
+   "t": "li",
+   "html": "Turning the isolation valve on the pipe feeding that tank or cistern a quarter turn stops the overflow while you wait for a repair."
+  },
+  {
+   "t": "p",
+   "html": "Never block the end of a warning pipe to stop the noise or the drip: it is the only thing protecting your ceilings from a tank that overfills."
+  },
+  {
+   "t": "h2",
+   "html": "When to hand it to a professional"
+  },
+  {
+   "t": "li",
+   "html": "Water coming through a ceiling or wetting a light fitting: turn the supply off, stay clear of the electrics and read our <a href=\"/ceiling-water-leak\">ceiling leak guide</a>. Any wiring that has got wet should be looked at by a qualified electrician before use."
+  },
+  {
+   "t": "li",
+   "html": "An isolation valve or stop tap that will not turn by hand; forcing old valves can snap them."
+  },
+  {
+   "t": "li",
+   "html": "A loft tank that is rusty, split, uncovered or sagging on its base."
+  },
+  {
+   "t": "li",
+   "html": "The relief pipe by the boiler or a cylinder tundish discharging: not a job for a handyman or general plumber."
+  },
+  {
+   "t": "li",
+   "html": "Flats with a shared tank or a pipe dripping onto a neighbour's terrace: tell the managing agent. Tenants should report the drip to the landlord with a photo rather than buy parts."
+  },
+  {
+   "t": "h2",
+   "html": "What the fix usually involves"
+  },
+  {
+   "t": "p",
+   "html": "Most dripping overflows are sorted in one visit: a new washer or diaphragm, a replacement fill valve, the float reset to the correct level, or a new flush valve seal. Where the tank itself is past saving, our <a href=\"/cold-water-tank-cost\">cold water tank price guide</a> explains what replacement involves, and a toilet that runs into the pan is covered on <a href=\"/toilet-keeps-running\">toilet keeps running</a>."
+  },
+  {
+   "t": "p",
+   "html": "Post the drip on our <a href=\"/get-help\">get help page</a> with a photo of the outside pipe and a sum you would be content to pay. Every day, 8am to 8pm, an answer usually lands within minutes, agreeing your amount or naming ours with a short explanation. That figure is then confirmed in writing, and a plumber is only booked when you say so."
+  },
+  {
+   "t": "p",
+   "html": "An overflow repair has a £69 minimum charge, nothing is charged for posting, and the invoice shows no VAT as MyFixMan has no VAT registration. Valves we renew are covered by our twelve-month guarantee on workmanship, and every plumbing call is insured, public liability among our cover at £5 million. Landlords can group overflow checks with other jobs on a <a href=\"/landlord-maintenance\">planned landlord maintenance visit</a>."
+  },
+  {
+   "t": "h2",
+   "html": "Overflow pipe questions"
+  },
+  {
+   "t": "h3",
+   "html": "Is a dripping overflow urgent?"
+  },
+  {
+   "t": "p",
+   "html": "Rarely, but fix it within days: it wastes metered water, stains brickwork and can freeze in winter, letting the tank overfill indoors."
+  },
+  {
+   "t": "h3",
+   "html": "Why does it only drip at night?"
+  },
+  {
+   "t": "p",
+   "html": "Mains pressure rises overnight when demand falls, pushing a tired valve past its seal."
+  },
+  {
+   "t": "h3",
+   "html": "Can I just cut the pipe shorter or cap it?"
+  },
+  {
+   "t": "p",
+   "html": "No. Capping removes the warning and lets an overfilling tank flood the room below; the valve needs repairing instead."
+  },
+  {
+   "t": "p",
+   "html": "Pipework and tank valves are part of our <a href=\"/plumbing\">plumbing service</a>. Leaks, smells and other plumbing faults each get a short guide on the <a href=\"/repair-jobs\">repair jobs index</a>, alongside the jobs we take on."
+  },
+  {
+   "t": "cta",
+   "href": "/get-help",
+   "text": "Post your overflow drip – name your price"
+  }
+ ]
+}
