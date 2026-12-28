@@ -1,6 +1,6 @@
 {
  "path": "/overseas-property-owners",
- "title": "Property Repairs for Owners Living Abroad | London | MyFixMan",
+ "title": "Property Repairs for Overseas Owners | London | MyFixMan",
  "meta": "Own a London home or rental but live abroad? We collect keys, assess repairs, send photos and one written quote, then coordinate every trade.",
  "h1": "Property Repairs for Owners Who Live Abroad",
  "blocks": [
@@ -42,6 +42,22 @@
   },
   {
    "t": "h4",
+   "html": "Empty between lets: council tax rules and keeping the flat safe"
+  },
+  {
+   "t": "p",
+   "html": "Owners abroad often leave a flat empty for a few weeks between tenants, or keep it furnished for their own visits. Councils now charge more for some of these homes. Kensington and Chelsea, for example, has added a 100% premium on furnished second homes from 1 April 2026, so the bill is twice the normal rate, and a home left empty and substantially unfurnished for a year or more pays at least double. Other boroughs set their own rules, so check with the council that sends your bill."
+  },
+  {
+   "t": "p",
+   "html": "Government guidance lists exceptions that councils must apply, including up to 12 months for a home actively marketed for let and, for long-term empty homes, up to 12 months while major repairs or structural alterations are needed or under way. We do not give tax advice, but we can help keep the empty period short: one written quote for every trade, work booked in the right order, and dated photos and an invoice that show what was done and when."
+  },
+  {
+   "t": "p",
+   "html": "While a flat stands empty, small faults go unnoticed: a slow leak from the flat above, a washer that has started to drip, a cistern that refills all day or damp spreading behind a wardrobe. On a check visit we look for these, send you photos and price any repair in writing before anything is touched. If a stain appears on a ceiling, our <a href=\"/ceiling-water-leak\">ceiling water leak guide</a> explains the first steps to take with neighbours and the managing agent."
+  },
+  {
+   "t": "h4",
    "html": "Clear quotes and payment"
   },
   {
@@ -55,6 +71,42 @@
   {
    "t": "p",
    "html": "Message us on WhatsApp at +44 7446 464688 or email <a href=\"mailto:myfixmanone@gmail.com\">myfixmanone@gmail.com</a>. We work 8am to 8pm UK time, 7 days a week, and can take on same-day and urgent repairs when availability allows. We cover West, South West and Central London, from Mayfair, Belgravia and Westminster to Chelsea, Kensington, Fulham and Wandsworth."
+  },
+  {
+   "t": "h2",
+   "html": "Owners abroad: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "Can you deal with a repair without me travelling to London?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Tell us the problem, or forward the tenant's message or the agent's report, and we arrange access and visit. You get photos and a written quote to approve by message. Our minimum charge is £69, no extra item goes ahead unless you say yes, and you are free to propose a price of your own."
+  },
+  {
+   "t": "h3",
+   "html": "Can you look after several jobs in one visit?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Send the full list and we price it as one job, item by item, bringing in the other trades where needed. Our <a href=\"/handyman-cost-london\">handyman price guide</a> shows typical London costs, and <a href=\"/multiple-home-repairs\">who to call for several repairs</a> explains how one contact works."
+  },
+  {
+   "t": "h3",
+   "html": "Can you check on the property regularly?"
+  },
+  {
+   "t": "p",
+   "html": "For owners who want planned visits, we agree a checklist and how often to come, send photos after each visit and price any repair before doing it. Details are on our <a href=\"/landlord-maintenance\">landlord maintenance service</a> page."
+  },
+  {
+   "t": "h3",
+   "html": "Is MyFixMan insured, and do you guarantee the work?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. We hold £5 million of public liability insurance, and every repair we carry out comes with a 12-month guarantee on the workmanship. Proof of cover can go to you or your agent before the job starts. To begin, use the <a href=\"/get-help\">Get Help page</a> or send a WhatsApp message; between 8am and 8pm London time, every day, we normally answer within minutes."
   },
   {
    "t": "cta",
