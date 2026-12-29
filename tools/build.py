@@ -153,6 +153,7 @@ NAV = [
         ("Floorboard repair cost", "/floorboard-repair-cost"),
         ("Hallway and stairs painting cost", "/hallway-painting-cost"),
         ("Front door painting cost", "/front-door-painting-cost"),
+        ("Parquet repair cost", "/parquet-repair-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
