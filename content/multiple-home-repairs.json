@@ -22,7 +22,7 @@
   },
   {
    "t": "p",
-   "html": "Send us your list with a few photos on WhatsApp, or describe it on our Get Help page. We look at everything together, visit if we need to see it in person, and send one written quote with a clear scope for each item. Then we plan the work in the right order, so the plumbing is done before the plaster and the plaster before the paint. You deal with one contact from the first message to the last job. Small jobs are paid on completion; for larger projects we take 50% on acceptance and 50% on completion."
+   "html": "Send us your list with a few photos on WhatsApp, or describe it on our <a href=\"/get-help\">Get Help page</a>. We look at everything together, visit if we need to see it in person, and send one written quote with a clear scope for each item. Then we plan the work in the right order, so the plumbing is done before the plaster and the plaster before the paint. You deal with one contact from the first message to the last job. Small jobs are paid on completion; for larger projects we take 50% on acceptance and 50% on completion."
   },
   {
    "t": "h4",
@@ -46,7 +46,23 @@
   },
   {
    "t": "p",
-   "html": "Check-out reports and inspection notes usually list a mix of jobs across several trades. Send us the report and we will quote the whole list in one go, work through it, and send photos before and after. If you can't be at the property, we can collect keys or meet the tenant. This helps get a property ready for the next tenancy without managing several contractors."
+   "html": "<a href=\"/end-of-tenancy-repairs\">Check-out reports</a> and inspection notes usually list a mix of jobs across several trades. Send us the report and we will quote the whole list in one go, work through it, and send photos before and after. If you can't be at the property, we can collect keys or meet the tenant. This helps get a property ready for the next tenancy without managing several contractors."
+  },
+  {
+   "t": "h4",
+   "html": "Buying a period house? Turning the survey into one job list"
+  },
+  {
+   "t": "p",
+   "html": "Many buyers in Fulham, Putney, Wandsworth and Battersea move into Victorian or Edwardian terraces, and the RICS Home Survey they commission can list a dozen items spread across several trades. In Level 2 and Level 3 reports each part of the building gets a condition rating: 1 means no repair is currently needed, 2 marks defects to repair or replace that are not serious or urgent, and 3 marks defects that are serious or need repairing or investigating urgently."
+  },
+  {
+   "t": "p",
+   "html": "Send us the report, or just the sections rated 2 and 3, with a few photos once you have access. We price everything we can take on in one written quote, line by line, and plan it in a sensible order: stop water getting in first, then repair plaster and joinery, then decorate. Items we can usually handle include worn bath and shower sealant, <a href=\"/sash-window-stuck\">sash windows that stick</a>, <a href=\"/cracks-in-ceiling\">cracked ceilings</a>, loose floorboards and dripping taps."
+  },
+  {
+   "t": "p",
+   "html": "A surveyor’s inspection is visual and does not assess the safety of the electrics or gas, so the report may simply recommend further investigation. Our qualified, certified electricians can look into the electrical items and price any work in writing. Anything involving the boiler or gas supply goes to a Gas Safe registered engineer instead. If an item calls for a structural engineer, we tell you that before you pay us anything."
   },
   {
    "t": "h4",
@@ -55,6 +71,42 @@
   {
    "t": "p",
    "html": "MyFixMan covers handyman work, plumbing, electrical work, painting and decorating, plastering, flooring, bathrooms, kitchens and general building repairs across West, South West and Central London. We work 8am to 8pm, 7 days a week. Send your list and photos on WhatsApp (07446 464688) or through our Get Help page, and we will come back to you with one clear quote."
+  },
+  {
+   "t": "h2",
+   "html": "Several repairs: questions before you book"
+  },
+  {
+   "t": "h3",
+   "html": "How do you price a list of different jobs?"
+  },
+  {
+   "t": "p",
+   "html": "Each item gets its own line in one written quote, so you can see what everything costs and choose what goes ahead. Our minimum charge is £69, nothing is added to the list without your approval, and if you have a figure in mind you can name your price. Typical London rates are in our <a href=\"/handyman-cost-london\">handyman price guide</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Do I need to be at home for every job?"
+  },
+  {
+   "t": "p",
+   "html": "No. Tell us how we get in, whether that is a key safe, a neighbour, a porter or your letting agent, and we send photos as each item is finished so you can check the work from wherever you are."
+  },
+  {
+   "t": "h3",
+   "html": "Can you fix the items a tenant has reported?"
+  },
+  {
+   "t": "p",
+   "html": "Yes, once the landlord or agent has agreed the work. Tenants should get that agreement before booking, so the landlord knows what is being done and who is paying. For regular visits and repair lists across a rental portfolio, see our <a href=\"/landlord-maintenance\">landlord maintenance service</a>."
+  },
+  {
+   "t": "h3",
+   "html": "Is the work guaranteed?"
+  },
+  {
+   "t": "p",
+   "html": "Yes. We stand behind our workmanship on every finished item for 12 months. Public liability insurance of £5 million is in place for each visit. To start, post your list on the <a href=\"/get-help\">Get Help page</a> or send it by WhatsApp. Lines are open 8am–8pm, every day, and replies tend to come within minutes."
   },
   {
    "t": "cta",
