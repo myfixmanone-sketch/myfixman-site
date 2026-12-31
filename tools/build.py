@@ -159,6 +159,7 @@ NAV = [
         ("Patio repair cost", "/patio-repair-cost"),
         ("Garden wall repair cost", "/garden-wall-repair-cost"),
         ("Kitchen sink cost", "/kitchen-sink-cost"),
+        ("Shower pump cost", "/shower-pump-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
