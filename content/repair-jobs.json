@@ -193,6 +193,10 @@
       "html": "<a href=\"/shaver-socket-fitting\">Bathroom shaver sockets</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/washing-line-fitting\">Rotary and retractable washing lines</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
