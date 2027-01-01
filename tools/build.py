@@ -163,6 +163,7 @@ NAV = [
         ("PAT testing cost", "/pat-testing-cost"),
         ("Extractor fan cost", "/extractor-fan-cost"),
         ("Induction hob cost", "/induction-hob-cost"),
+        ("Shower screen cost", "/shower-screen-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
