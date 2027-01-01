@@ -1,0 +1,189 @@
+{
+  "path": "/electrical-fault-cost",
+  "title": "Electrical Fault Finding Cost London 2027 | MyFixMan",
+  "meta": "What electrical fault finding costs in London in 2027: call-out and hourly rates, tripping RCDs, dead sockets, London cost drivers and how to name your price.",
+  "h1": "Electrical Fault Finding Cost in London (2027)",
+  "blocks": [
+    {
+      "t": "h1",
+      "html": "Electrical Fault Finding Cost in London (2027)"
+    },
+    {
+      "t": "h2",
+      "html": "The short answer"
+    },
+    {
+      "t": "p",
+      "html": "Tracing an electrical fault in a London home usually costs somewhere between £100 and £250 for the visit and the diagnosis, before any parts or repair. One dead socket, or a breaker that trips with one appliance, is often found inside the first hour; random trips take longer."
+    },
+    {
+      "t": "p",
+      "html": "With MyFixMan the smallest job is £69; you pay no booking fee, and no VAT applies because the company is not VAT-registered. Once a price is agreed, a certified electrician comes to find the fault."
+    },
+    {
+      "t": "h2",
+      "html": "Market estimates: what London electricians charge to find a fault"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Typical published London prices, checked January 2027.</strong> Ranges below are from other firms' guides and job listings, not from MyFixMan."
+    },
+    {
+      "t": "li",
+      "html": "Call-out plus the first hour of diagnosis, London and the South East: £120–£180, including VAT (Fantastic Services cost guide, updated September 2026)"
+    },
+    {
+      "t": "li",
+      "html": "Each further hour of testing in London and the South East: £55–£85 (Fantastic Services, September 2026)"
+    },
+    {
+      "t": "li",
+      "html": "Complex or intermittent faults in London and the South East: £200–£350 or more (Fantastic Services, September 2026)"
+    },
+    {
+      "t": "li",
+      "html": "A London fault-finding service, weekdays 8am–6pm: £61 for the first half hour, then £49 per half hour, one-hour minimum, taxes included (Fantastic Handyman London price list, updated March 2026)"
+    },
+    {
+      "t": "li",
+      "html": "London electrician first hour, often including basic fault finding: up to about £100, later hours around £45 (Checkatrade hourly rate guide, 2026)"
+    },
+    {
+      "t": "li",
+      "html": "Electrician jobs posted in London: £65–£150, median £100 (Airtasker London, updated December 2026)"
+    },
+    {
+      "t": "p",
+      "html": "By symptom, the same Fantastic Services guide gives UK-wide diagnosis-only ranges and suggests adding 20–30% in London: tripping RCD or fuse £80–£180, a dead socket or circuit £80–£150, flickering or failing lights £80–£160, loss of power to part of the home £100–£200, and a burning smell or scorch marks £120–£250."
+    },
+    {
+      "t": "h2",
+      "html": "What the fee normally covers, and what it does not"
+    },
+    {
+      "t": "p",
+      "html": "A fair diagnostic price includes travel, isolating the circuit safely, insulation-resistance and continuity testing, checking the fuse board and the accessories on the faulty circuit, and a plain explanation of what failed."
+    },
+    {
+      "t": "p",
+      "html": "Usually extra: replacement breakers, RCDs or RCBOs, new sockets or switches, cable repairs inside walls, and making good. An EICR is a separate, fuller inspection; see our <a href=\"/eicr-cost-london\">EICR cost guide</a> if a landlord certificate is what you actually need. If the board itself is the problem, our <a href=\"/fuse-box-cost-london\">fuse box replacement guide</a> shows the likely next bill."
+    },
+    {
+      "t": "h2",
+      "html": "Why tracing a fault costs more in London"
+    },
+    {
+      "t": "li",
+      "html": "<strong>Old and altered wiring.</strong> Period houses are often rewired piecemeal, leaving hidden junction boxes and board labels that no longer match."
+    },
+    {
+      "t": "li",
+      "html": "<strong>Lifting floors and opening ceilings.</strong> Cable runs hidden under parquet, fitted carpets or lath-and-plaster ceilings take longer to reach without damage."
+    },
+    {
+      "t": "li",
+      "html": "<strong>Flats in mansion blocks.</strong> Meter cupboards can be in the basement or a locked riser, and the porter or managing agent may need to let the electrician in."
+    },
+    {
+      "t": "li",
+      "html": "<strong>Parking.</strong> Permit zones in Kensington, Chelsea and Westminster add paid bays and walking time."
+    },
+    {
+      "t": "li",
+      "html": "<strong>Faults that come and go.</strong> A weekly trip may mean testing appliances one by one, which is slow."
+    },
+    {
+      "t": "h2",
+      "html": "How to keep the bill down"
+    },
+    {
+      "t": "li",
+      "html": "Write down exactly what happens: which breaker trips, at what time of day, and what was switched on."
+    },
+    {
+      "t": "li",
+      "html": "Unplug everything on the affected circuit and reset. If it holds, plug items back in one at a time; a faulty kettle, toaster or outdoor light is a very common cause."
+    },
+    {
+      "t": "li",
+      "html": "Photograph the fuse board with the cover closed, including the labels, and send it with your request."
+    },
+    {
+      "t": "li",
+      "html": "Read our guides to <a href=\"/fuse-box-keeps-tripping\">a fuse box that keeps tripping</a>, <a href=\"/socket-stopped-working\">a socket that stopped working</a> and <a href=\"/lights-flickering\">flickering lights</a> before booking."
+    },
+    {
+      "t": "p",
+      "html": "Never open the fuse board, remove socket faceplates or keep resetting a breaker that trips straight away. If you smell burning or see scorch marks, switch off at the main switch and keep it off until it has been checked."
+    },
+    {
+      "t": "h2",
+      "html": "Landlords, agents and tenants"
+    },
+    {
+      "t": "p",
+      "html": "Tenants should report electrical faults to the landlord, who is responsible for the wiring, instead of booking an electrician themselves. Landlords and agents can pass us the tenant's number; we book access, trace the fault and email a short written report. More on <a href=\"/landlord-maintenance\">landlord maintenance</a>."
+    },
+    {
+      "t": "h2",
+      "html": "Name your price with MyFixMan"
+    },
+    {
+      "t": "p",
+      "html": "Explain the symptoms and suggest a figure. From 8am to 8pm, every day, we reply within minutes: yes to your price, or a counter-offer and why. You see a written price first, and nothing starts until you agree."
+    },
+    {
+      "t": "p",
+      "html": "Fault work is done by qualified, certified electricians, backed by our 12-month workmanship guarantee; the business carries £5 million public liability insurance and is fully insured. See our <a href=\"/electrical\">electrical services</a>, or compare general rates on our <a href=\"/electrician-cost-london\">electrician cost guide</a>."
+    },
+    {
+      "t": "cta",
+      "href": "/get-help",
+      "text": "Name your price for fault finding"
+    },
+    {
+      "t": "h2",
+      "html": "Electrical fault finding: questions people ask"
+    },
+    {
+      "t": "h3",
+      "html": "How long will finding the fault take?"
+    },
+    {
+      "t": "p",
+      "html": "A straightforward fault is often traced within an hour. Intermittent trips, or wiring hidden under floors, can take half a day or more."
+    },
+    {
+      "t": "h3",
+      "html": "Is fault finding included in the repair price?"
+    },
+    {
+      "t": "p",
+      "html": "Firms differ. We price the visit first, then quote any repair separately in writing."
+    },
+    {
+      "t": "h3",
+      "html": "Why does my RCD keep tripping?"
+    },
+    {
+      "t": "p",
+      "html": "Common causes are a faulty appliance, water getting into an outdoor light or socket, or damaged cable. If the trip happens with everything unplugged, the fault is most likely in the fixed wiring."
+    },
+    {
+      "t": "h3",
+      "html": "Do you add VAT?"
+    },
+    {
+      "t": "p",
+      "html": "No VAT and no booking charge: the figure you agree is what you pay."
+    },
+    {
+      "t": "h3",
+      "html": "What is the least I will pay?"
+    },
+    {
+      "t": "p",
+      "html": "Our minimum job is £69."
+    }
+  ]
+}
