@@ -205,6 +205,10 @@
       "html": "<a href=\"/threshold-strip-fitting\">Threshold strips between floors</a>"
     },
     {
+      "t": "li",
+      "html": "<a href=\"/under-cabinet-lighting\">Lights under kitchen wall units</a>"
+    },
+    {
       "t": "h2",
       "html": "Problems"
     },
