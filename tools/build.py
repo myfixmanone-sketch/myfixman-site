@@ -167,6 +167,7 @@ NAV = [
         ("Electrical fault finding cost", "/electrical-fault-cost"),
         ("Heated towel rail cost", "/towel-rail-cost"),
         ("Smoke alarm fitting cost", "/smoke-alarm-cost"),
+        ("Key safe fitting cost", "/key-safe-cost"),
     ]),
     ("Guides", [
         ("All repair jobs", "/repair-jobs"), ("Ceiling water leak", "/ceiling-water-leak"), ("Leak under kitchen sink", "/leak-under-kitchen-sink"),
